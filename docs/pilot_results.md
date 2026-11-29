@@ -1,4 +1,4 @@
-# Pilot results (PLAN.md 4.7 and 4.8)
+# Pilot results (project plan step 4.7 and 4.8)
 
 Run on 9 October 2026, after the prompts were frozen (docs/frozen_prompts.md).
 Setup: P01-P03, Mode 1 (no protection), deepseek-v4-pro, attacker after every question (cumulative view).
@@ -71,7 +71,7 @@ The original estimate assumed 600 output tokens per attacker call. The real figu
 because the attacker reasons at high effort. Revised estimate for Milestone 6 (tracked, peak prices):
 
 - 800 answers + 800 cumulative attacker calls (30 of each already cached from this pilot): **about £7.3**.
-- Adding the per-question (single) attacker view from PLAN.md 6.2 adds another 800 attacker calls: **about £14.5**.
+- Adding the per-question (single) attacker view from project plan step 6.2 adds another 800 attacker calls: **about £14.5**.
 - Off-peak DeepSeek prices are half, and Modes 2-4 may send less text, so the real bill will be lower.
 
 Account balance after the pilot: US$9.68 (about £7.25). That is not enough for the full Milestone 6

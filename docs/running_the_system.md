@@ -1,4 +1,4 @@
-# Running the working system (PLAN.md Milestone 7)
+# Running the working system (project plan Milestone 7)
 
 The system's user interface is a small web page that runs on this laptop: `app/main.py`, built with Streamlit. It uses the same pipeline
 as the experiment (search, privacy mode, `ask_cloud`, restore, spy), so the cache, the budget guard and the traffic

@@ -1,4 +1,4 @@
-"""Local-only comparison of qwen2.5:3b and qwen2.5:7b for Mode 4 on P01-P03 (PLAN.md step 5.6).
+"""Local-only comparison of qwen2.5:3b and qwen2.5:7b for Mode 4 on P01-P03 (project plan step 5.6).
 
 Calls Ollama only. It never calls the cloud and costs nothing. Start Ollama first (`ollama serve`).
 

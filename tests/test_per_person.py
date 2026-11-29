@@ -1,4 +1,4 @@
-"""Spec tests for src/analysis/per_person.py (PLAN.md 6.4). Run just these with:
+"""Spec tests for src/analysis/per_person.py (project plan step 6.4). Run just these with:
 
     .venv/bin/pytest tests/test_per_person.py -v
 

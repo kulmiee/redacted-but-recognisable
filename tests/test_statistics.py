@@ -1,4 +1,4 @@
-"""Tests for src/analysis/statistics.py (PLAN.md 6.5-6.8). Run just these with:
+"""Tests for src/analysis/statistics.py (project plan step 6.5-6.8). Run just these with:
 
     .venv/bin/pytest tests/test_statistics.py -v
 

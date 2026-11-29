@@ -1,4 +1,4 @@
-"""Mode 2 tests (PLAN.md 5.1, 5.3). Run just these with:
+"""Mode 2 tests (project plan step 5.1, 5.3). Run just these with:
 
     .venv/bin/pytest tests/test_mode2_masking.py -v
 

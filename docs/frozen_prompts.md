@@ -1,4 +1,4 @@
-# Frozen prompts (PLAN.md 4.6)
+# Frozen prompts (project plan step 4.6)
 
 Status: Frozen on 9 October 2026 by Kulmie Jibril Mohamed.
 

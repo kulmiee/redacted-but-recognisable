@@ -66,8 +66,8 @@ AI-written. Both are kept below.
 | `docs/study_runner.md`, `docs/study_cost.md` | AI-written (Cursor Grok), 2026-11-08. Not a completed experiment and not permission to run it. |
 | `docs/study_ai_inventory.md` | Cursor Grok inventory of the runner, 2026-11-08, including the readiness follow-up. The per-file rows are copied in the section below. The old pointer file was deleted on 9 Nov 2026 when this record moved to `ai_use/`. |
 | `docs/verification/` | Prose notes of commands (`mr3_71cd37c_repro.md` and the logs' surrounding docs) were written by Cursor Grok, 2026-11-08. The log files themselves were not edited in this cleanup. |
-| `PLAN.md` | Kept as it is, including its [ME] and [AI] tags. Those tags are the plan's record of who was to write each step. |
-| `CLAUDE.md` | Kept as it is, including the handbook s.9.7 paragraph and the progress log. MR !9 added the authorship header. It was removed on 9 Nov 2026 when this record moved to `ai_use/`. |
+| `PLAN.md` | Kept as it is, including its [ME] and [AI] tags. Those tags are the plan's record of who was to write each step. Not in the GitHub copy of the repository (left out on 29 Nov 2026, the student's decision); the file is kept in the student's local copy and in the full GitLab history, and can be shown on request. |
+| `CLAUDE.md` | Kept as it is, including the handbook s.9.7 paragraph and the progress log. MR !9 added the authorship header. It was removed on 9 Nov 2026 when this record moved to `ai_use/`. Not in the GitHub copy of the repository (left out on 29 Nov 2026, the student's decision); the file is kept in the student's local copy and in the full GitLab history, and can be shown on request. |
 
 ## This cleanup
 

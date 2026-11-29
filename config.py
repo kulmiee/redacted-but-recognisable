@@ -21,7 +21,7 @@ TOP_K = 3            # passages retrieved per question
 
 # local LLM (Mode 4 minimiser, runs on the laptop through Ollama; start it with `ollama serve`)
 OLLAMA_URL = "http://localhost:11434"
-OLLAMA_MODEL = "qwen2.5:7b"   # chosen over qwen2.5:3b on 2026-11-13 (PLAN.md 5.6): docs/mode4_model_comparison.md
+OLLAMA_MODEL = "qwen2.5:7b"   # chosen over qwen2.5:3b on 2026-11-13 (project plan step 5.6): docs/mode4_model_comparison.md
 
 # cloud LLM
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "fake")   # "deepseek", or "fake" for free offline tests

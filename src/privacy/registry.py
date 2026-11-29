@@ -1,4 +1,4 @@
-"""The mode switch (PLAN.md 5.8): one place that turns a key like 'mode3' into a privacy mode class.
+"""The mode switch (project plan step 5.8): one place that turns a key like 'mode3' into a privacy mode class.
 
 Classes are imported only when asked for, so loading Mode 1 never loads Presidio, and an unfinished Mode 4
 cannot break the other modes.

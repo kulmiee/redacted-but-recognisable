@@ -1,4 +1,4 @@
-"""Full study plan (PLAN.md 6.1 and 6.2).
+"""Full study plan (project plan step 6.1 and 6.2).
 
 20 people x 10 questions x 4 modes = 800 answer cells. Each cell is one cloud answer.
 The cumulative attacker view and the single-question attacker view both read that same

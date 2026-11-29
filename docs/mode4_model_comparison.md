@@ -1,4 +1,4 @@
-# Mode 4 model comparison (PLAN.md step 5.6)
+# Mode 4 model comparison (project plan step 5.6)
 
 Local measurement only. Not a pilot, not answer accuracy, and no cloud call was made.
 
@@ -66,7 +66,7 @@ Decided by the student on 13 November 2026.
   questions whose passages contained it; the 3B kept 25. Both sent about the same share of the text (8% and 9%),
   so the gain in kept answers did not come from sending more.
 - **Prompt: the frozen `mr6` wording is kept.** The candidate wording kept fewer answers on both models.
-- **Fallback (PLAN.md 5.7): not built.** The PDD asks for it only if Ollama is too slow or unstable. No call failed
+- **Fallback (project plan step 5.7): not built.** The PDD asks for it only if Ollama is too slow or unstable. No call failed
   or timed out, and the 7B averaged 6.5 s per call.
 - **Cost accepted:** the 7B is about four times slower and uses more memory, so other applications are closed
   for the full run. The runner can resume if it stops.

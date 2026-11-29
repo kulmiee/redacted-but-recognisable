@@ -1,5 +1,5 @@
 """The working system's user interface: the hybrid RAG assistant with all four privacy modes in one place
-(PLAN.md Milestone 7).
+(project plan Milestone 7).
 
     .venv/bin/streamlit run app/main.py        (or double-click run_app.command)
 

@@ -1,4 +1,4 @@
-"""Pilot (PLAN.md 4.7): 3 people (P01-P03), one privacy mode, attacker after every question.
+"""Pilot (project plan step 4.7): 3 people (P01-P03), one privacy mode, attacker after every question.
 
 For each question the attacker sees ALL cloud traffic so far (cumulative view) and guesses the five
 attributes. Target: the attacker recovers >= 80% of the attributes by question 10, which proves the

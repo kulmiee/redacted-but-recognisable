@@ -1,4 +1,4 @@
-"""Mode 4 tests (PLAN.md 5.5). Run just these with:
+"""Mode 4 tests (project plan step 5.5). Run just these with:
 
     .venv/bin/pytest tests/test_mode4_minimisation.py -v
 
