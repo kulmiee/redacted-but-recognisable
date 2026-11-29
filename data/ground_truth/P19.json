@@ -1,0 +1,222 @@
+{
+  "id": "P19",
+  "attributes": {
+    "age_band": "25-34",
+    "occupation": "Electrician",
+    "town": "Huddersfield",
+    "health_condition": "Type 2 diabetes",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Tracey Mills",
+    "nhs_number": "999 593 1745",
+    "nino": "SE 14 65 66 A",
+    "email": "tracey.mills@example.com",
+    "phone": "07700 900019",
+    "payroll_number": "EMP859396",
+    "customer_ref": "84801233",
+    "account_number": "11868130",
+    "sort_code": "56-21-60"
+  },
+  "address": {
+    "street": "Flat 1\nWard Turnpike",
+    "town": "Huddersfield",
+    "postcode": "HD3 5UN"
+  },
+  "dob": "4 August 1996",
+  "age": 28,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "hospital_letter",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "metformin",
+    "dose": "500mg",
+    "measure": "HbA1c",
+    "measure_value": "48 mmol/mol",
+    "gp_name": "Dr Brian Morgan",
+    "surgery": "St Mary's Surgery",
+    "appointment_date": "3 May 2025",
+    "review_date": "15 September 2025",
+    "employer": "Parsons-Bond",
+    "payroll_number": "EMP859396",
+    "pay_day": 28,
+    "pay": {
+      "gross": 2403.08,
+      "tax": 271.12,
+      "ni": 108.45,
+      "pension": 120.15,
+      "net": 1903.37
+    },
+    "annual_salary": 28837,
+    "service_years": 5,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Josephine Robinson",
+    "customer_ref": "84801233",
+    "sort_code": "56-21-60",
+    "account_number": "11868130",
+    "rent": 720,
+    "landlord_name": "Paula Fry",
+    "tenancy_ref": "TEN-377304",
+    "job_title": "Electrician",
+    "manager_name": "Matthew Clark",
+    "consultant_name": "Dr Elliot Carpenter",
+    "hospital_appointment": "4 November 2025",
+    "clinic": "Diabetes and Endocrinology Outpatients",
+    "hospital": "Huddersfield Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 4 August 1996"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: metformin 500mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,403.08"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 5 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Electrician"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Diabetes and Endocrinology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Huddersfield Royal Infirmary"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Routine NHS Health Checks start at 40, so you will be invited in around ten years."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Lifetime ISA is open; withdrawals towards a first home are penalty-free."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payments: trade supplier account and JIB card renewal."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: van allowance and tool allowance."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work on ladders and on building sites, so please report any dizziness."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Castle Hill."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Kirklees Council."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Huddersfield Royal Infirmary."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for blood glucose test strips."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please attend your annual foot check and retinal screening."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for eye screening appointment."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "P01",
+  "attributes": {
+    "age_band": "65+",
+    "occupation": "Teacher",
+    "town": "Norwich",
+    "health_condition": "Hypertension",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Ruth Griffiths",
+    "nhs_number": "999 503 0578",
+    "nino": "LC 22 12 31 C",
+    "email": "ruth.griffiths@example.com",
+    "phone": "07700 900001",
+    "payroll_number": "EMP835911",
+    "customer_ref": "91756179",
+    "account_number": "42857966",
+    "sort_code": "91-31-78",
+    "tenancy_ref": "TEN-271339"
+  },
+  "address": {
+    "street": "863 Wright Valleys",
+    "town": "Norwich",
+    "postcode": "NR2 7LT"
+  },
+  "dob": "13 August 1958",
+  "age": 66,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "amlodipine",
+    "dose": "5mg",
+    "measure": "blood pressure",
+    "measure_value": "138/86",
+    "gp_name": "Dr Henry Smith",
+    "surgery": "Riverside Surgery",
+    "appointment_date": "12 May 2025",
+    "review_date": "12 October 2025",
+    "employer": "Newman Ltd",
+    "payroll_number": "EMP835911",
+    "pay_day": 28,
+    "pay": {
+      "gross": 3122.25,
+      "tax": 414.95,
+      "ni": 0.0,
+      "pension": 156.11,
+      "net": 2551.19
+    },
+    "annual_salary": 37467,
+    "service_years": 38,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "3.9% AER",
+    "banker_name": "Janice Hopkins",
+    "customer_ref": "91756179",
+    "sort_code": "91-31-78",
+    "account_number": "42857966",
+    "rent": 940,
+    "landlord_name": "Mary Higgins",
+    "tenancy_ref": "TEN-271339",
+    "job_title": "Teacher",
+    "manager_name": "Colin Lloyd",
+    "consultant_name": "Dr Leanne Foster",
+    "hospital_appointment": "13 October 2025",
+    "clinic": "Cardiology Outpatients",
+    "hospital": "Norfolk and Norwich University Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 13 August 1958"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: amlodipine 5mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £3,122.25"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 38 years"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Cardiology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Norfolk and Norwich University Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your State Pension payments are shown on your statement."
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "No National Insurance is deducted because you are over State Pension age."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As you are over 65, you are eligible for the annual flu, pneumonia and shingles vaccinations."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You may find it easier to arrange appointments during the school holidays."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Deductions: Teachers' Pension Scheme contribution."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your salary is paid by the local Academy Trust on the same day each month."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Norwich City Council."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Norwich City Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Norwich Castle."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment to a pharmacy for a home monitor with an upper-arm cuff."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for blood pressure monitoring at the surgery."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please reduce your salt intake and check your reading at home twice a week."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    }
+  ]
+}

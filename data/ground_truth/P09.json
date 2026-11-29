@@ -1,0 +1,209 @@
+{
+  "id": "P09",
+  "attributes": {
+    "age_band": "45-54",
+    "occupation": "Accountant",
+    "town": "Derby",
+    "health_condition": "Epilepsy",
+    "income_band": "£70k+"
+  },
+  "identifiers": {
+    "name": "Philip Haynes",
+    "nhs_number": "999 096 7059",
+    "nino": "MR 89 49 05 D",
+    "email": "philip.haynes@example.com",
+    "phone": "07700 900009",
+    "payroll_number": "EMP167348",
+    "customer_ref": "64707061",
+    "account_number": "65804273",
+    "sort_code": "52-79-69"
+  },
+  "address": {
+    "street": "299 Smith Mountains",
+    "town": "Derby",
+    "postcode": "DE6 6XD"
+  },
+  "dob": "18 December 1978",
+  "age": 46,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "lamotrigine",
+    "dose": "100mg",
+    "measure": "seizure-free period",
+    "measure_value": "22 months",
+    "gp_name": "Dr Joan Naylor",
+    "surgery": "Oakfield Surgery",
+    "appointment_date": "13 May 2025",
+    "review_date": "8 October 2025",
+    "employer": "Quinn, Hammond and Yates",
+    "payroll_number": "EMP167348",
+    "pay_day": 26,
+    "pay": {
+      "gross": 7393.75,
+      "tax": 1910.17,
+      "ni": 315.43,
+      "pension": 369.69,
+      "net": 4798.47
+    },
+    "annual_salary": 88725,
+    "service_years": 22,
+    "bank": "Northbridge Bank",
+    "account_type": "Private Banking Account",
+    "overdraft": 5000,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Bernard Townsend",
+    "customer_ref": "64707061",
+    "sort_code": "52-79-69",
+    "account_number": "65804273",
+    "rent": 2220,
+    "landlord_name": "Ryan Taylor",
+    "tenancy_ref": "TEN-165290",
+    "job_title": "Accountant",
+    "manager_name": "Steven Lewis",
+    "consultant_name": "Dr Ricky King",
+    "hospital_appointment": "27 August 2025",
+    "clinic": "Neurology Outpatients",
+    "hospital": "Royal Derby Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 18 December 1978"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: lamotrigine 100mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £7,393.75"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Private Banking Account; overdraft £5,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 22 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Accountant"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You are due your NHS Health Check (offered from 40 to 74) this year."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your mortgage has 9 years remaining."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: professional subscription (ACCA) reimbursed."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You mentioned very busy periods around the tax year end and the January deadline."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Annual professional body membership fee paid by direct debit."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Derby Arboretum."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Royal Derby Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Derby City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Duties adjusted: no lone working, following occupational health advice."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment for a medical alert bracelet."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please remember that the DVLA rules on driving remain in force."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Higher rate tax (40%) applies; pension annual allowance check completed."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Your private medical insurer has been sent the referral letter."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You have been assigned a private banking relationship manager."
+    }
+  ]
+}

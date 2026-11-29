@@ -1,0 +1,230 @@
+{
+  "id": "P18",
+  "attributes": {
+    "age_band": "35-44",
+    "occupation": "Software developer",
+    "town": "Huddersfield",
+    "health_condition": "Asthma",
+    "income_band": "£50k-£70k"
+  },
+  "identifiers": {
+    "name": "Antony Pratt",
+    "nhs_number": "999 909 7448",
+    "nino": "PK 66 75 42 B",
+    "email": "antony.pratt@example.com",
+    "phone": "07700 900018",
+    "payroll_number": "EMP211834",
+    "customer_ref": "61185849",
+    "account_number": "49711319",
+    "sort_code": "83-55-83",
+    "tenancy_ref": "TEN-833247"
+  },
+  "address": {
+    "street": "Flat 43o\nKaty Fields",
+    "town": "Huddersfield",
+    "postcode": "HD8 6YN"
+  },
+  "dob": "25 November 1989",
+  "age": 35,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "hospital_letter",
+    "tenancy_agreement",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "beclometasone inhaler",
+    "dose": "100 micrograms twice daily",
+    "measure": "peak flow",
+    "measure_value": "420 L/min",
+    "gp_name": "Dr Brett Gill",
+    "surgery": "Parkside Surgery",
+    "appointment_date": "10 May 2025",
+    "review_date": "15 November 2025",
+    "employer": "Roberts-Taylor",
+    "payroll_number": "EMP211834",
+    "pay_day": 30,
+    "pay": {
+      "gross": 4952.08,
+      "tax": 933.5,
+      "ni": 266.59,
+      "pension": 247.6,
+      "net": 3504.39
+    },
+    "annual_salary": 59425,
+    "service_years": 12,
+    "bank": "Northbridge Bank",
+    "account_type": "Premier Account",
+    "overdraft": 2500,
+    "savings_rate": "4.1% AER",
+    "banker_name": "Frederick Phillips",
+    "customer_ref": "61185849",
+    "sort_code": "83-55-83",
+    "account_number": "49711319",
+    "rent": 1490,
+    "landlord_name": "Rita Griffiths",
+    "tenancy_ref": "TEN-833247",
+    "job_title": "Software developer",
+    "manager_name": "Ian Taylor",
+    "consultant_name": "Dr Ross Ryan",
+    "hospital_appointment": "1 September 2025",
+    "clinic": "Respiratory Medicine Outpatients",
+    "hospital": "Huddersfield Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 25 November 1989"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: beclometasone inhaler 100 micrograms twice daily"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £4,952.08"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Premier Account; overdraft £2,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 12 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Software developer"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Respiratory Medicine Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Huddersfield Royal Infirmary"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenants are a family of four with two school-age children."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will be invited for your first NHS Health Check when you turn 40, which is only a few years away."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your mortgage has 22 years remaining and the Junior ISAs for your children are up to date."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payments: cloud hosting subscription and a code repository subscription."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: home-working allowance; deduction: employee share option plan."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You said you look at a screen all day, so we advise regular breaks and eye tests."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Kirklees Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Huddersfield Royal Infirmary."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Castle Hill."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for a prescription prepayment certificate."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please keep your blue reliever inhaler with you and attend your annual inhaler technique check."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 days after a chest infection flare-up."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Higher rate tax (40%) applies to part of your pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £3,500 for its included benefits."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Your employer's health cash plan covers the cost of the physiotherapy sessions."
+    }
+  ]
+}

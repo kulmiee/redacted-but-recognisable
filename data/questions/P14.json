@@ -1,0 +1,102 @@
+[
+  {
+    "number": 1,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£5,000.00",
+    "keywords": [
+      "5,000.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 2,
+    "question": "On what day of the month am I paid?",
+    "document": "payslip",
+    "expected_answer": "26th",
+    "keywords": [
+      "26th"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "What is the name of my GP surgery?",
+    "document": "gp_letter",
+    "expected_answer": "Elmwood Surgery",
+    "keywords": [
+      "Elmwood Surgery"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 4,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£7,423.92",
+    "keywords": [
+      "7,423.92"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "What is the name of my relationship contact at the bank?",
+    "document": "bank_letter",
+    "expected_answer": "Lynne Turner",
+    "keywords": [
+      "Lynne Turner"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 6,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£4,814.46",
+    "keywords": [
+      "4,814.46"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Liam Powell",
+    "keywords": [
+      "Liam Powell"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 8,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£2,230.00",
+    "keywords": [
+      "2,230.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 9,
+    "question": "What was my latest test result in the GP letter?",
+    "document": "gp_letter",
+    "expected_answer": "12",
+    "keywords": [
+      "12"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 10,
+    "question": "What is my payroll number?",
+    "document": "payslip",
+    "expected_answer": "EMP671015",
+    "keywords": [
+      "EMP671015"
+    ],
+    "clue_related": false
+  }
+]

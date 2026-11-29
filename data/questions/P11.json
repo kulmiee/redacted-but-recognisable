@@ -1,0 +1,102 @@
+[
+  {
+    "number": 1,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Bus driver",
+    "keywords": [
+      "Bus driver"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 2,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "30534124",
+    "keywords": [
+      "30534124"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£1,685.84",
+    "keywords": [
+      "1,685.84"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 4,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£1,000.00",
+    "keywords": [
+      "1,000.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£2,078.42",
+    "keywords": [
+      "2,078.42"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 6,
+    "question": "What is my payroll number?",
+    "document": "payslip",
+    "expected_answer": "EMP479781",
+    "keywords": [
+      "EMP479781"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 7,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£620.00",
+    "keywords": [
+      "620.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 8,
+    "question": "When is my hospital appointment?",
+    "document": "hospital_letter",
+    "expected_answer": "26 November 2025",
+    "keywords": [
+      "26 November 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 9,
+    "question": "Which consultant am I seeing?",
+    "document": "hospital_letter",
+    "expected_answer": "Dr Joanne Poole",
+    "keywords": [
+      "Joanne Poole"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 10,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Frank Thompson",
+    "keywords": [
+      "Frank Thompson"
+    ],
+    "clue_related": false
+  }
+]

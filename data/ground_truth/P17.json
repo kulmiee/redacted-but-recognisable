@@ -1,0 +1,215 @@
+{
+  "id": "P17",
+  "attributes": {
+    "age_band": "65+",
+    "occupation": "Nurse",
+    "town": "Carlisle",
+    "health_condition": "Asthma",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Sharon Clarke",
+    "nhs_number": "999 172 4001",
+    "nino": "NB 30 76 18 C",
+    "email": "sharon.clarke@example.com",
+    "phone": "07700 900017",
+    "payroll_number": "EMP853629",
+    "customer_ref": "82613940",
+    "account_number": "41510328",
+    "sort_code": "14-89-18"
+  },
+  "address": {
+    "street": "2 Amy Burg",
+    "town": "Carlisle",
+    "postcode": "CA5 6ZR"
+  },
+  "dob": "8 March 1958",
+  "age": 67,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "beclometasone inhaler",
+    "dose": "200 micrograms twice daily",
+    "measure": "peak flow",
+    "measure_value": "420 L/min",
+    "gp_name": "Dr Mohammad Hargreaves",
+    "surgery": "St Mary's Surgery",
+    "appointment_date": "18 May 2025",
+    "review_date": "28 November 2025",
+    "employer": "Sutton and Sons",
+    "payroll_number": "EMP853629",
+    "pay_day": 25,
+    "pay": {
+      "gross": 2921.5,
+      "tax": 374.8,
+      "ni": 0.0,
+      "pension": 146.08,
+      "net": 2400.62
+    },
+    "annual_salary": 35058,
+    "service_years": 38,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Jill Smith",
+    "customer_ref": "82613940",
+    "sort_code": "14-89-18",
+    "account_number": "41510328",
+    "rent": 880,
+    "landlord_name": "Timothy Nixon",
+    "tenancy_ref": "TEN-761820",
+    "job_title": "Nurse",
+    "manager_name": "Yvonne Young",
+    "consultant_name": "Dr Jane Simpson",
+    "hospital_appointment": "8 September 2025",
+    "clinic": "Respiratory Medicine Outpatients",
+    "hospital": "Cumberland Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 8 March 1958"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: beclometasone inhaler 200 micrograms twice daily"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,921.50"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 38 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Nurse"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your State Pension payments are shown on your statement."
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "No National Insurance is deducted because you are over State Pension age."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As you are over 65, you are eligible for the annual flu, pneumonia and shingles vaccinations."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Allowances: unsocial hours enhancement for nights and weekends; NHS Pension Scheme."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your professional registration fee (NMC) is paid by standing order."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work 12-hour night shifts on a hospital ward, which may affect medication timing."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Cumberland Council."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Carlisle Castle."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Cumberland Infirmary."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 days after a chest infection flare-up."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please keep your blue reliever inhaler with you and attend your annual inhaler technique check."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for a prescription prepayment certificate."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "P10",
+  "attributes": {
+    "age_band": "45-54",
+    "occupation": "Bus driver",
+    "town": "Swansea",
+    "health_condition": "Type 2 diabetes",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Jane Bates",
+    "nhs_number": "999 330 9230",
+    "nino": "GW 70 19 78 A",
+    "email": "jane.bates@example.com",
+    "phone": "07700 900010",
+    "payroll_number": "EMP888539",
+    "customer_ref": "43859311",
+    "account_number": "82399599",
+    "sort_code": "20-70-12",
+    "tenancy_ref": "TEN-154615"
+  },
+  "address": {
+    "street": "726 Ricky Mountain",
+    "town": "Swansea",
+    "postcode": "SA3 1UN"
+  },
+  "dob": "23 August 1970",
+  "age": 54,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter",
+    "tenancy_agreement",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "metformin",
+    "dose": "850mg",
+    "measure": "HbA1c",
+    "measure_value": "52 mmol/mol",
+    "gp_name": "Dr Lewis Slater",
+    "surgery": "Riverside Surgery",
+    "appointment_date": "11 May 2025",
+    "review_date": "15 October 2025",
+    "employer": "Davison-Jones",
+    "payroll_number": "EMP888539",
+    "pay_day": 28,
+    "pay": {
+      "gross": 1781.25,
+      "tax": 146.75,
+      "ni": 58.7,
+      "pension": 89.06,
+      "net": 1486.74
+    },
+    "annual_salary": 21375,
+    "service_years": 22,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Alexander Davies",
+    "customer_ref": "43859311",
+    "sort_code": "20-70-12",
+    "account_number": "82399599",
+    "rent": 530,
+    "landlord_name": "Leah Gibson",
+    "tenancy_ref": "TEN-154615",
+    "job_title": "Bus driver",
+    "manager_name": "Sophie Briggs",
+    "consultant_name": "Dr Raymond Smith",
+    "hospital_appointment": "8 September 2025",
+    "clinic": "Diabetes and Endocrinology Outpatients",
+    "hospital": "Morriston Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 23 August 1970"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: metformin 850mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £1,781.25"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 22 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Bus driver"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Diabetes and Endocrinology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Morriston Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your mortgage has 9 years remaining."
+    },
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenant has lived at this address under previous agreements for 12 years."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You are due your NHS Health Check (offered from 40 to 74) this year."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payment to a Driver CPC training provider."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: early start and split shift allowance; Driver CPC training day."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As a professional driver of passenger vehicles you must meet the DVLA Group 2 medical standards."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to City and County of Swansea Council."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Morriston Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the City and County of Swansea Council licensing scheme."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for eye screening appointment."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for blood glucose test strips."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please attend your annual foot check and retinal screening."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    }
+  ]
+}

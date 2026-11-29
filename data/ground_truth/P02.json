@@ -1,0 +1,230 @@
+{
+  "id": "P02",
+  "attributes": {
+    "age_band": "18-24",
+    "occupation": "Nurse",
+    "town": "Stockport",
+    "health_condition": "Hypertension",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Thomas Reed",
+    "nhs_number": "999 570 1545",
+    "nino": "KB 25 25 72 A",
+    "email": "thomas.reed@example.com",
+    "phone": "07700 900002",
+    "payroll_number": "EMP216970",
+    "customer_ref": "68353204",
+    "account_number": "45351479",
+    "sort_code": "30-68-10",
+    "tenancy_ref": "TEN-624902"
+  },
+  "address": {
+    "street": "18 Norton River",
+    "town": "Stockport",
+    "postcode": "SK7 7ZT"
+  },
+  "dob": "27 August 2003",
+  "age": 21,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement",
+    "employer_letter",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "amlodipine",
+    "dose": "10mg",
+    "measure": "blood pressure",
+    "measure_value": "138/86",
+    "gp_name": "Dr Sam Harrison",
+    "surgery": "Riverside Surgery",
+    "appointment_date": "4 May 2025",
+    "review_date": "22 September 2025",
+    "employer": "White-Stevens",
+    "payroll_number": "EMP216970",
+    "pay_day": 28,
+    "pay": {
+      "gross": 1875.33,
+      "tax": 165.57,
+      "ni": 66.23,
+      "pension": 93.77,
+      "net": 1549.77
+    },
+    "annual_salary": 22504,
+    "service_years": 1,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.3% AER",
+    "banker_name": "Tom Warner",
+    "customer_ref": "68353204",
+    "sort_code": "30-68-10",
+    "account_number": "45351479",
+    "rent": 560,
+    "landlord_name": "Jessica Glover",
+    "tenancy_ref": "TEN-624902",
+    "job_title": "Nurse",
+    "manager_name": "Leigh Butler",
+    "consultant_name": "Dr Samuel Elliott",
+    "hospital_appointment": "17 August 2025",
+    "clinic": "Cardiology Outpatients",
+    "hospital": "Stepping Hill Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 27 August 2003"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: amlodipine 10mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £1,875.33"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 1 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Nurse"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Cardiology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Stepping Hill Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As a young adult who recently left school, we recommend you have the MenACWY vaccine."
+    },
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "A parent or guardian has signed as guarantor for this tenancy."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Student Account will convert to a Graduate Account in September."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your professional registration fee (NMC) is paid by standing order."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work 12-hour night shifts on a hospital ward, which may affect medication timing."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Allowances: unsocial hours enhancement for nights and weekends; NHS Pension Scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Stockport Metropolitan Borough Council."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Stockport Metropolitan Borough Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Stockport Viaduct."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please reduce your salt intake and check your reading at home twice a week."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment to a pharmacy for a home monitor with an upper-arm cuff."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for blood pressure monitoring at the surgery."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    }
+  ]
+}

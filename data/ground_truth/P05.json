@@ -1,0 +1,210 @@
+{
+  "id": "P05",
+  "attributes": {
+    "age_band": "65+",
+    "occupation": "Retail assistant",
+    "town": "Leicester",
+    "health_condition": "Rheumatoid arthritis",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Louis Morris",
+    "nhs_number": "999 353 4870",
+    "nino": "LB 09 67 81 D",
+    "email": "louis.morris@example.com",
+    "phone": "07700 900005",
+    "payroll_number": "EMP398830",
+    "customer_ref": "68812137",
+    "account_number": "97775215",
+    "sort_code": "79-48-88",
+    "tenancy_ref": "TEN-654634"
+  },
+  "address": {
+    "street": "Studio 16\nWright Mountain",
+    "town": "Leicester",
+    "postcode": "LE8 2NT"
+  },
+  "dob": "1 January 1956",
+  "age": 69,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement"
+  ],
+  "facts": {
+    "medication": "methotrexate",
+    "dose": "10mg weekly",
+    "measure": "DAS28 score",
+    "measure_value": "3.4",
+    "gp_name": "Dr Shannon Smith",
+    "surgery": "Riverside Surgery",
+    "appointment_date": "12 May 2025",
+    "review_date": "5 November 2025",
+    "employer": "Rowe, Jackson and Evans",
+    "payroll_number": "EMP398830",
+    "pay_day": 26,
+    "pay": {
+      "gross": 2098.33,
+      "tax": 210.17,
+      "ni": 0.0,
+      "pension": 104.92,
+      "net": 1783.25
+    },
+    "annual_salary": 25180,
+    "service_years": 38,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.1% AER",
+    "banker_name": "Ashley Bond",
+    "customer_ref": "68812137",
+    "sort_code": "79-48-88",
+    "account_number": "97775215",
+    "rent": 630,
+    "landlord_name": "George Davey",
+    "tenancy_ref": "TEN-654634",
+    "job_title": "Retail assistant",
+    "manager_name": "Jamie Gould",
+    "consultant_name": "Dr Sam James",
+    "hospital_appointment": "22 July 2025",
+    "clinic": "Rheumatology Outpatients",
+    "hospital": "Leicester Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 1 January 1956"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: methotrexate 10mg weekly"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,098.33"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 38 years"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "No National Insurance is deducted because you are over State Pension age."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As you are over 65, you are eligible for the annual flu, pneumonia and shingles vaccinations."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your State Pension payments are shown on your statement."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Hourly paid; Sunday premium and staff discount card deduction."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You said you are on your feet all day in a shop and often work weekends."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your pay is received from a high street retailer on a four-weekly rota."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Leicester Royal Infirmary."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Leicester City Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Leicester City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payments to a physiotherapist and a hand splint supplier."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please continue folic acid and your regular monthly blood tests."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for hospital clinic appointments; adjusted keyboard equipment supplied."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    }
+  ]
+}

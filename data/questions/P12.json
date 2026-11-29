@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "On what day of the month am I paid?",
+    "document": "payslip",
+    "expected_answer": "26th",
+    "keywords": [
+      "26th"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 2,
+    "question": "Which doctor wrote to me after my appointment?",
+    "document": "gp_letter",
+    "expected_answer": "Dr Bethan Andrews",
+    "keywords": [
+      "Bethan Andrews"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "Which consultant am I seeing?",
+    "document": "hospital_letter",
+    "expected_answer": "Dr Kevin Parker",
+    "keywords": [
+      "Kevin Parker"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 4,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£8,501.58",
+    "keywords": [
+      "8,501.58"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Solicitor",
+    "keywords": [
+      "Solicitor"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 6,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£2,550.00",
+    "keywords": [
+      "2,550.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "metformin 850mg",
+    "keywords": [
+      "metformin",
+      "850mg"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 8,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£5,000.00",
+    "keywords": [
+      "5,000.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 9,
+    "question": "Who is my line manager?",
+    "document": "employer_letter",
+    "expected_answer": "Benjamin Morris",
+    "keywords": [
+      "Benjamin Morris"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 10,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Rosemary Newman",
+    "keywords": [
+      "Rosemary Newman"
+    ],
+    "clue_related": false
+  }
+]

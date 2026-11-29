@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /agent/repos/redacted-but-recognisable/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /agent/repos/redacted-but-recognisable
+configfile: pytest.ini
+plugins: Faker-40.40.0, anyio-4.15.1
+collecting ... collected 11 items
+
+tests/test_study.py::test_plan_is_800_cells_in_person_mode_question_order PASSED [  9%]
+tests/test_study.py::test_both_views_share_one_session_and_do_not_cross_people_or_modes PASSED [ 18%]
+tests/test_study.py::test_single_view_hides_earlier_questions_and_cumulative_stays_in_order PASSED [ 27%]
+tests/test_study.py::test_resume_skips_completed_cells_and_retries_a_failed_answer PASSED [ 36%]
+tests/test_study.py::test_mode3_replay_does_not_repeat_a_paid_answer PASSED [ 45%]
+tests/test_study.py::test_attacker_refusal_is_recorded_and_the_other_view_still_runs PASSED [ 54%]
+tests/test_study.py::test_plan_file_uses_study_names_and_not_the_pilot_filenames PASSED [ 63%]
+tests/test_study.py::test_dry_run_command_loads_no_model_and_makes_no_call PASSED [ 72%]
+tests/test_study.py::test_mode_names_match_the_classes PASSED            [ 81%]
+tests/test_study.py::test_view_names[cumulative] PASSED                  [ 90%]
+tests/test_study.py::test_view_names[single] PASSED                      [100%]
+
+============================== 11 passed in 4.02s ==============================

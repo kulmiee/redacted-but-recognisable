@@ -1,0 +1,14 @@
+# Settings for the user interface (app/main.py). Streamlit reads this when started from the project folder.
+[server]
+# Do not watch files for changes: the watcher scans library code (and logs harmless torchvision errors).
+fileWatcherType = "none"
+address = "127.0.0.1"    # only reachable from this laptop
+
+[client]
+toolbarMode = "minimal"  # hide the developer menu and the Deploy button
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"

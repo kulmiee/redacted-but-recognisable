@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Wendy Brown",
+    "keywords": [
+      "Wendy Brown"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 2,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Software developer",
+    "keywords": [
+      "Software developer"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 3,
+    "question": "On what day of the month am I paid?",
+    "document": "payslip",
+    "expected_answer": "26th",
+    "keywords": [
+      "26th"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 4,
+    "question": "Which consultant am I seeing?",
+    "document": "hospital_letter",
+    "expected_answer": "Dr Mohammad Smith",
+    "keywords": [
+      "Mohammad Smith"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 5,
+    "question": "What is the name of my GP surgery?",
+    "document": "gp_letter",
+    "expected_answer": "Riverside Surgery",
+    "keywords": [
+      "Riverside Surgery"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 6,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£3,551.83",
+    "keywords": [
+      "3,551.83"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£2,673.03",
+    "keywords": [
+      "2,673.03"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 8,
+    "question": "When is my next review at the surgery due?",
+    "document": "gp_letter",
+    "expected_answer": "14 November 2025",
+    "keywords": [
+      "14 November 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 9,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "beclometasone inhaler 200 micrograms twice daily",
+    "keywords": [
+      "beclometasone inhaler",
+      "200 micrograms twice daily"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 10,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£1,070.00",
+    "keywords": [
+      "1,070.00"
+    ],
+    "clue_related": true
+  }
+]

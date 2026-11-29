@@ -1,0 +1,5 @@
+{
+  "fingerprint": "5998af00475975790f68e584961e093edeab904a77d8e70442b38d8d63f33a0d",
+  "fresh": "no checkpoint and no study-*.jsonl; pilot- logs are not read",
+  "resume": "status ok is reused only while this fingerprint matches and each completed answer is still in that study log"
+}

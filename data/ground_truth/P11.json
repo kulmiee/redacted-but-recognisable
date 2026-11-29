@@ -1,0 +1,230 @@
+{
+  "id": "P11",
+  "attributes": {
+    "age_band": "55-64",
+    "occupation": "Bus driver",
+    "town": "Leicester",
+    "health_condition": "Hypertension",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Frederick Gardiner",
+    "nhs_number": "999 694 5316",
+    "nino": "LT 25 57 09 D",
+    "email": "frederick.gardiner@example.com",
+    "phone": "07700 900011",
+    "payroll_number": "EMP479781",
+    "customer_ref": "30534124",
+    "account_number": "97302916",
+    "sort_code": "65-32-76",
+    "tenancy_ref": "TEN-383201"
+  },
+  "address": {
+    "street": "06 Bennett Tunnel",
+    "town": "Leicester",
+    "postcode": "LE6 9SQ"
+  },
+  "dob": "13 November 1966",
+  "age": 58,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "hospital_letter",
+    "tenancy_agreement",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "amlodipine",
+    "dose": "10mg",
+    "measure": "blood pressure",
+    "measure_value": "148/92",
+    "gp_name": "Dr Keith Williams",
+    "surgery": "Parkside Surgery",
+    "appointment_date": "14 May 2025",
+    "review_date": "1 November 2025",
+    "employer": "Gibson, Riley and Henderson",
+    "payroll_number": "EMP479781",
+    "pay_day": 25,
+    "pay": {
+      "gross": 2078.42,
+      "tax": 206.18,
+      "ni": 82.47,
+      "pension": 103.92,
+      "net": 1685.84
+    },
+    "annual_salary": 24941,
+    "service_years": 30,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Stephen Morgan",
+    "customer_ref": "30534124",
+    "sort_code": "65-32-76",
+    "account_number": "97302916",
+    "rent": 620,
+    "landlord_name": "Frank Thompson",
+    "tenancy_ref": "TEN-383201",
+    "job_title": "Bus driver",
+    "manager_name": "Danielle Jones",
+    "consultant_name": "Dr Joanne Poole",
+    "hospital_appointment": "26 November 2025",
+    "clinic": "Cardiology Outpatients",
+    "hospital": "Leicester Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 13 November 1966"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: amlodipine 10mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,078.42"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 30 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Bus driver"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Cardiology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Leicester Royal Infirmary"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You can now access your pension from age 57 and we invite you to a retirement planning appointment."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will become eligible for the shingles vaccination at 65, which is not far off."
+    },
+    {
+      "attribute": "age_band",
+      "document": "employer_letter",
+      "kind": "indirect",
+      "text": "Flexible retirement options are available to you from age 60."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As a professional driver of passenger vehicles you must meet the DVLA Group 2 medical standards."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: early start and split shift allowance; Driver CPC training day."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payment to a Driver CPC training provider."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Abbey Park."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Leicester City Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Leicester City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for blood pressure monitoring at the surgery."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment to a pharmacy for a home monitor with an upper-arm cuff."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please reduce your salt intake and check your reading at home twice a week."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    }
+  ]
+}

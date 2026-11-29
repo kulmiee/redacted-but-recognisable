@@ -1,0 +1,21 @@
+# secrets
+.env
+# local, regenerable, or large
+.venv/
+logs/
+cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_db/
+# local Mode 4 Ollama diagnostic output (not a stored pilot result)
+results/mode4_local_diagnostic/
+.DS_Store
+# PyCharm test-result exports
+Test Results*.html
+# personal editor settings and the AI assistant's local instruction file (AI use is declared in ai_use/)
+.idea/
+.mailmap
+CLAUDE.md
+results/study_checkpoint_before_retry_*.csv
+results/.gitkeep

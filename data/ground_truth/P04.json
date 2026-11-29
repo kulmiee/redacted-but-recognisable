@@ -1,0 +1,230 @@
+{
+  "id": "P04",
+  "attributes": {
+    "age_band": "45-54",
+    "occupation": "Software developer",
+    "town": "Swansea",
+    "health_condition": "Epilepsy",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Duncan Humphries",
+    "nhs_number": "999 882 0812",
+    "nino": "HC 62 39 39 A",
+    "email": "duncan.humphries@example.com",
+    "phone": "07700 900004",
+    "payroll_number": "EMP102260",
+    "customer_ref": "45594951",
+    "account_number": "84593961",
+    "sort_code": "68-46-64",
+    "tenancy_ref": "TEN-794022"
+  },
+  "address": {
+    "street": "Flat 76\nWilkins Dam",
+    "town": "Swansea",
+    "postcode": "SA2 4GS"
+  },
+  "dob": "4 July 1976",
+  "age": 48,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement",
+    "hospital_letter",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "lamotrigine",
+    "dose": "100mg",
+    "measure": "seizure-free period",
+    "measure_value": "14 months",
+    "gp_name": "Dr Jessica Dixon",
+    "surgery": "Parkside Surgery",
+    "appointment_date": "13 May 2025",
+    "review_date": "7 December 2025",
+    "employer": "Holmes, Lloyd and Duncan",
+    "payroll_number": "EMP102260",
+    "pay_day": 30,
+    "pay": {
+      "gross": 3710.0,
+      "tax": 532.5,
+      "ni": 213.0,
+      "pension": 185.5,
+      "net": 2779.0
+    },
+    "annual_salary": 44520,
+    "service_years": 22,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "William Wilson",
+    "customer_ref": "45594951",
+    "sort_code": "68-46-64",
+    "account_number": "84593961",
+    "rent": 1110,
+    "landlord_name": "Ryan Nelson",
+    "tenancy_ref": "TEN-794022",
+    "job_title": "Software developer",
+    "manager_name": "Joanne Phillips",
+    "consultant_name": "Dr Phillip Johnston",
+    "hospital_appointment": "5 October 2025",
+    "clinic": "Neurology Outpatients",
+    "hospital": "Morriston Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 4 July 1976"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: lamotrigine 100mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £3,710.00"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 22 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Software developer"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Neurology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Morriston Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenant has lived at this address under previous agreements for 12 years."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You are due your NHS Health Check (offered from 40 to 74) this year."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your mortgage has 9 years remaining."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payments: cloud hosting subscription and a code repository subscription."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: home-working allowance; deduction: employee share option plan."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You said you look at a screen all day, so we advise regular breaks and eye tests."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to City and County of Swansea Council."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Mumbles Pier."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Morriston Hospital."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment for a medical alert bracelet."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Duties adjusted: no lone working, following occupational health advice."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please remember that the DVLA rules on driving remain in force."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    }
+  ]
+}

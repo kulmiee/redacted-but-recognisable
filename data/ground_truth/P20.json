@@ -1,0 +1,230 @@
+{
+  "id": "P20",
+  "attributes": {
+    "age_band": "55-64",
+    "occupation": "Electrician",
+    "town": "Norwich",
+    "health_condition": "Epilepsy",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Terry Williams",
+    "nhs_number": "999 931 8398",
+    "nino": "JK 34 45 19 B",
+    "email": "terry.williams@example.com",
+    "phone": "07700 900020",
+    "payroll_number": "EMP989227",
+    "customer_ref": "22304198",
+    "account_number": "95831286",
+    "sort_code": "94-37-92",
+    "tenancy_ref": "TEN-726152"
+  },
+  "address": {
+    "street": "Studio 51\nO'Sullivan Shores",
+    "town": "Norwich",
+    "postcode": "NR8 4QE"
+  },
+  "dob": "9 January 1964",
+  "age": 61,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter",
+    "tenancy_agreement",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "lamotrigine",
+    "dose": "150mg twice daily",
+    "measure": "seizure-free period",
+    "measure_value": "14 months",
+    "gp_name": "Dr Denise Clark",
+    "surgery": "Elmwood Surgery",
+    "appointment_date": "13 May 2025",
+    "review_date": "2 November 2025",
+    "employer": "Bates, Thomas and Williams",
+    "payroll_number": "EMP989227",
+    "pay_day": 28,
+    "pay": {
+      "gross": 2589.33,
+      "tax": 308.37,
+      "ni": 123.35,
+      "pension": 129.47,
+      "net": 2028.15
+    },
+    "annual_salary": 31072,
+    "service_years": 30,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Maria Bennett",
+    "customer_ref": "22304198",
+    "sort_code": "94-37-92",
+    "account_number": "95831286",
+    "rent": 780,
+    "landlord_name": "Shannon Holmes",
+    "tenancy_ref": "TEN-726152",
+    "job_title": "Electrician",
+    "manager_name": "Vanessa Chapman",
+    "consultant_name": "Dr Sharon Rees",
+    "hospital_appointment": "2 July 2025",
+    "clinic": "Neurology Outpatients",
+    "hospital": "Norfolk and Norwich University Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 9 January 1964"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: lamotrigine 150mg twice daily"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,589.33"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 30 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Electrician"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Neurology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Norfolk and Norwich University Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will become eligible for the shingles vaccination at 65, which is not far off."
+    },
+    {
+      "attribute": "age_band",
+      "document": "employer_letter",
+      "kind": "indirect",
+      "text": "Flexible retirement options are available to you from age 60."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You can now access your pension from age 57 and we invite you to a retirement planning appointment."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: van allowance and tool allowance."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payments: trade supplier account and JIB card renewal."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work on ladders and on building sites, so please report any dizziness."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Norwich Castle."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Norfolk and Norwich University Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Norwich City Council licensing scheme."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please remember that the DVLA rules on driving remain in force."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Duties adjusted: no lone working, following occupational health advice."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payment for a medical alert bracelet."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    }
+  ]
+}

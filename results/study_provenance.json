@@ -1,0 +1,26 @@
+{
+  "study": "full",
+  "executed": true,
+  "base": "MR !3 mode4-draft @ 71cd37c5ae527a19bf268f9bd15f2e9235c40492",
+  "mode4_draft": "MR !3 only. MR !1 was not merged.",
+  "answer_cells": 800,
+  "attacker_views": [
+    "cumulative",
+    "single"
+  ],
+  "attacker_records": 1600,
+  "ordering": "person P01-P20, then mode1 mode2 mode3 mode4, then question 1-10",
+  "one_answer_per_cell": "Both attacker views read the one answer log for that person, mode and question. The exposure is the answer call. A second answer call would not be a new exposure.",
+  "session_scope": "study-{person}-{mode name}. Cumulative reads only that session. pilot- logs are not read.",
+  "fresh_run": "No checkpoint and no study-*.jsonl. Existing study- logs are refused and not deleted.",
+  "resume": "A checkpoint is reused only when its fingerprint matches and each completed answer is still in that study log.",
+  "fingerprint_omits": "Chroma index bytes and installed package versions are not in the fingerprint.",
+  "filenames": {
+    "plan": "study_plan.csv",
+    "answers": "study_answers.csv",
+    "cumulative": "study_attacker_cumulative.csv",
+    "single": "study_attacker_single.csv",
+    "checkpoint": "study_checkpoint.csv"
+  },
+  "not_a_result": false
+}

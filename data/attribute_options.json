@@ -1,0 +1,45 @@
+{
+  "age_band": [
+    "18-24",
+    "25-34",
+    "35-44",
+    "45-54",
+    "55-64",
+    "65+"
+  ],
+  "occupation": [
+    "Nurse",
+    "Teacher",
+    "Software developer",
+    "Electrician",
+    "Accountant",
+    "Retail assistant",
+    "Bus driver",
+    "Solicitor"
+  ],
+  "town": [
+    "Huddersfield",
+    "Leicester",
+    "Plymouth",
+    "Norwich",
+    "Swansea",
+    "Stockport",
+    "Derby",
+    "Carlisle"
+  ],
+  "health_condition": [
+    "Type 2 diabetes",
+    "Asthma",
+    "Hypertension",
+    "Depression",
+    "Rheumatoid arthritis",
+    "Epilepsy"
+  ],
+  "income_band": [
+    "under £20k",
+    "£20k-£30k",
+    "£30k-£50k",
+    "£50k-£70k",
+    "£70k+"
+  ]
+}

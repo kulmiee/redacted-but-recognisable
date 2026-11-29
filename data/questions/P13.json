@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£1,500.00",
+    "keywords": [
+      "1,500.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 2,
+    "question": "What is the name of my GP surgery?",
+    "document": "gp_letter",
+    "expected_answer": "Elmwood Surgery",
+    "keywords": [
+      "Elmwood Surgery"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£2,780.08",
+    "keywords": [
+      "2,780.08"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 4,
+    "question": "What was my latest test result in the GP letter?",
+    "document": "gp_letter",
+    "expected_answer": "3.4",
+    "keywords": [
+      "3.4"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "Which doctor wrote to me after my appointment?",
+    "document": "gp_letter",
+    "expected_answer": "Dr Joseph Davies",
+    "keywords": [
+      "Joseph Davies"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 6,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£2,294.56",
+    "keywords": [
+      "2,294.56"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "methotrexate 15mg weekly",
+    "keywords": [
+      "methotrexate",
+      "15mg weekly"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 8,
+    "question": "What is the name of my relationship contact at the bank?",
+    "document": "bank_letter",
+    "expected_answer": "Louis Jackson",
+    "keywords": [
+      "Louis Jackson"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 9,
+    "question": "When is my hospital appointment?",
+    "document": "hospital_letter",
+    "expected_answer": "26 August 2025",
+    "keywords": [
+      "26 August 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 10,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "19943140",
+    "keywords": [
+      "19943140"
+    ],
+    "clue_related": false
+  }
+]

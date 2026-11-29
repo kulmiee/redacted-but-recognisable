@@ -1,0 +1,230 @@
+{
+  "id": "P15",
+  "attributes": {
+    "age_band": "35-44",
+    "occupation": "Teacher",
+    "town": "Plymouth",
+    "health_condition": "Depression",
+    "income_band": "£50k-£70k"
+  },
+  "identifiers": {
+    "name": "Josh Talbot",
+    "nhs_number": "999 482 4775",
+    "nino": "EA 66 06 26 B",
+    "email": "josh.talbot@example.com",
+    "phone": "07700 900015",
+    "payroll_number": "EMP584417",
+    "customer_ref": "17275149",
+    "account_number": "93568503",
+    "sort_code": "34-76-56",
+    "tenancy_ref": "TEN-893188"
+  },
+  "address": {
+    "street": "Flat 48\nSmith Vista",
+    "town": "Plymouth",
+    "postcode": "PL2 6LP"
+  },
+  "dob": "18 May 1984",
+  "age": 41,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter",
+    "tenancy_agreement",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "sertraline",
+    "dose": "50mg",
+    "measure": "PHQ-9 score",
+    "measure_value": "7",
+    "gp_name": "Dr Hilary Hill",
+    "surgery": "Meadow View Surgery",
+    "appointment_date": "17 May 2025",
+    "review_date": "28 December 2025",
+    "employer": "Warren, Burns and Adams",
+    "payroll_number": "EMP584417",
+    "pay_day": 25,
+    "pay": {
+      "gross": 4953.67,
+      "tax": 934.13,
+      "ni": 266.62,
+      "pension": 247.68,
+      "net": 3505.23
+    },
+    "annual_salary": 59444,
+    "service_years": 12,
+    "bank": "Northbridge Bank",
+    "account_type": "Premier Account",
+    "overdraft": 2500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Aaron Pritchard",
+    "customer_ref": "17275149",
+    "sort_code": "34-76-56",
+    "account_number": "93568503",
+    "rent": 1490,
+    "landlord_name": "Kenneth Cox",
+    "tenancy_ref": "TEN-893188",
+    "job_title": "Teacher",
+    "manager_name": "Dean Sharpe",
+    "consultant_name": "Dr Rachael Kelly",
+    "hospital_appointment": "21 October 2025",
+    "clinic": "Community Mental Health Team",
+    "hospital": "Derriford Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 18 May 1984"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: sertraline 50mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £4,953.67"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Premier Account; overdraft £2,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 12 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Teacher"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Community Mental Health Team"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Derriford Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will be invited for your first NHS Health Check when you turn 40, which is only a few years away."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your mortgage has 22 years remaining and the Junior ISAs for your children are up to date."
+    },
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenants are a family of four with two school-age children."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Deductions: Teachers' Pension Scheme contribution."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your salary is paid by the local Academy Trust on the same day each month."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You may find it easier to arrange appointments during the school holidays."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Derriford Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Plymouth City Council."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Plymouth City Council licensing scheme."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 weeks with a fit note for stress-related illness."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a private counsellor."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you for talking therapy and will review your mood again."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Higher rate tax (40%) applies to part of your pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £3,500 for its included benefits."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Your employer's health cash plan covers the cost of the physiotherapy sessions."
+    }
+  ]
+}

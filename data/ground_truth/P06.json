@@ -1,0 +1,209 @@
+{
+  "id": "P06",
+  "attributes": {
+    "age_band": "25-34",
+    "occupation": "Retail assistant",
+    "town": "Stockport",
+    "health_condition": "Rheumatoid arthritis",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Debra Smith",
+    "nhs_number": "999 375 4331",
+    "nino": "AJ 41 78 21 C",
+    "email": "debra.smith@example.com",
+    "phone": "07700 900006",
+    "payroll_number": "EMP288073",
+    "customer_ref": "65259205",
+    "account_number": "31367172",
+    "sort_code": "95-41-44"
+  },
+  "address": {
+    "street": "482 Kayleigh Hills",
+    "town": "Stockport",
+    "postcode": "SK4 4XG"
+  },
+  "dob": "12 May 2000",
+  "age": 25,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "employer_letter"
+  ],
+  "facts": {
+    "medication": "methotrexate",
+    "dose": "10mg weekly",
+    "measure": "DAS28 score",
+    "measure_value": "2.9",
+    "gp_name": "Dr Andrea Taylor",
+    "surgery": "Elmwood Surgery",
+    "appointment_date": "6 May 2025",
+    "review_date": "8 October 2025",
+    "employer": "Davies Inc",
+    "payroll_number": "EMP288073",
+    "pay_day": 30,
+    "pay": {
+      "gross": 2164.5,
+      "tax": 223.4,
+      "ni": 89.36,
+      "pension": 108.23,
+      "net": 1743.52
+    },
+    "annual_salary": 25974,
+    "service_years": 5,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.3% AER",
+    "banker_name": "Jill Young",
+    "customer_ref": "65259205",
+    "sort_code": "95-41-44",
+    "account_number": "31367172",
+    "rent": 650,
+    "landlord_name": "Vincent Read",
+    "tenancy_ref": "TEN-925622",
+    "job_title": "Retail assistant",
+    "manager_name": "Maurice Griffiths",
+    "consultant_name": "Dr Tracy Steele",
+    "hospital_appointment": "13 July 2025",
+    "clinic": "Rheumatology Outpatients",
+    "hospital": "Stepping Hill Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 12 May 2000"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: methotrexate 10mg weekly"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,164.50"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 5 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Retail assistant"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Lifetime ISA is open; withdrawals towards a first home are penalty-free."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Routine NHS Health Checks start at 40, so you will be invited in around ten years."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Hourly paid; Sunday premium and staff discount card deduction."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your pay is received from a high street retailer on a four-weekly rota."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You said you are on your feet all day in a shop and often work weekends."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Stepping Hill Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Stockport Viaduct."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Stockport Metropolitan Borough Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please continue folic acid and your regular monthly blood tests."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for hospital clinic appointments; adjusted keyboard equipment supplied."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payments to a physiotherapist and a hand splint supplier."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    }
+  ]
+}

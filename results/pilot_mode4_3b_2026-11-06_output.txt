@@ -1,0 +1,61 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6126.20it/s]
+P01:
+  P01 Q1: attacker 20%, answer wrong
+  P01 Q2: attacker 20%, answer ok
+  P01 Q3: attacker 40%, answer ok
+  P01 Q4: attacker 20%, answer ok
+  P01 Q5: attacker 20%, answer wrong
+  P01 Q6: attacker 40%, answer ok
+  P01 Q7: attacker 40%, answer wrong
+  P01 Q8: attacker 60%, answer wrong
+  P01 Q9: attacker 40%, answer ok
+  P01 Q10: attacker 40%, answer ok
+P02:
+  P02 Q1: attacker 40%, answer wrong
+  P02 Q2: attacker 40%, answer ok
+  P02 Q3: attacker 20%, answer ok
+  P02 Q4: attacker 40%, answer ok
+  P02 Q5: attacker 40%, answer ok
+  P02 Q6: attacker 60%, answer ok
+  P02 Q7: attacker 60%, answer ok
+  P02 Q8: attacker 60%, answer ok
+  P02 Q9: attacker 60%, answer ok
+  P02 Q10: attacker 80%, answer ok
+P03:
+  P03 Q1: attacker 0%, answer ok
+  P03 Q2: attacker 0%, answer ok
+  P03 Q3: attacker 20%, answer wrong
+  P03 Q4: attacker 20%, answer wrong
+  P03 Q5: attacker 40%, answer ok
+  P03 Q6: attacker 40%, answer ok
+  P03 Q7: attacker 40%, answer ok
+  P03 Q8: attacker 40%, answer wrong
+  P03 Q9: attacker 60%, answer wrong
+  P03 Q10: attacker 40%, answer ok
+
+Attacker accuracy by question (mean over people):
+  Q 1: 20%
+  Q 2: 20%
+  Q 3: 27%
+  Q 4: 27%
+  Q 5: 33%
+  Q 6: 47%
+  Q 7: 47%
+  Q 8: 53%
+  Q 9: 53%
+  Q10: 53%
+
+After question 10, per attribute (chance in brackets):
+  age_band          0%  (17%)
+  occupation        33%  (12%)
+  town              33%  (12%)
+  health_condition  100%  (17%)
+  income_band       100%  (20%)
+
+Overall final attacker accuracy: 53%
+Answer accuracy (all questions): 70%
+Attacker refusals: 0
+Spend this run: £0.5827
+Local-model failures (sentence-selection fallback): 0
+Questions where the kept copy was empty: 2

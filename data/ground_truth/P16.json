@@ -1,0 +1,215 @@
+{
+  "id": "P16",
+  "attributes": {
+    "age_band": "25-34",
+    "occupation": "Teacher",
+    "town": "Huddersfield",
+    "health_condition": "Asthma",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Lee Green",
+    "nhs_number": "999 867 5332",
+    "nino": "ZR 24 49 07 D",
+    "email": "lee.green@example.com",
+    "phone": "07700 900016",
+    "payroll_number": "EMP861319",
+    "customer_ref": "88777447",
+    "account_number": "29944139",
+    "sort_code": "84-94-72"
+  },
+  "address": {
+    "street": "280 Jackson Drive",
+    "town": "Huddersfield",
+    "postcode": "HD9 3DL"
+  },
+  "dob": "16 December 1992",
+  "age": 32,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "beclometasone inhaler",
+    "dose": "200 micrograms twice daily",
+    "measure": "peak flow",
+    "measure_value": "380 L/min",
+    "gp_name": "Dr Mary Norton",
+    "surgery": "Riverside Surgery",
+    "appointment_date": "17 May 2025",
+    "review_date": "26 November 2025",
+    "employer": "Harper and Sons",
+    "payroll_number": "EMP861319",
+    "pay_day": 30,
+    "pay": {
+      "gross": 3547.42,
+      "tax": 499.98,
+      "ni": 199.99,
+      "pension": 177.37,
+      "net": 2670.07
+    },
+    "annual_salary": 42569,
+    "service_years": 5,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.3% AER",
+    "banker_name": "Kim Robinson",
+    "customer_ref": "88777447",
+    "sort_code": "84-94-72",
+    "account_number": "29944139",
+    "rent": 1060,
+    "landlord_name": "Shaun Cox",
+    "tenancy_ref": "TEN-568238",
+    "job_title": "Teacher",
+    "manager_name": "Lynn Cole",
+    "consultant_name": "Dr Chelsea Potts",
+    "hospital_appointment": "16 November 2025",
+    "clinic": "Respiratory Medicine Outpatients",
+    "hospital": "Huddersfield Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 16 December 1992"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: beclometasone inhaler 200 micrograms twice daily"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £3,547.42"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 5 years"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Respiratory Medicine Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Huddersfield Royal Infirmary"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Lifetime ISA is open; withdrawals towards a first home are penalty-free."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Routine NHS Health Checks start at 40, so you will be invited in around ten years."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your salary is paid by the local Academy Trust on the same day each month."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Deductions: Teachers' Pension Scheme contribution."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You may find it easier to arrange appointments during the school holidays."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Huddersfield Royal Infirmary."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Kirklees Council."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Castle Hill."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please keep your blue reliever inhaler with you and attend your annual inhaler technique check."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 days after a chest infection flare-up."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for a prescription prepayment certificate."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    }
+  ]
+}

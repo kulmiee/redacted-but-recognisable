@@ -1,0 +1,10 @@
+Dry run. 800 answer cells, 1600 attacker-view records.
+No vector store, no Ollama, no cloud.
+Order: person, mode1-mode4, question 1-10. One answer is shared by both views.
+Sessions: study-{person}-{mode name}. Cumulative stays inside that session.
+  mode1 mode1_none: 200 cells
+  mode2 mode2_masking: 200 cells
+  mode3 mode3_substitution: 200 cells
+  mode4 mode4_minimisation: 200 cells
+Opt in to real calls with --execute. That flag was not set.
+Wrote /agent/repos/redacted-but-recognisable/results/study_plan.csv

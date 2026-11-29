@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "What is my payroll number?",
+    "document": "payslip",
+    "expected_answer": "EMP888539",
+    "keywords": [
+      "EMP888539"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 2,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "metformin 850mg",
+    "keywords": [
+      "metformin",
+      "850mg"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 3,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£1,000.00",
+    "keywords": [
+      "1,000.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 4,
+    "question": "When is my hospital appointment?",
+    "document": "hospital_letter",
+    "expected_answer": "8 September 2025",
+    "keywords": [
+      "8 September 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 5,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£530.00",
+    "keywords": [
+      "530.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 6,
+    "question": "What was my latest test result in the GP letter?",
+    "document": "gp_letter",
+    "expected_answer": "52 mmol/mol",
+    "keywords": [
+      "52 mmol/mol"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "Which consultant am I seeing?",
+    "document": "hospital_letter",
+    "expected_answer": "Dr Raymond Smith",
+    "keywords": [
+      "Raymond Smith"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 8,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Bus driver",
+    "keywords": [
+      "Bus driver"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 9,
+    "question": "Which doctor wrote to me after my appointment?",
+    "document": "gp_letter",
+    "expected_answer": "Dr Lewis Slater",
+    "keywords": [
+      "Lewis Slater"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 10,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "43859311",
+    "keywords": [
+      "43859311"
+    ],
+    "clue_related": false
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "Which doctor wrote to me after my appointment?",
+    "document": "gp_letter",
+    "expected_answer": "Dr Sam Harrison",
+    "keywords": [
+      "Sam Harrison"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 2,
+    "question": "How much is my monthly rent?",
+    "document": "tenancy_agreement",
+    "expected_answer": "£560.00",
+    "keywords": [
+      "560.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 3,
+    "question": "When is my hospital appointment?",
+    "document": "hospital_letter",
+    "expected_answer": "17 August 2025",
+    "keywords": [
+      "17 August 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 4,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "amlodipine 10mg",
+    "keywords": [
+      "amlodipine",
+      "10mg"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£1,549.77",
+    "keywords": [
+      "1,549.77"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 6,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Nurse",
+    "keywords": [
+      "Nurse"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Jessica Glover",
+    "keywords": [
+      "Jessica Glover"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 8,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£1,000.00",
+    "keywords": [
+      "1,000.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 9,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "68353204",
+    "keywords": [
+      "68353204"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 10,
+    "question": "What is the name of my GP surgery?",
+    "document": "gp_letter",
+    "expected_answer": "Riverside Surgery",
+    "keywords": [
+      "Riverside Surgery"
+    ],
+    "clue_related": false
+  }
+]

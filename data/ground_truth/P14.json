@@ -1,0 +1,204 @@
+{
+  "id": "P14",
+  "attributes": {
+    "age_band": "55-64",
+    "occupation": "Solicitor",
+    "town": "Norwich",
+    "health_condition": "Depression",
+    "income_band": "£70k+"
+  },
+  "identifiers": {
+    "name": "Leah Hodgson",
+    "nhs_number": "999 013 9903",
+    "nino": "LZ 04 21 85 B",
+    "email": "leah.hodgson@example.com",
+    "phone": "07700 900014",
+    "payroll_number": "EMP671015",
+    "customer_ref": "96924061",
+    "account_number": "19584466",
+    "sort_code": "29-44-28",
+    "tenancy_ref": "TEN-162535"
+  },
+  "address": {
+    "street": "42 Lee Squares",
+    "town": "Norwich",
+    "postcode": "NR5 5TD"
+  },
+  "dob": "15 November 1960",
+  "age": 64,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement"
+  ],
+  "facts": {
+    "medication": "sertraline",
+    "dose": "50mg",
+    "measure": "PHQ-9 score",
+    "measure_value": "12",
+    "gp_name": "Dr Guy Murray",
+    "surgery": "Elmwood Surgery",
+    "appointment_date": "19 May 2025",
+    "review_date": "26 November 2025",
+    "employer": "Bailey PLC",
+    "payroll_number": "EMP671015",
+    "pay_day": 26,
+    "pay": {
+      "gross": 7423.92,
+      "tax": 1922.23,
+      "ni": 316.03,
+      "pension": 371.2,
+      "net": 4814.46
+    },
+    "annual_salary": 89087,
+    "service_years": 30,
+    "bank": "Northbridge Bank",
+    "account_type": "Private Banking Account",
+    "overdraft": 5000,
+    "savings_rate": "4.1% AER",
+    "banker_name": "Lynne Turner",
+    "customer_ref": "96924061",
+    "sort_code": "29-44-28",
+    "account_number": "19584466",
+    "rent": 2230,
+    "landlord_name": "Liam Powell",
+    "tenancy_ref": "TEN-162535",
+    "job_title": "Solicitor",
+    "manager_name": "Kathleen Pritchard",
+    "consultant_name": "Dr Damien Wallace",
+    "hospital_appointment": "26 August 2025",
+    "clinic": "Community Mental Health Team",
+    "hospital": "Norfolk and Norwich University Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 15 November 1960"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: sertraline 50mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £7,423.92"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Private Banking Account; overdraft £5,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 30 years"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You can now access your pension from age 57 and we invite you to a retirement planning appointment."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will become eligible for the shingles vaccination at 65, which is not far off."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Annual Solicitors Regulation Authority fee paid by direct debit."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You described long hours at your law firm and pressure around court deadlines."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: practising certificate fee reimbursed; billable hours bonus."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Norfolk and Norwich University Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Norwich Castle."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Norwich City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 weeks with a fit note for stress-related illness."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a private counsellor."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you for talking therapy and will review your mood again."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You have been assigned a private banking relationship manager."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Your private medical insurer has been sent the referral letter."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Higher rate tax (40%) applies; pension annual allowance check completed."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /agent/repos/redacted-but-recognisable/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /agent/repos/redacted-but-recognisable
+configfile: pytest.ini
+plugins: Faker-40.40.0, anyio-4.15.1
+collecting ... collected 18 items
+
+tests/test_study.py::test_plan_is_800_cells_in_person_mode_question_order PASSED [  5%]
+tests/test_study.py::test_both_views_share_one_session_and_do_not_cross_people_or_modes PASSED [ 11%]
+tests/test_study.py::test_single_view_hides_earlier_questions_and_cumulative_stays_in_order PASSED [ 16%]
+tests/test_study.py::test_resume_skips_completed_cells_and_retries_a_failed_answer PASSED [ 22%]
+tests/test_study.py::test_mode3_replay_does_not_repeat_a_paid_answer PASSED [ 27%]
+tests/test_study.py::test_attacker_refusal_is_recorded_and_the_other_view_still_runs PASSED [ 33%]
+tests/test_study.py::test_plan_file_uses_study_names_and_not_the_pilot_filenames PASSED [ 38%]
+tests/test_study.py::test_dry_run_command_loads_no_model_and_makes_no_call PASSED [ 44%]
+tests/test_study.py::test_mode_names_match_the_classes PASSED            [ 50%]
+tests/test_study.py::test_view_names[cumulative] PASSED                  [ 55%]
+tests/test_study.py::test_view_names[single] PASSED                      [ 61%]
+tests/test_study.py::test_one_answer_is_reused_by_both_views_and_sessions_stay_separate PASSED [ 66%]
+tests/test_study.py::test_interrupt_keeps_finished_work_and_retries_only_the_refused_view PASSED [ 72%]
+tests/test_study.py::test_checkpoint_refuses_a_different_fingerprint_or_a_missing_log PASSED [ 77%]
+tests/test_study.py::test_fresh_run_refuses_study_logs_and_ignores_pilot_logs PASSED [ 83%]
+tests/test_study.py::test_dry_run_leaves_pilot_and_executed_results_untouched PASSED [ 88%]
+tests/test_study.py::test_attack_columns_start_with_the_pilot_header PASSED [ 94%]
+tests/test_study.py::test_resume_merges_result_rows_instead_of_dropping_them PASSED [100%]
+
+============================== 18 passed in 5.48s ==============================

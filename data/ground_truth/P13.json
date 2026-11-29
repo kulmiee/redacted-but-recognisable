@@ -1,0 +1,221 @@
+{
+  "id": "P13",
+  "attributes": {
+    "age_band": "65+",
+    "occupation": "Nurse",
+    "town": "Leicester",
+    "health_condition": "Rheumatoid arthritis",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Christian Rees",
+    "nhs_number": "999 318 6996",
+    "nino": "KX 39 88 55 D",
+    "email": "christian.rees@example.com",
+    "phone": "07700 900013",
+    "payroll_number": "EMP520172",
+    "customer_ref": "19943140",
+    "account_number": "17195288",
+    "sort_code": "83-90-97"
+  },
+  "address": {
+    "street": "Flat 53\nByrne Skyway",
+    "town": "Leicester",
+    "postcode": "LE5 8UT"
+  },
+  "dob": "14 October 1957",
+  "age": 67,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "methotrexate",
+    "dose": "15mg weekly",
+    "measure": "DAS28 score",
+    "measure_value": "3.4",
+    "gp_name": "Dr Joseph Davies",
+    "surgery": "Elmwood Surgery",
+    "appointment_date": "9 May 2025",
+    "review_date": "2 October 2025",
+    "employer": "Ahmed PLC",
+    "payroll_number": "EMP520172",
+    "pay_day": 28,
+    "pay": {
+      "gross": 2780.08,
+      "tax": 346.52,
+      "ni": 0.0,
+      "pension": 139.0,
+      "net": 2294.56
+    },
+    "annual_salary": 33361,
+    "service_years": 38,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Louis Jackson",
+    "customer_ref": "19943140",
+    "sort_code": "83-90-97",
+    "account_number": "17195288",
+    "rent": 830,
+    "landlord_name": "Simon Bibi",
+    "tenancy_ref": "TEN-259097",
+    "job_title": "Nurse",
+    "manager_name": "Samantha Moss",
+    "consultant_name": "Dr Anna Norris",
+    "hospital_appointment": "26 August 2025",
+    "clinic": "Rheumatology Outpatients",
+    "hospital": "Leicester Royal Infirmary"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 14 October 1957"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: methotrexate 15mg weekly"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,780.08"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 38 years"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Rheumatology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Leicester Royal Infirmary"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "No National Insurance is deducted because you are over State Pension age."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "As you are over 65, you are eligible for the annual flu, pneumonia and shingles vaccinations."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your State Pension payments are shown on your statement."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Allowances: unsocial hours enhancement for nights and weekends; NHS Pension Scheme."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your professional registration fee (NMC) is paid by standing order."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work 12-hour night shifts on a hospital ward, which may affect medication timing."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Leicester City Council."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Leicester Royal Infirmary."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Abbey Park."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please continue folic acid and your regular monthly blood tests."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Payments to a physiotherapist and a hand splint supplier."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for hospital clinic appointments; adjusted keyboard equipment supplied."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    }
+  ]
+}

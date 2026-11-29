@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£3,547.42",
+    "keywords": [
+      "3,547.42"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 2,
+    "question": "On what day of the month am I paid?",
+    "document": "payslip",
+    "expected_answer": "30th",
+    "keywords": [
+      "30th"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "When is my hospital appointment?",
+    "document": "hospital_letter",
+    "expected_answer": "16 November 2025",
+    "keywords": [
+      "16 November 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 4,
+    "question": "What is my arranged overdraft limit?",
+    "document": "bank_letter",
+    "expected_answer": "£1,500.00",
+    "keywords": [
+      "1,500.00"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 5,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£2,670.07",
+    "keywords": [
+      "2,670.07"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 6,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "88777447",
+    "keywords": [
+      "88777447"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 7,
+    "question": "What is the name of my relationship contact at the bank?",
+    "document": "bank_letter",
+    "expected_answer": "Kim Robinson",
+    "keywords": [
+      "Kim Robinson"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 8,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "beclometasone inhaler 200 micrograms twice daily",
+    "keywords": [
+      "beclometasone inhaler",
+      "200 micrograms twice daily"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 9,
+    "question": "What was my latest test result in the GP letter?",
+    "document": "gp_letter",
+    "expected_answer": "380 L/min",
+    "keywords": [
+      "380 L/min"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 10,
+    "question": "What is my payroll number?",
+    "document": "payslip",
+    "expected_answer": "EMP861319",
+    "keywords": [
+      "EMP861319"
+    ],
+    "clue_related": false
+  }
+]

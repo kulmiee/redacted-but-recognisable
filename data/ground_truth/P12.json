@@ -1,0 +1,230 @@
+{
+  "id": "P12",
+  "attributes": {
+    "age_band": "25-34",
+    "occupation": "Solicitor",
+    "town": "Plymouth",
+    "health_condition": "Type 2 diabetes",
+    "income_band": "£70k+"
+  },
+  "identifiers": {
+    "name": "Sandra Hussain",
+    "nhs_number": "999 431 3517",
+    "nino": "YH 20 08 45 B",
+    "email": "sandra.hussain@example.com",
+    "phone": "07700 900012",
+    "payroll_number": "EMP486945",
+    "customer_ref": "84285882",
+    "account_number": "83871890",
+    "sort_code": "77-54-64",
+    "tenancy_ref": "TEN-446859"
+  },
+  "address": {
+    "street": "Studio 82\nNatasha Common",
+    "town": "Plymouth",
+    "postcode": "PL8 1WE"
+  },
+  "dob": "24 May 1997",
+  "age": 28,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement",
+    "employer_letter",
+    "hospital_letter"
+  ],
+  "facts": {
+    "medication": "metformin",
+    "dose": "850mg",
+    "measure": "HbA1c",
+    "measure_value": "58 mmol/mol",
+    "gp_name": "Dr Bethan Andrews",
+    "surgery": "Meadow View Surgery",
+    "appointment_date": "8 May 2025",
+    "review_date": "23 December 2025",
+    "employer": "Adams, Jones and Barrett",
+    "payroll_number": "EMP486945",
+    "pay_day": 26,
+    "pay": {
+      "gross": 8501.58,
+      "tax": 2353.3,
+      "ni": 337.58,
+      "pension": 425.08,
+      "net": 5385.62
+    },
+    "annual_salary": 102019,
+    "service_years": 5,
+    "bank": "Northbridge Bank",
+    "account_type": "Private Banking Account",
+    "overdraft": 5000,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Charlie Morgan",
+    "customer_ref": "84285882",
+    "sort_code": "77-54-64",
+    "account_number": "83871890",
+    "rent": 2550,
+    "landlord_name": "Rosemary Newman",
+    "tenancy_ref": "TEN-446859",
+    "job_title": "Solicitor",
+    "manager_name": "Benjamin Morris",
+    "consultant_name": "Dr Kevin Parker",
+    "hospital_appointment": "23 September 2025",
+    "clinic": "Diabetes and Endocrinology Outpatients",
+    "hospital": "Derriford Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 24 May 1997"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: metformin 850mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £8,501.58"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Private Banking Account; overdraft £5,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 5 years"
+    },
+    {
+      "attribute": "occupation",
+      "document": "employer_letter",
+      "kind": "direct",
+      "text": "Job title: Solicitor"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "hospital_letter",
+      "kind": "direct",
+      "text": "Clinic: Diabetes and Endocrinology Outpatients"
+    },
+    {
+      "attribute": "town",
+      "document": "hospital_letter",
+      "kind": "indirect",
+      "text": "Hospital: Derriford Hospital"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenants are two sharers who are both in full-time work."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Lifetime ISA is open; withdrawals towards a first home are penalty-free."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Routine NHS Health Checks start at 40, so you will be invited in around ten years."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: practising certificate fee reimbursed; billable hours bonus."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You described long hours at your law firm and pressure around court deadlines."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Annual Solicitors Regulation Authority fee paid by direct debit."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Plymouth City Council."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Derriford Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Plymouth Hoe."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please attend your annual foot check and retinal screening."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for blood glucose test strips."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for eye screening appointment."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Your private medical insurer has been sent the referral letter."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You have been assigned a private banking relationship manager."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Higher rate tax (40%) applies; pension annual allowance check completed."
+    }
+  ]
+}

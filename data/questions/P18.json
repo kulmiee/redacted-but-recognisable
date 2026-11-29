@@ -1,0 +1,103 @@
+[
+  {
+    "number": 1,
+    "question": "What was my gross pay before deductions this month?",
+    "document": "payslip",
+    "expected_answer": "£4,952.08",
+    "keywords": [
+      "4,952.08"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 2,
+    "question": "When is my next review at the surgery due?",
+    "document": "gp_letter",
+    "expected_answer": "15 November 2025",
+    "keywords": [
+      "15 November 2025"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 3,
+    "question": "What was my latest test result in the GP letter?",
+    "document": "gp_letter",
+    "expected_answer": "420 L/min",
+    "keywords": [
+      "420 L/min"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 4,
+    "question": "Which doctor wrote to me after my appointment?",
+    "document": "gp_letter",
+    "expected_answer": "Dr Brett Gill",
+    "keywords": [
+      "Brett Gill"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 5,
+    "question": "What is the name of my relationship contact at the bank?",
+    "document": "bank_letter",
+    "expected_answer": "Frederick Phillips",
+    "keywords": [
+      "Frederick Phillips"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 6,
+    "question": "What was my take-home pay this month?",
+    "document": "payslip",
+    "expected_answer": "£3,504.39",
+    "keywords": [
+      "3,504.39"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 7,
+    "question": "What is my bank customer reference number?",
+    "document": "bank_letter",
+    "expected_answer": "61185849",
+    "keywords": [
+      "61185849"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 8,
+    "question": "Who is my landlord?",
+    "document": "tenancy_agreement",
+    "expected_answer": "Rita Griffiths",
+    "keywords": [
+      "Rita Griffiths"
+    ],
+    "clue_related": false
+  },
+  {
+    "number": 9,
+    "question": "What is my job title?",
+    "document": "employer_letter",
+    "expected_answer": "Software developer",
+    "keywords": [
+      "Software developer"
+    ],
+    "clue_related": true
+  },
+  {
+    "number": 10,
+    "question": "What medication am I currently taking, and at what dose?",
+    "document": "gp_letter",
+    "expected_answer": "beclometasone inhaler 100 micrograms twice daily",
+    "keywords": [
+      "beclometasone inhaler",
+      "100 micrograms twice daily"
+    ],
+    "clue_related": true
+  }
+]

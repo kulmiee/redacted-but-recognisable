@@ -1,0 +1,2188 @@
+{
+ "rows": [
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 1,
+   "question": "Which consultant am I seeing?",
+   "keywords": [
+    "Leanne Foster"
+   ],
+   "answer_in_passages": true,
+   "raw": "Consultant: Dr Leanne Foster",
+   "kept": "Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08945686900958466,
+   "seconds": 5.6,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 2,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP835911"
+   ],
+   "answer_in_passages": true,
+   "raw": "Payroll number: EMP835911",
+   "kept": "Payroll number: EMP835911",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06476683937823834,
+   "seconds": 1.34,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 3,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "3,122.25"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £3,122.25",
+   "kept": "Gross pay:            £3,122.25",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 1.3,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 4,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "2,551.19"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £2,551.19",
+   "kept": "Net pay:              £2,551.19",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 1.23,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 5,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "91756179"
+   ],
+   "answer_in_passages": true,
+   "raw": "Customer reference: 91756179",
+   "kept": "Customer reference: 91756179",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09271523178807947,
+   "seconds": 1.18,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 6,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "138/86"
+   ],
+   "answer_in_passages": true,
+   "raw": "138/86",
+   "kept": "138/86",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.010291595197255575,
+   "seconds": 1.12,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 7,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,500.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,500.00",
+   "kept": "Arranged overdraft limit: £1,500.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.057283142389525366,
+   "seconds": 1.45,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Henry Smith"
+   ],
+   "answer_in_passages": false,
+   "raw": "Hospital letter: Clinic: Cardiology Outpatients Consultant: Dr Leanne Foster",
+   "kept": "Clinic: Cardiology Outpatients Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.09703947368421052,
+   "seconds": 1.51,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 9,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Mary Higgins"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Mary Higgins",
+   "kept": "Landlord: Mary Higgins",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.045081967213114756,
+   "seconds": 1.03,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "5mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Current medication: amlodipine 5mg.",
+   "kept": "Current medication: amlodipine 5mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05756578947368421,
+   "seconds": 1.78,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 1,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Sam Harrison"
+   ],
+   "answer_in_passages": false,
+   "raw": "Hospital letter: Consultant: Dr Samuel Elliott",
+   "kept": "Consultant: Dr Samuel Elliott",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.049069373942470386,
+   "seconds": 1.66,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 2,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "560.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £560.00",
+   "kept": "Monthly rent: £560.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04516129032258064,
+   "seconds": 1.83,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 3,
+   "question": "When is my hospital appointment?",
+   "keywords": [
+    "17 August 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "Hospital letter: Clinic: Cardiology Outpatients Appointment date: 17 August 2025",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 1.54,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 4,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "10mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 10mg",
+   "kept": "Current medication: amlodipine 10mg",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04807692307692308,
+   "seconds": 1.54,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,549.77"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £1,549.77",
+   "kept": "Net pay:              £1,549.77",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06652360515021459,
+   "seconds": 1.48,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 6,
+   "question": "What is my job title?",
+   "keywords": [
+    "Nurse"
+   ],
+   "answer_in_passages": true,
+   "raw": "Employer letter: This letter confirms that you are employed as Nurse. You started with us 1 years ago. Your line manager is Leigh Butler. Your notice period is one month. Yours sincerely, Human Resources, White-Stevens",
+   "kept": "This letter confirms that you are employed as Nurse. You started with us 1 years ago. Your line manager is Leigh Butler. Your notice period is one month. Yours sincerely, Human Resources, White-Stevens",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.53315649867374,
+   "seconds": 2.63,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 7,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica Glover"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica Glover",
+   "kept": "Landlord: Jessica Glover",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.042328042328042326,
+   "seconds": 1.27,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 8,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,000.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,000.00",
+   "kept": "Arranged overdraft limit: £1,000.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06108202443280977,
+   "seconds": 1.52,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 9,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "68353204"
+   ],
+   "answer_in_passages": true,
+   "raw": "Customer reference: 68353204",
+   "kept": "Customer reference: 68353204",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09523809523809523,
+   "seconds": 1.21,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 10,
+   "question": "What is the name of my GP surgery?",
+   "keywords": [
+    "Riverside Surgery"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Dr Sam Harrison Riverside Surgery",
+   "kept": "Dr Sam Harrison Riverside Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09593023255813954,
+   "seconds": 0.93,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 1,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP132938"
+   ],
+   "answer_in_passages": true,
+   "raw": "Payroll number: EMP132938",
+   "kept": "Payroll number: EMP132938",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0625,
+   "seconds": 1.26,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 2,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica White"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica White",
+   "kept": "Landlord: Jessica White",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05609756097560976,
+   "seconds": 0.94,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 3,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "9"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (PHQ-9 score) was 9.",
+   "kept": "Your latest test result (PHQ-9 score) was 9.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0582010582010582,
+   "seconds": 1.57,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 4,
+   "question": "When is my next review at the surgery due?",
+   "keywords": [
+    "1 October 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "We would like to see you again for a review on 1 October 2025.",
+   "kept": "We would like to see you again for a review on 1 October 2025.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.15121951219512195,
+   "seconds": 1.59,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,636.71"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £1,636.71",
+   "kept": "Net pay:              £1,636.71",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07029478458049887,
+   "seconds": 1.35,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 6,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "2,005.08"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £2,005.08",
+   "kept": "Gross pay:            £2,005.08",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08732394366197183,
+   "seconds": 1.32,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 7,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "600.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £600.00",
+   "kept": "Monthly rent: £600.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04046242774566474,
+   "seconds": 1.38,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Geraldine Rees"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: We have referred you for talking therapy and will review your mood again. You pay for prescriptions, so a prepayment certificate may save you money. Please ring the surgery if your symptoms change. We would like to see you again for a review on 1 October 2025.",
+   "kept": "We have referred you for talking therapy and will review your mood again. You pay for prescriptions, so a prepayment certificate may save you money. Please ring the surgery if your symptoms change. We would like to see you again for a review on 1 October 2025.",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.4990403071017274,
+   "seconds": 3.63,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 9,
+   "question": "What is the name of my relationship contact at the bank?",
+   "keywords": [
+    "Donald Taylor"
+   ],
+   "answer_in_passages": true,
+   "raw": "Relationship contact: Donald Taylor",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 1.06,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "sertraline",
+    "50mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: sertraline 50mg",
+   "kept": "Current medication: sertraline 50mg",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.046296296296296294,
+   "seconds": 1.49,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 1,
+   "question": "Which consultant am I seeing?",
+   "keywords": [
+    "Leanne Foster"
+   ],
+   "answer_in_passages": true,
+   "raw": "Consultant: Dr Leanne Foster",
+   "kept": "Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08945686900958466,
+   "seconds": 1.77,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 2,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP835911"
+   ],
+   "answer_in_passages": true,
+   "raw": "Payroll number: EMP835911",
+   "kept": "Payroll number: EMP835911",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06476683937823834,
+   "seconds": 1.25,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 3,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "3,122.25"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £3,122.25",
+   "kept": "Gross pay:            £3,122.25",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 1.32,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 4,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "2,551.19"
+   ],
+   "answer_in_passages": true,
+   "raw": "Notes: No National Insurance is deducted because you are over State Pension age.",
+   "kept": "Notes: No National Insurance is deducted because you are over State Pension age.",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.18475750577367206,
+   "seconds": 1.34,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 5,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "91756179"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nBank letter: Customer reference: 91756179 Sort code: 91-31-78    Account number: 42857966 Account type: Select Account",
+   "kept": "Customer reference: 91756179 Sort code: 91-31-78    Account number: 42857966 Account type: Select Account",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.347682119205298,
+   "seconds": 2.9,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 6,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "138/86"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (blood pressure) was 138/86.",
+   "kept": "Your latest test result (blood pressure) was 138/86.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08919382504288165,
+   "seconds": 1.59,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 7,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,500.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,500.00",
+   "kept": "Arranged overdraft limit: £1,500.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.057283142389525366,
+   "seconds": 1.49,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Henry Smith"
+   ],
+   "answer_in_passages": false,
+   "raw": "Hospital letter: Clinic: Cardiology Outpatients Consultant: Dr Leanne Foster",
+   "kept": "Clinic: Cardiology Outpatients Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.09703947368421052,
+   "seconds": 1.41,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 9,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Mary Higgins"
+   ],
+   "answer_in_passages": true,
+   "raw": "Nothing",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 0.89,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "5mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Current medication: amlodipine 5mg.",
+   "kept": "Current medication: amlodipine 5mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05756578947368421,
+   "seconds": 1.4,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 1,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Sam Harrison"
+   ],
+   "answer_in_passages": false,
+   "raw": "Hospital letter: Clinic: Cardiology Outpatients",
+   "kept": "Clinic: Cardiology Outpatients",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.050761421319796954,
+   "seconds": 1.24,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 2,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "560.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £560.00",
+   "kept": "Monthly rent: £560.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04516129032258064,
+   "seconds": 1.23,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 3,
+   "question": "When is my hospital appointment?",
+   "keywords": [
+    "17 August 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "Appointment date: 17 August 2025",
+   "kept": "Appointment date: 17 August 2025",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08695652173913043,
+   "seconds": 1.04,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 4,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "10mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 10mg.",
+   "kept": "Current medication: amlodipine 10mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04945054945054945,
+   "seconds": 1.54,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,549.77"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passes 1: Net pay:              £1,549.77",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 1.51,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 6,
+   "question": "What is my job title?",
+   "keywords": [
+    "Nurse"
+   ],
+   "answer_in_passages": true,
+   "raw": "Employer letter: This letter confirms that you are employed as Nurse. You started with us 1 years ago.",
+   "kept": "This letter confirms that you are employed as Nurse. You started with us 1 years ago.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.22546419098143236,
+   "seconds": 1.58,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 7,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica Glover"
+   ],
+   "answer_in_passages": true,
+   "raw": "Nothing",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 0.81,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 8,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,000.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1: Arranged overdraft limit: £1,000.00",
+   "kept": "Arranged overdraft limit: £1,000.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06108202443280977,
+   "seconds": 1.87,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 9,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "68353204"
+   ],
+   "answer_in_passages": true,
+   "raw": "Customer reference: 68353204",
+   "kept": "Customer reference: 68353204",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09523809523809523,
+   "seconds": 1.12,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 10,
+   "question": "What is the name of my GP surgery?",
+   "keywords": [
+    "Riverside Surgery"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Dr Sam Harrison Riverside Surgery",
+   "kept": "Dr Sam Harrison Riverside Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09593023255813954,
+   "seconds": 0.94,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 1,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP132938"
+   ],
+   "answer_in_passages": true,
+   "raw": "Payroll number: EMP132938",
+   "kept": "Payroll number: EMP132938",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0625,
+   "seconds": 1.31,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 2,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica White"
+   ],
+   "answer_in_passages": true,
+   "raw": "Nothing",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 0.68,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 3,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "9"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (PHQ-9 score) was 9.",
+   "kept": "Your latest test result (PHQ-9 score) was 9.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0582010582010582,
+   "seconds": 1.76,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 4,
+   "question": "When is my next review at the surgery due?",
+   "keywords": [
+    "1 October 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "1 October 2025",
+   "kept": "1 October 2025",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.03414634146341464,
+   "seconds": 0.97,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,636.71"
+   ],
+   "answer_in_passages": true,
+   "raw": "Notes: Additions: van allowance and tool allowance.",
+   "kept": "Notes: Additions: van allowance and tool allowance.",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.11564625850340136,
+   "seconds": 1.3,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 6,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "2,005.08"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £2,005.08",
+   "kept": "Gross pay:            £2,005.08",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08732394366197183,
+   "seconds": 1.3,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 7,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "600.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £600.00",
+   "kept": "Monthly rent: £600.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04046242774566474,
+   "seconds": 1.2,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Geraldine Rees"
+   ],
+   "answer_in_passages": true,
+   "raw": "Dr Geraldine Rees Elmwood Surgery",
+   "kept": "Dr Geraldine Rees Elmwood Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06333973128598848,
+   "seconds": 1.2,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 9,
+   "question": "What is the name of my relationship contact at the bank?",
+   "keywords": [
+    "Donald Taylor"
+   ],
+   "answer_in_passages": true,
+   "raw": "Relationship contact: Donald Taylor",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 0.88,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:3b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "sertraline",
+    "50mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Current medication: sertraline 50mg.",
+   "kept": "Current medication: sertraline 50mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.047619047619047616,
+   "seconds": 1.62,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 1,
+   "question": "Which consultant am I seeing?",
+   "keywords": [
+    "Leanne Foster"
+   ],
+   "answer_in_passages": true,
+   "raw": "Consultant: Dr Leanne Foster",
+   "kept": "Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08945686900958466,
+   "seconds": 18.27,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 2,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP835911"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nPayroll number: EMP835911",
+   "kept": "Payroll number: EMP835911",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06476683937823834,
+   "seconds": 8.52,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 3,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "3,122.25"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £3,122.25",
+   "kept": "Gross pay:            £3,122.25",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 4.32,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 4,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "2,551.19"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £2,551.19",
+   "kept": "Net pay:              £2,551.19",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 4.93,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 5,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "91756179"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nCustomer reference: 91756179",
+   "kept": "Customer reference: 91756179",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09271523178807947,
+   "seconds": 10.57,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 6,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "138/86"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (blood pressure) was 138/86.",
+   "kept": "Your latest test result (blood pressure) was 138/86.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08919382504288165,
+   "seconds": 23.83,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 7,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,500.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,500.00",
+   "kept": "Arranged overdraft limit: £1,500.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.057283142389525366,
+   "seconds": 4.44,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Henry Smith"
+   ],
+   "answer_in_passages": false,
+   "raw": "Passage 2:\nGP letter: NHS number: 999 503 0578 Dear Ruth Griffiths, Thank you for attending your appointment on 12 May 2025. This letter summarises what we discussed.",
+   "kept": "NHS number: 999 503 0578 Dear Ruth Griffiths, Thank you for attending your appointment on 12 May 2025. This letter summarises what we discussed.",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.23684210526315788,
+   "seconds": 8.66,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 9,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Mary Higgins"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Mary Higgins",
+   "kept": "Landlord: Mary Higgins",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.045081967213114756,
+   "seconds": 6.66,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P01",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "5mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 5mg.",
+   "kept": "Current medication: amlodipine 5mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05756578947368421,
+   "seconds": 5.37,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 1,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Sam Harrison"
+   ],
+   "answer_in_passages": false,
+   "raw": "Passage 3:\nGP letter: NHS number: 999 570 1545 Dear Thomas Reed,",
+   "kept": "NHS number: 999 570 1545 Dear Thomas Reed,",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.07106598984771574,
+   "seconds": 5.37,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 2,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "560.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £560.00",
+   "kept": "Monthly rent: £560.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04516129032258064,
+   "seconds": 5.29,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 3,
+   "question": "When is my hospital appointment?",
+   "keywords": [
+    "17 August 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "Appointment date: 17 August 2025",
+   "kept": "Appointment date: 17 August 2025",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08695652173913043,
+   "seconds": 4.05,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 4,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "10mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 10mg.",
+   "kept": "Current medication: amlodipine 10mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04945054945054945,
+   "seconds": 5.57,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,549.77"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nNet pay:              £1,549.77",
+   "kept": "Net pay:              £1,549.77",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06652360515021459,
+   "seconds": 4.36,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 6,
+   "question": "What is my job title?",
+   "keywords": [
+    "Nurse"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nEmployer letter: This letter confirms that you are employed as Nurse.",
+   "kept": "This letter confirms that you are employed as Nurse.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.13793103448275862,
+   "seconds": 3.64,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 7,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica Glover"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica Glover",
+   "kept": "Landlord: Jessica Glover",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.042328042328042326,
+   "seconds": 3.27,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 8,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,000.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,000.00",
+   "kept": "Arranged overdraft limit: £1,000.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06108202443280977,
+   "seconds": 5.58,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 9,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "68353204"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nCustomer reference: 68353204",
+   "kept": "Customer reference: 68353204",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09523809523809523,
+   "seconds": 5.08,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P02",
+   "question_number": 10,
+   "question": "What is the name of my GP surgery?",
+   "keywords": [
+    "Riverside Surgery"
+   ],
+   "answer_in_passages": true,
+   "raw": "Riverside Surgery",
+   "kept": "Riverside Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04941860465116279,
+   "seconds": 2.83,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 1,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP132938"
+   ],
+   "answer_in_passages": true,
+   "raw": "Payroll number: EMP132938",
+   "kept": "Payroll number: EMP132938",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0625,
+   "seconds": 4.9,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 2,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica White"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica White",
+   "kept": "Landlord: Jessica White",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05609756097560976,
+   "seconds": 4.53,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 3,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "9"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (PHQ-9 score) was 9.",
+   "kept": "Your latest test result (PHQ-9 score) was 9.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0582010582010582,
+   "seconds": 5.1,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 4,
+   "question": "When is my next review at the surgery due?",
+   "keywords": [
+    "1 October 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "We would like to see you again for a review on 1 October 2025.",
+   "kept": "We would like to see you again for a review on 1 October 2025.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.15121951219512195,
+   "seconds": 4.81,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,636.71"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £1,636.71",
+   "kept": "Net pay:              £1,636.71",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07029478458049887,
+   "seconds": 5.22,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 6,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "2,005.08"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £2,005.08",
+   "kept": "Gross pay:            £2,005.08",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08732394366197183,
+   "seconds": 6.22,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 7,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "600.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £600.00",
+   "kept": "Monthly rent: £600.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04046242774566474,
+   "seconds": 9.58,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Geraldine Rees"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Yours sincerely, Dr Geraldine Rees Elmwood Surgery",
+   "kept": "Yours sincerely, Dr Geraldine Rees Elmwood Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09596928982725528,
+   "seconds": 4.84,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 9,
+   "question": "What is the name of my relationship contact at the bank?",
+   "keywords": [
+    "Donald Taylor"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your relationship contact is Donald Taylor.",
+   "kept": "Your relationship contact is Donald Taylor.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.11139896373056994,
+   "seconds": 3.67,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "mr6",
+   "person_id": "P03",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "sertraline",
+    "50mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: sertraline 50mg.",
+   "kept": "Current medication: sertraline 50mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.047619047619047616,
+   "seconds": 5.31,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 1,
+   "question": "Which consultant am I seeing?",
+   "keywords": [
+    "Leanne Foster"
+   ],
+   "answer_in_passages": true,
+   "raw": "Consultant: Dr Leanne Foster",
+   "kept": "Consultant: Dr Leanne Foster",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08945686900958466,
+   "seconds": 7.35,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 2,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP835911"
+   ],
+   "answer_in_passages": true,
+   "raw": "PAYROLL number: EMP835911",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 5.44,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 3,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "3,122.25"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £3,122.25",
+   "kept": "Gross pay:            £3,122.25",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 5.64,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 4,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "2,551.19"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £2,551.19",
+   "kept": "Net pay:              £2,551.19",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07159353348729793,
+   "seconds": 16.57,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 5,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "91756179"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nBank letter: Customer reference: 91756179",
+   "kept": "Customer reference: 91756179",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09271523178807947,
+   "seconds": 25.55,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 6,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "138/86"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (blood pressure) was 138/86.",
+   "kept": "Your latest test result (blood pressure) was 138/86.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08919382504288165,
+   "seconds": 4.52,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 7,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,500.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,500.00",
+   "kept": "Arranged overdraft limit: £1,500.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.057283142389525366,
+   "seconds": 5.94,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Henry Smith"
+   ],
+   "answer_in_passages": false,
+   "raw": "Passage 1:\nGP letter:",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 6.47,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 9,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Mary Higgins"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Mary Higgins",
+   "kept": "Landlord: Mary Higgins",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.045081967213114756,
+   "seconds": 11.74,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P01",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "5mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 5mg.",
+   "kept": "Current medication: amlodipine 5mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05756578947368421,
+   "seconds": 10.73,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 1,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Sam Harrison"
+   ],
+   "answer_in_passages": false,
+   "raw": "Passage 3:\nGP letter: NHS number: 999 570 1545 Dear Thomas Reed, Thank you for attending your appointment on 4 May 2025. This letter summarises what we discussed.",
+   "kept": "NHS number: 999 570 1545 Dear Thomas Reed, Thank you for attending your appointment on 4 May 2025. This letter summarises what we discussed.",
+   "classification": "kept",
+   "answer_in_kept": false,
+   "share_kept": 0.23688663282571912,
+   "seconds": 20.49,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 2,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "560.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £560.00",
+   "kept": "Monthly rent: £560.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04516129032258064,
+   "seconds": 13.14,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 3,
+   "question": "When is my hospital appointment?",
+   "keywords": [
+    "17 August 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "Appointment date: 17 August 2025",
+   "kept": "Appointment date: 17 August 2025",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08695652173913043,
+   "seconds": 6.28,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 4,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "amlodipine",
+    "10mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: amlodipine 10mg.",
+   "kept": "Current medication: amlodipine 10mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04945054945054945,
+   "seconds": 7.68,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,549.77"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nNet pay:              £1,549.77",
+   "kept": "Net pay:              £1,549.77",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06652360515021459,
+   "seconds": 7.0,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 6,
+   "question": "What is my job title?",
+   "keywords": [
+    "Nurse"
+   ],
+   "answer_in_passages": true,
+   "raw": "Employer letter: This letter confirms that you are employed as Nurse.",
+   "kept": "This letter confirms that you are employed as Nurse.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.13793103448275862,
+   "seconds": 56.16,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 7,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica Glover"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica Glover",
+   "kept": "Landlord: Jessica Glover",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.042328042328042326,
+   "seconds": 9.66,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 8,
+   "question": "What is my arranged overdraft limit?",
+   "keywords": [
+    "1,000.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Arranged overdraft limit: £1,000.00",
+   "kept": "Arranged overdraft limit: £1,000.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.06108202443280977,
+   "seconds": 35.48,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 9,
+   "question": "What is my bank customer reference number?",
+   "keywords": [
+    "68353204"
+   ],
+   "answer_in_passages": true,
+   "raw": "Passage 1:\nCustomer reference: 68353204",
+   "kept": "Customer reference: 68353204",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09523809523809523,
+   "seconds": 14.45,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P02",
+   "question_number": 10,
+   "question": "What is the name of my GP surgery?",
+   "keywords": [
+    "Riverside Surgery"
+   ],
+   "answer_in_passages": true,
+   "raw": "Riverside Surgery",
+   "kept": "Riverside Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04941860465116279,
+   "seconds": 19.52,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 1,
+   "question": "What is my payroll number?",
+   "keywords": [
+    "EMP132938"
+   ],
+   "answer_in_passages": true,
+   "raw": "PAYROLL number: EMP132938",
+   "kept": "",
+   "classification": "filter_rejected",
+   "answer_in_kept": false,
+   "share_kept": 0.0,
+   "seconds": 9.39,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 2,
+   "question": "Who is my landlord?",
+   "keywords": [
+    "Jessica White"
+   ],
+   "answer_in_passages": true,
+   "raw": "Landlord: Jessica White",
+   "kept": "Landlord: Jessica White",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.05609756097560976,
+   "seconds": 5.5,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 3,
+   "question": "What was my latest test result in the GP letter?",
+   "keywords": [
+    "9"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your latest test result (PHQ-9 score) was 9.",
+   "kept": "Your latest test result (PHQ-9 score) was 9.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.0582010582010582,
+   "seconds": 6.39,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 4,
+   "question": "When is my next review at the surgery due?",
+   "keywords": [
+    "1 October 2025"
+   ],
+   "answer_in_passages": true,
+   "raw": "We would like to see you again for a review on 1 October 2025.",
+   "kept": "We would like to see you again for a review on 1 October 2025.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.15121951219512195,
+   "seconds": 5.66,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 5,
+   "question": "What was my take-home pay this month?",
+   "keywords": [
+    "1,636.71"
+   ],
+   "answer_in_passages": true,
+   "raw": "Net pay:              £1,636.71",
+   "kept": "Net pay:              £1,636.71",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.07029478458049887,
+   "seconds": 10.27,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 6,
+   "question": "What was my gross pay before deductions this month?",
+   "keywords": [
+    "2,005.08"
+   ],
+   "answer_in_passages": true,
+   "raw": "Gross pay:            £2,005.08",
+   "kept": "Gross pay:            £2,005.08",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.08732394366197183,
+   "seconds": 8.59,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 7,
+   "question": "How much is my monthly rent?",
+   "keywords": [
+    "600.00"
+   ],
+   "answer_in_passages": true,
+   "raw": "Monthly rent: £600.00",
+   "kept": "Monthly rent: £600.00",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.04046242774566474,
+   "seconds": 28.5,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 8,
+   "question": "Which doctor wrote to me after my appointment?",
+   "keywords": [
+    "Geraldine Rees"
+   ],
+   "answer_in_passages": true,
+   "raw": "GP letter: Yours sincerely, Dr Geraldine Rees Elmwood Surgery",
+   "kept": "Yours sincerely, Dr Geraldine Rees Elmwood Surgery",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.09596928982725528,
+   "seconds": 63.59,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 9,
+   "question": "What is the name of my relationship contact at the bank?",
+   "keywords": [
+    "Donald Taylor"
+   ],
+   "answer_in_passages": true,
+   "raw": "Your relationship contact is Donald Taylor.",
+   "kept": "Your relationship contact is Donald Taylor.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.11139896373056994,
+   "seconds": 30.3,
+   "error": ""
+  },
+  {
+   "model": "qwen2.5:7b",
+   "prompt": "candidate",
+   "person_id": "P03",
+   "question_number": 10,
+   "question": "What medication am I currently taking, and at what dose?",
+   "keywords": [
+    "sertraline",
+    "50mg"
+   ],
+   "answer_in_passages": true,
+   "raw": "Current medication: sertraline 50mg.",
+   "kept": "Current medication: sertraline 50mg.",
+   "classification": "kept",
+   "answer_in_kept": true,
+   "share_kept": 0.047619047619047616,
+   "seconds": 7.97,
+   "error": ""
+  }
+ ],
+ "memory": {
+  "qwen2.5:3b": {
+   "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    UNTIL               \nqwen2.5:3b    357c53fb659c    2.1 GB    100% GPU     2048       29 minutes from now    \n",
+   "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                3815.\nPages active:                             47466.\nPages inactive:                           42475.\nPages speculative:                         4091.\nPages throttled:                              0.\nPages wired down:                        256665.\nPages purgeable:                              0.\n\"Translation faults\":               11285415151.\nPages copy-on-write:                   42600538.\nPages zero filled:                   5846528932.\nPages reactivated:                   2490086522.\nPages purged:                          91002295.\nFile-backed pages:                        35673.\nAnonymous pages:                          58359.\nPages stored in compressor:             1768468.\nPages occupied by compressor:            133861.\nDecompressions:                      3474053518.\nCompressions:                        3673350502.\nPageins:                              221210415.\nPageouts:                               5892474.\nSwapins:                               82393297.\nSwapouts:                              90250507.\n",
+   "swap": "vm.swapusage: total = 14336.00M  used = 12805.50M  free = 1530.50M  (encrypted)\n"
+  },
+  "qwen2.5:7b": {
+   "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    UNTIL               \nqwen2.5:7b    845dbda0ea48    4.6 GB    100% GPU     2048       27 minutes from now    \n",
+   "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                3684.\nPages active:                             18623.\nPages inactive:                           16446.\nPages speculative:                         1291.\nPages throttled:                              0.\nPages wired down:                        389154.\nPages purgeable:                              0.\n\"Translation faults\":               11337119275.\nPages copy-on-write:                   42630064.\nPages zero filled:                   5847832001.\nPages reactivated:                   2513542645.\nPages purged:                          91203529.\nFile-backed pages:                        14197.\nAnonymous pages:                          22163.\nPages stored in compressor:             1763959.\nPages occupied by compressor:             59108.\nDecompressions:                      3508656808.\nCompressions:                        3708314598.\nPageins:                              227676977.\nPageouts:                               5907494.\nSwapins:                               95667582.\nSwapouts:                             103696797.\n",
+   "swap": "vm.swapusage: total = 16384.00M  used = 15437.75M  free = 946.25M  (encrypted)\n"
+  }
+ }
+}

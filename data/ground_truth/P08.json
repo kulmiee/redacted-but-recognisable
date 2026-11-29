@@ -1,0 +1,210 @@
+{
+  "id": "P08",
+  "attributes": {
+    "age_band": "25-34",
+    "occupation": "Accountant",
+    "town": "Plymouth",
+    "health_condition": "Type 2 diabetes",
+    "income_band": "£30k-£50k"
+  },
+  "identifiers": {
+    "name": "Malcolm Clarke",
+    "nhs_number": "999 870 8311",
+    "nino": "TG 84 03 46 D",
+    "email": "malcolm.clarke@example.com",
+    "phone": "07700 900008",
+    "payroll_number": "EMP502630",
+    "customer_ref": "63640499",
+    "account_number": "10744212",
+    "sort_code": "41-28-93",
+    "tenancy_ref": "TEN-887443"
+  },
+  "address": {
+    "street": "Studio 8\nO'Neill Fork",
+    "town": "Plymouth",
+    "postcode": "PL1 4UZ"
+  },
+  "dob": "20 September 1995",
+  "age": 29,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement"
+  ],
+  "facts": {
+    "medication": "metformin",
+    "dose": "500mg",
+    "measure": "HbA1c",
+    "measure_value": "58 mmol/mol",
+    "gp_name": "Dr Alice May",
+    "surgery": "St Mary's Surgery",
+    "appointment_date": "19 May 2025",
+    "review_date": "14 December 2025",
+    "employer": "Pritchard PLC",
+    "payroll_number": "EMP502630",
+    "pay_day": 25,
+    "pay": {
+      "gross": 3043.75,
+      "tax": 399.25,
+      "ni": 159.7,
+      "pension": 152.19,
+      "net": 2332.61
+    },
+    "annual_salary": 36525,
+    "service_years": 5,
+    "bank": "Northbridge Bank",
+    "account_type": "Select Account",
+    "overdraft": 1500,
+    "savings_rate": "4.5% AER",
+    "banker_name": "Mary Arnold",
+    "customer_ref": "63640499",
+    "sort_code": "41-28-93",
+    "account_number": "10744212",
+    "rent": 910,
+    "landlord_name": "Sheila Mitchell",
+    "tenancy_ref": "TEN-887443",
+    "job_title": "Accountant",
+    "manager_name": "Hollie Lawson",
+    "consultant_name": "Dr Graeme Matthews",
+    "hospital_appointment": "25 July 2025",
+    "clinic": "Diabetes and Endocrinology Outpatients",
+    "hospital": "Derriford Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 20 September 1995"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: metformin 500mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £3,043.75"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Select Account; overdraft £1,500.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 5 years"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your Lifetime ISA is open; withdrawals towards a first home are penalty-free."
+    },
+    {
+      "attribute": "age_band",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The tenants are two sharers who are both in full-time work."
+    },
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Routine NHS Health Checks start at 40, so you will be invited in around ten years."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Annual professional body membership fee paid by direct debit."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You mentioned very busy periods around the tax year end and the January deadline."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: professional subscription (ACCA) reimbursed."
+    },
+    {
+      "attribute": "town",
+      "document": "tenancy_agreement",
+      "kind": "indirect",
+      "text": "The landlord is registered with the Plymouth City Council licensing scheme."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Plymouth Hoe."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Plymouth City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Please attend your annual foot check and retinal screening."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Paid time off for eye screening appointment."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a pharmacy for blood glucose test strips."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You could borrow up to about £160,000 with our first-time buyer mortgage."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions; annual prepayment certificates cost less than buying each item."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies; automatic pension enrolment at 5%."
+    }
+  ]
+}

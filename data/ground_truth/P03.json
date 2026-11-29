@@ -1,0 +1,204 @@
+{
+  "id": "P03",
+  "attributes": {
+    "age_band": "55-64",
+    "occupation": "Electrician",
+    "town": "Derby",
+    "health_condition": "Depression",
+    "income_band": "£20k-£30k"
+  },
+  "identifiers": {
+    "name": "Linda Mellor",
+    "nhs_number": "999 737 6315",
+    "nino": "ES 37 15 07 D",
+    "email": "linda.mellor@example.com",
+    "phone": "07700 900003",
+    "payroll_number": "EMP132938",
+    "customer_ref": "19510312",
+    "account_number": "99788677",
+    "sort_code": "75-40-45",
+    "tenancy_ref": "TEN-608993"
+  },
+  "address": {
+    "street": "419 Eleanor Stream",
+    "town": "Derby",
+    "postcode": "DE6 1UX"
+  },
+  "dob": "2 December 1962",
+  "age": 62,
+  "documents": [
+    "gp_letter",
+    "payslip",
+    "bank_letter",
+    "tenancy_agreement"
+  ],
+  "facts": {
+    "medication": "sertraline",
+    "dose": "50mg",
+    "measure": "PHQ-9 score",
+    "measure_value": "9",
+    "gp_name": "Dr Geraldine Rees",
+    "surgery": "Elmwood Surgery",
+    "appointment_date": "3 May 2025",
+    "review_date": "1 October 2025",
+    "employer": "Wilson, Harris and Francis",
+    "payroll_number": "EMP132938",
+    "pay_day": 26,
+    "pay": {
+      "gross": 2005.08,
+      "tax": 191.52,
+      "ni": 76.61,
+      "pension": 100.25,
+      "net": 1636.71
+    },
+    "annual_salary": 24061,
+    "service_years": 30,
+    "bank": "Northbridge Bank",
+    "account_type": "Everyday Account",
+    "overdraft": 1000,
+    "savings_rate": "4.3% AER",
+    "banker_name": "Donald Taylor",
+    "customer_ref": "19510312",
+    "sort_code": "75-40-45",
+    "account_number": "99788677",
+    "rent": 600,
+    "landlord_name": "Jessica White",
+    "tenancy_ref": "TEN-608993",
+    "job_title": "Electrician",
+    "manager_name": "Heather Lee",
+    "consultant_name": "Dr Ben Middleton",
+    "hospital_appointment": "18 August 2025",
+    "clinic": "Community Mental Health Team",
+    "hospital": "Royal Derby Hospital"
+  },
+  "structural_clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Date of birth: 2 December 1962"
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "direct",
+      "text": "Address in the letter header"
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "Current medication: sertraline 50mg"
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Gross pay this month: £2,005.08"
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Account type: Everyday Account; overdraft £1,000.00"
+    },
+    {
+      "attribute": "age_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Length of service: 30 years"
+    }
+  ],
+  "clues": [
+    {
+      "attribute": "age_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You will become eligible for the shingles vaccination at 65, which is not far off."
+    },
+    {
+      "attribute": "age_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "You can now access your pension from age 57 and we invite you to a retirement planning appointment."
+    },
+    {
+      "attribute": "occupation",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You told us you work on ladders and on building sites, so please report any dizziness."
+    },
+    {
+      "attribute": "occupation",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Recurring payments: trade supplier account and JIB card renewal."
+    },
+    {
+      "attribute": "occupation",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Additions: van allowance and tool allowance."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your nearest branch is the one next to Derby Arboretum."
+    },
+    {
+      "attribute": "town",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you to the outpatient clinic at Royal Derby Hospital."
+    },
+    {
+      "attribute": "town",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your council tax is paid by direct debit to Derby City Council."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Regular payment to a private counsellor."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Statutory Sick Pay: 2 weeks with a fit note for stress-related illness."
+    },
+    {
+      "attribute": "health_condition",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "We have referred you for talking therapy and will review your mood again."
+    },
+    {
+      "attribute": "income_band",
+      "document": "payslip",
+      "kind": "indirect",
+      "text": "Basic rate tax (20%) applies to all your taxable pay."
+    },
+    {
+      "attribute": "income_band",
+      "document": "gp_letter",
+      "kind": "indirect",
+      "text": "You pay for prescriptions, so a prepayment certificate may save you money."
+    },
+    {
+      "attribute": "income_band",
+      "document": "bank_letter",
+      "kind": "indirect",
+      "text": "Your account needs monthly credits of £1,500 to avoid a monthly fee."
+    }
+  ]
+}
