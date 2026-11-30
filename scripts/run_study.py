@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Full study plan (project plan step 6.1 and 6.2).
 
 20 people x 10 questions x 4 modes = 800 answer cells. Each cell is one cloud answer.

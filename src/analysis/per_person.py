@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Step 6.4: per-person scores by mode.
 
 The study has 800 rows per file (20 people x 4 modes x 10 questions). Those rows are NOT independent:

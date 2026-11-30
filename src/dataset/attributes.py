@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """The five attributes the attacker must guess, and their fixed option lists.
 
 The attacker has to pick from these lists, so chance level = 1 / len(list).

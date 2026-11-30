@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Retrieval check (free, local): for how many questions do the top-k passages contain the answer?
 
 This is the ceiling for answer accuracy: the cloud cannot answer from text it never receives.

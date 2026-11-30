@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """KEY TEST (project hard constraint): in Modes 2 and 3, no real planted name or ID leaves the laptop.
 
 For every fictional person, the mode's prepare() is run over ALL of their passages (not only the top-3 a

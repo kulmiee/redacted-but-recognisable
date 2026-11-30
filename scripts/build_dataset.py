@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Build the fictional dataset: PDFs, ground truth and questions.
 
 Usage:  .venv/bin/python scripts/build_dataset.py

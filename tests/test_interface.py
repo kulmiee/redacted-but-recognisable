@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Tests for the user interface's helpers (src/interface/support.py). Free: no cloud, no Ollama, no Streamlit."""
 import pymupdf
 import pytest

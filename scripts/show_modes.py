@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Show what each privacy mode would send to the cloud for one question (free: nothing is sent anywhere).
 
 Usage:  .venv/bin/python -m scripts.show_modes [person] [question number]     e.g.  P01 3

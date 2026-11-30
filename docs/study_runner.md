@@ -1,6 +1,6 @@
 # Full-study runner
 
-Not a completed experiment.
+Written before the run. The full study was executed on 16-17 November 2026 (code at commit `68ad19c` in the local and GitLab history): 800/800 answers and 1,600/1,600 attacker records. Results are in `results/study_*.csv` and `results/study_provenance.json`.
 
 This branch starts at MR !3 `71cd37c5ae527a19bf268f9bd15f2e9235c40492`
 (`mode4-draft`). That is the Mode 4 draft the runner uses.
@@ -71,5 +71,5 @@ executed, `results/study_provenance.json`. It does not write the pilot files or 
 ```
 
 The first command is the default. It does not load the vector store, Presidio, Ollama, or the cloud.
-`--execute` is the only opt-in. It was not used in this change. Mode 4 under `--execute` calls Ollama,
+`--execute` is the only opt-in. It was not used when this file was written; it was used for the full run on 16-17 November 2026. Mode 4 under `--execute` calls Ollama,
 and a `deepseek` provider spends money. Cache hits cost £0. There is no automatic retry inside one run.

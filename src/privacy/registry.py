@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """The mode switch (project plan step 5.8): one place that turns a key like 'mode3' into a privacy mode class.
 
 Classes are imported only when asked for, so loading Mode 1 never loads Presidio, and an unfinished Mode 4

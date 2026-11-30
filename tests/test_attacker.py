@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Milestone 4 tests for the attacker. Run just these with:
 
     .venv/bin/pytest tests/test_attacker.py -v

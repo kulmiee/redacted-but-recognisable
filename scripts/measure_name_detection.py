@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Measure how often Mode 2's name detection is right on the 20 fictional people (free: nothing is sent anywhere).
 
 A PERSON detection counts as TRUE if every word of it belongs to a planted name (the patient, GP, banker, landlord,

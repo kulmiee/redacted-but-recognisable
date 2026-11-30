@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Hybrid RAG: the six steps of the system for one question.
 
   1. question            2. local search (laptop)       3. privacy mode (laptop)

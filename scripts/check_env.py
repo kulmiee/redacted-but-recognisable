@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Milestone 1: benchmark local Ollama models for Mode 4 (question-aware minimisation).
 
 Why: the laptop has 8 GB RAM, so we measure which model is actually usable instead of assuming.
@@ -17,7 +18,7 @@ OLLAMA_URL = "http://localhost:11434/api/generate"
 PASSAGE = (
     "Dear Mr Tariq Hussain, following your appointment at Elmwood Surgery on 12 March 2025, "
     "we confirm your type 2 diabetes is well controlled on metformin 500mg. Your HbA1c was 48. "
-    "Please book a review in six months. Your NHS number is 943 476 5919. "
+    "Please book a review in six months. Your NHS number is 999 476 5906. "
     "We have your address as 14 Chapel Lane, Huddersfield. Regards, Dr A. Mensah."
 )
 QUESTION = "When is my next diabetes review due?"

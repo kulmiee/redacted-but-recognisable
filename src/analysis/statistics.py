@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Steps 6.5-6.8: the statistical tests and the verdict on H1, H2 and H3.
 
 Everything here reads the committed study CSVs (and, for the leak count, the local traffic logs), so it is

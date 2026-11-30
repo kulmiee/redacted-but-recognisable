@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Pilot (project plan step 4.7): 3 people (P01-P03), one privacy mode, attacker after every question.
 
 For each question the attacker sees ALL cloud traffic so far (cumulative view) and guesses the five

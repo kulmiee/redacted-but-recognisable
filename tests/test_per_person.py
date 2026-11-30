@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Spec tests for src/analysis/per_person.py (project plan step 6.4). Run just these with:
 
     .venv/bin/pytest tests/test_per_person.py -v

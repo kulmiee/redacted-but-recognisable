@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Answer accuracy: is the expected answer in the system's reply?
 
 Rule: an answer is CORRECT if every keyword of the expected answer appears in it,

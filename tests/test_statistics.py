@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Tests for src/analysis/statistics.py (project plan step 6.5-6.8). Run just these with:
 
     .venv/bin/pytest tests/test_statistics.py -v

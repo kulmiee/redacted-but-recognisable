@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Check that none of the fictional people's postcodes is a real one, and replace any that are.
 
 Why: the postcode area and district (e.g. NR2) are real so that the town can be inferred, but the rest is

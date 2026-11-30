@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """ask_cloud(): the only function that talks to the cloud LLM.
 
 Every call is logged in full. If the same request was made before, the cached reply is reused

@@ -24,7 +24,9 @@ All data in this project is **fictional**. No real people's data is used or sent
 
 ## Setup
 
-Requires macOS or Linux, Python 3.11 and [Ollama](https://ollama.com).
+Requires macOS or Linux, Python 3.11 (3.12 should also work but was not tested) and [Ollama](https://ollama.com).
+The install downloads PyTorch and spaCy's large English model, about 2-3 GB, so it takes a while.
+Create the `.venv` below before using `run_app.command`: the launcher runs `.venv/bin/streamlit`.
 
 ```bash
 python3.11 -m venv .venv

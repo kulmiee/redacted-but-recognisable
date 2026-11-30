@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Index every person's PDFs into the local Chroma store (run once after build_dataset)."""
 import config
 from src.rag.store import PassageStore

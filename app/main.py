@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """The working system's user interface: the hybrid RAG assistant with all four privacy modes in one place
 (project plan Milestone 7).
 

@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Local-only Mode 4 diagnostic for P01-P03. Not a pilot and not a frozen prompt.
 
 Default (no flag) prints the 30-question plan and does not load the vector store,

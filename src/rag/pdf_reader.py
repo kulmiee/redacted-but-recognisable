@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Read a person's PDFs and split them into small passages for retrieval."""
 from pathlib import Path
 

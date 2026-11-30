@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Log, in full, everything that is sent to the cloud.
 
 One JSON-lines file per session. The attacker reads ONLY these files,

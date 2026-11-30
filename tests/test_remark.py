@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Tests for the step 6.3 re-mark helpers (sampling and Cohen's kappa). No cloud, no models."""
 from scripts.remark import MODES, cohen_kappa, draw_sample
 

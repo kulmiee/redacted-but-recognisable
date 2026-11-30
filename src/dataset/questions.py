@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Ten questions per person, each answerable from one document, with the expected answer.
 
 Half the questions need a fact that is itself a clue (medication, pay, overdraft: 'clue-related').

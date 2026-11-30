@@ -1,4 +1,5 @@
-"""Mode 4 - question-aware minimisation (my contribution): a small LOCAL model keeps only the text the question
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
+"""Mode 4 - question-aware minimisation (my design; the code was written with AI help): a small LOCAL model keeps only the text the question
 needs and everything else is dropped BEFORE anything leaves the laptop.
 
     question: 'Which consultant am I seeing?'

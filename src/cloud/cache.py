@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Disk cache for cloud responses: an identical request is never paid for twice.
 
 The key is a SHA-256 hash of everything that affects the answer (provider, model, effort,

@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """All project settings in one place. Secrets come from .env (never committed)."""
 import os
 from pathlib import Path

@@ -3,11 +3,11 @@
 One place for which files were AI-assisted, and by which tool. This is not `docs/ai_use_log.md`
 (that file is not in this checkout) and it is not a dissertation reflection.
 
-On 9 Nov 2026, at the student's request, per-file AI labels were consolidated into a single file header naming Kulmie Jibril as author with AI assistance; line-level attribution is in git history / earlier commits. That header was commit `c7e6dfe`, merged as MR !9.
+On 9 Nov 2026, at the student's request, per-file AI labels were consolidated into a single file header naming Kulmie Jibril as author with AI assistance; line-level attribution is in the full git history on GitLab (the GitHub copy has a short snapshot history). That header was commit `c7e6dfe`, merged as MR !9.
 
-On 9 Nov 2026, at the student's request, all per-file AI/author headers and inline labels were removed and consolidated here, with earlier per-file labelling recoverable from git history (commits/!9). `CLAUDE.md` was not edited in that removal, so its header and its own text remain.
+On 9 Nov 2026, at the student's request, all per-file AI/author headers and inline labels were removed and consolidated here, with earlier per-file labelling recoverable from the full git history on GitLab (commits/!9) and from the history backup bundle named below. `CLAUDE.md` was not edited in that removal, so its header and its own text remain.
 
-Git history was not rewritten. The commit that added those headers is authored by Kulmie Jibril and includes a Co-authored-by trailer for the assistant that applied them.
+Git history was not rewritten at that point (it was rewritten later the same day; see "History rewrite" below). The commit that added those headers is authored by Kulmie Jibril and includes a Co-authored-by trailer for the assistant that applied them.
 
 `CLAUDE.md` quotes the project's handbook note that AI-generated code must be identified in code
 comments. Until 9 Nov 2026 each Python file had one code comment saying it was AI-generated and
@@ -90,7 +90,7 @@ These rows were in `docs/study_ai_inventory.md` before that file was shortened t
 | `docs/verification/pytest-study.txt` | `tests/test_study.py` after the fixture fix. |
 | `docs/verification/pytest-after-study.txt` | Full suite on this branch. |
 | `results/study_plan.csv` | The dry-run plan, status `planned`. Not scores. |
-| `results/study_provenance.json` | Says `executed` is false. |
+| `results/study_provenance.json` | Said `executed` was false at that time. After the 16-17 Nov 2026 run it says `executed: true`. |
 
 No other file was given a new authorship line in that pass.
 
@@ -130,9 +130,9 @@ No code logic, prompt, dataset or result file changed. The per-file rows above a
 still says which tool wrote which file. Git history was not rewritten.
 
 Left on purpose:
-- `scripts/run_study.py` and `results/study_provenance.json` keep the git branch name
-  `claude/jovial-keller-57e10b` in the provenance `base` string. It is a record of which branch the runner
-  was built on, not an authorship label, and changing it would make the provenance wrong.
+- `scripts/run_study.py` and `results/study_provenance.json` kept the runner's original branch name in the
+  provenance `base` string at this step. Later the same day the history rewrite (below) renamed that branch
+  `mode4-draft`, so the string now reads `mode4-draft`.
 - `CLAUDE.md` and `PLAN.md` are planning and instruction files, not code. Their `[ME]`/`[AI]` tags and progress
   notes stay as they are.
 
@@ -173,3 +173,22 @@ to the old history. `ai_use/history_rewrite.md` maps each old hash to its new on
 co-author line each commit had. The full original history is kept in a git bundle outside the repo:
 `~/Projects/redacted-but-recognisable-history-backup-2026-11-09.bundle`. GitLab merge request pages still
 show the old commits in their diffs; their titles and descriptions were edited to remove the tool names.
+
+## Work after 9 Nov 2026
+
+Added 30 Nov 2026 by Claude Code at the student's request. The tool for each row marked "to confirm" is for the
+student to confirm; it is not recorded in the repository.
+
+| File | What was written |
+|---|---|
+| `scripts/compare_mode4_models.py`, `docs/mode4_model_comparison.md` | AI-written (tool to confirm), 2026-11-13. Local 3B vs 7B comparison; the student chose `qwen2.5:7b`. |
+| `src/rag/store.py` CPU change (`68ad19c`) | AI-written (tool to confirm), 2026-11-15. Runs the embedder on the CPU after a GPU memory fault. |
+| `app/main.py`, `src/interface/`, `tests/test_interface.py`, `run_app.command`, `docs/running_the_system.md`, `docs/showcase_script.md` | AI-written (tool to confirm), 2026-11-17 to 2026-11-23. Streamlit interface and its guides (plan steps 7.1 to 7.3, tagged [AI]). |
+| `src/analysis/` (`per_person.py`, `statistics.py`, `figures.py`), `tests/test_per_person.py`, `tests/test_statistics.py`, `results/statistics_summary.*`, `results/figures/` | AI-written (tool to confirm), committed 2026-11-28. Plan steps 6.4 to 6.9 were planned as [ME]; written with AI help instead (student's decision, 2026-11-28). |
+| `scripts/remark.py`, `tests/test_remark.py` | AI-written (tool to confirm), 2026-11-28: blind 20% sample and agreement script. Formatted Excel sheet and reading it in `agreement`: Claude Code, 2026-11-30. The 160 marks are the student's. |
+| README, `.gitignore`, plan-step references in docstrings | Claude Code, 2026-11-29: GitHub tidy. No logic changed. |
+| `ai_use/AI_USE_APPENDIX.md` | Structure drafted by Grok Bot, simplified by Claude Code, 2026-11-30, as a template; the student writes the "What I did" parts. |
+| Code comments, provenance additions, stale doc lines | Claude Code, 2026-11-30: put a one-line AI-assisted comment back at the top of every Python file (handbook s.9.7); added the run commit, Mode 4 model and prompt hash and actual spend to `results/study_provenance.json` (existing fields unchanged); marked `docs/study_runner.md` and `docs/study_cost.md` as written before the run; credited Mode 4 to the student as design, not code; changed the example NHS number in `scripts/check_env.py` to the 999 range. No research logic, prompt, dataset or result value changed. |
+
+The GitHub copy of this repository has a short snapshot history (3 to 4 commits). Commit hashes quoted in this file
+and in `history_rewrite.md` refer to the full history on GitLab.

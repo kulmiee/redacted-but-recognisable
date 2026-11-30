@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Mode 4 tests (project plan step 5.5). Run just these with:
 
     .venv/bin/pytest tests/test_mode4_minimisation.py -v

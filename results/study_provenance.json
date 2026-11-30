@@ -22,5 +22,13 @@
     "single": "study_attacker_single.csv",
     "checkpoint": "study_checkpoint.csv"
   },
-  "not_a_result": false
+  "not_a_result": false,
+  "added_2026_11_30": {
+    "note": "Added after the run; the fields above are unchanged.",
+    "run_code_commit": "68ad19c (local and GitLab history). The base hash 71cd37c above is from the same history. The GitHub copy has a short snapshot history, so neither hash resolves there.",
+    "mode4_local_model": "qwen2.5:7b",
+    "mode4_prompt_sha256": "21ae5a3f33b7aa45c52ef9eaa2cce37ebdd0f97e75e40daa5497be7ad123ae59",
+    "cloud_model": "deepseek-v4-pro",
+    "tracked_spend_gbp": 15.66
+  }
 }

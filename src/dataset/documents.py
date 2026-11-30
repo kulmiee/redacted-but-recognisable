@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Turn a person into the text of each document, then write it as a PDF.
 
 Planted clue sentences are dropped into a 'Notes' area among ordinary filler text,

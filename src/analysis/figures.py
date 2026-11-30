@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Step 6.9: figures for the report (PNG, 200 dpi) from the committed study CSVs.
 
     fig_attacker_by_question.png   build-up over a session, cumulative and single views (RQ2, H2)

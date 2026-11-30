@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Milestone 3 tests: retrieval, cloud cache, spend tracking, traffic logging, Mode 1 end to end.
 
 All tests use the offline 'fake' provider, so they are free and need no API key.

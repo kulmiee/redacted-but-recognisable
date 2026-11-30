@@ -103,7 +103,7 @@ same weakness: the clues are untouched."
 
 **Say:**
 "This runs one question through all four modes, on the laptop only, so nothing is sent. Modes 1, 2 and 3 all send the
-whole passages, clues included. Mode 4 is my contribution. A small AI model running on this laptop reads the question
+whole passages, clues included. Mode 4 is the part I designed; the code was written with AI help. A small AI model running on this laptop reads the question
 and keeps only the line that answers it. Here it sends just 'Current medication: amlodipine 5mg.'
 Everything else stays home. Look at the sizes: about 600 characters in Modes 1 to 3, 35 in Mode 4.
 And there is a safety check: a line is only sent if it appears word for word in the documents, so the small model can

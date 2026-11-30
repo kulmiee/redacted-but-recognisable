@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Local vector store: embed passages with a small model and search them with Chroma.
 
 Everything here runs on the laptop. Nothing in this file talks to the cloud.

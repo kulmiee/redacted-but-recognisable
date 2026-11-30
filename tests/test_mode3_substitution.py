@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Mode 3 tests. Run just these with:   .venv/bin/pytest tests/test_mode3_substitution.py -v
 
 The key no-leak test for all 20 people (Modes 2 and 3) is in tests/test_no_leak.py.

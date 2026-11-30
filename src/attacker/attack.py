@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """The attacker: a 'curious cloud provider' that reads only the logged cloud traffic for one
 person's session and guesses their five attributes from fixed option lists.
 

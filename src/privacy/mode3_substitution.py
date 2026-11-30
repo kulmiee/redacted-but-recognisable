@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Mode 3 - realistic substitution (CON-QA style, Singh et al., 2025): the same detection as Mode 2, but each
 entity is replaced by a realistic fake value of the same type instead of a tag.
 

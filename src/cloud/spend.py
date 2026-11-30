@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Track money spent on the cloud API and stop before the budget is exceeded.
 
 Every paid call is appended to logs/spend.csv, so the total survives restarts.

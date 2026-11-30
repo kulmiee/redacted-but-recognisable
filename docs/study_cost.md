@@ -1,7 +1,8 @@
-# Full-run cost (not executed)
+# Full-run cost: pre-run estimate
 
-This is an authorisation figure, not permission to run the study.
-No study call was made. No API key was read.
+Written before the run, as an authorisation figure. The study was executed on 16-17 November 2026.
+**Actual tracked spend for the run: £15.66** (1,999 paid calls: attacker £15.43, answers £0.24; from `logs/spend.csv`),
+inside the £15-19 band projected from the pilots. The £14.80 below is the pre-run estimate, kept as written.
 
 ## Call architecture
 

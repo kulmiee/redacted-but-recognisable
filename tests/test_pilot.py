@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Tests for the pilot runner. Offline: fake provider and a fake store (no Chroma, no embeddings)."""
 import pytest
 

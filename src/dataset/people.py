@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Generate fictional people: identity, the 5 planted attributes, and the facts their documents contain.
 
 Same seed -> same people. Nothing here is real: names come from Faker, emails use example.com.

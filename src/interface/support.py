@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Helpers for the user interface (app/main.py). The screen lives there; the logic lives here so it can be tested.
 
 Rules the interface keeps:

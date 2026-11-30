@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Estimate the cost of the full experiment BEFORE spending anything (local, free).
 
 Uses the real Mode 1 prompts (the largest; Modes 2-4 send the same or less).

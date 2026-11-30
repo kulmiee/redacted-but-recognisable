@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Common shape for all four privacy modes.
 
   prepare(passages, question) -> (text_to_send, restore_info)   runs on the laptop, BEFORE the cloud

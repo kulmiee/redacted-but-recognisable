@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Frozen prompts: fails if a frozen prompt changes after the pilot; if a change is truly needed,
 it must be justified in the report and the hashes updated in docs/frozen_prompts.md.
 """

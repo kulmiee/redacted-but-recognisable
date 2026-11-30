@@ -1,3 +1,4 @@
+# AI-assisted code: see ai_use/AI_ASSISTANCE.md and the AI-use appendix (ai_use/AI_USE_APPENDIX.md).
 """Step 6.3: manual re-mark of a random 20% of the study's answers, and agreement with the automatic scorer.
 
 Three commands:
