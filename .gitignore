@@ -21,4 +21,5 @@ results/study_checkpoint_before_retry_*.csv
 results/.gitkeep
 PLAN.md
 results/remark/remark_sheet.csv
+results/remark/remark_sheet.xlsx
 results/remark/auto_marks_key.csv

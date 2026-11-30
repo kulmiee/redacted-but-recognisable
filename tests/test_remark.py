@@ -29,3 +29,21 @@ def test_kappa_known_value():
     me = [1, 1, 1, 1, 1, 1, 0, 0, 0, 0]
     auto = [1, 1, 1, 1, 1, 0, 1, 0, 0, 0]
     assert abs(cohen_kappa(me, auto) - (0.8 - 0.52) / 0.48) < 1e-9
+
+
+def test_excel_copy_round_trips_marks(tmp_path):
+    from openpyxl import load_workbook
+    from scripts.remark import make_workbook, read_xlsx
+    rows = [{"item": "1", "question": "Rent?", "expected_answer": "£910.00", "answer_shown": "£910.00\nper month",
+             "my_mark": "", "my_note": ""},
+            {"item": "2", "question": "Doctor?", "expected_answer": "Dr Slater", "answer_shown": "Not stated",
+             "my_mark": "", "my_note": ""}]
+    path = tmp_path / "sheet.xlsx"
+    make_workbook(rows, path)
+    book = load_workbook(path)
+    book["Marks"]["E2"], book["Marks"]["E3"], book["Marks"]["F3"] = 1, 0, "not in answer"
+    book.save(path)
+    back = read_xlsx(path)
+    assert [r["my_mark"] for r in back] == ["1", "0"]
+    assert back[0]["answer_shown"] == "£910.00\nper month" and back[1]["my_note"] == "not in answer"
+    assert back[0]["item"] == "1"

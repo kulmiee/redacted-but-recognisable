@@ -1,9 +1,12 @@
 """Step 6.3: manual re-mark of a random 20% of the study's answers, and agreement with the automatic scorer.
 
-Two commands:
+Three commands:
 
-    .venv/bin/python -m scripts.remark sheet       # makes results/remark/remark_sheet.csv (you mark it)
+    .venv/bin/python -m scripts.remark sheet       # makes results/remark/remark_sheet.csv
+    .venv/bin/python -m scripts.remark xlsx        # makes remark_sheet.xlsx from it: a formatted copy to mark in Excel
     .venv/bin/python -m scripts.remark agreement   # after marking: agreement, Cohen's kappa, disagreements
+
+agreement reads remark_sheet.xlsx if it exists (the copy you marked), otherwise remark_sheet.csv.
 
 How the sheet is made
 - 160 of the 800 answers (20%), 40 per mode, drawn with a fixed seed so the sample can be checked.
@@ -28,6 +31,7 @@ import config
 RESULTS_DIR = Path("results")
 REMARK_DIR = RESULTS_DIR / "remark"
 SHEET = REMARK_DIR / "remark_sheet.csv"
+SHEET_XLSX = REMARK_DIR / "remark_sheet.xlsx"
 KEY = REMARK_DIR / "auto_marks_key.csv"
 REPORT = REMARK_DIR / "agreement.md"
 SEED = 6110
@@ -114,8 +118,99 @@ def make_sheet(log_dir=config.LOG_DIR):
           else f"{len(mismatches)} MISMATCHES: " + "; ".join(mismatches))
 
 
+# Column widths (in characters) for the Excel copy, in the sheet's column order.
+XLSX_WIDTHS = {"item": 6, "question": 38, "expected_answer": 24, "answer_shown": 60, "my_mark": 10, "my_note": 32}
+
+
+def row_height(row):
+    """Points needed so wrapped text in the row is fully visible (Excel does not resize rows written by code)."""
+    lines = 1
+    for column, width in XLSX_WIDTHS.items():
+        text = str(row.get(column, ""))
+        wrapped = sum(max(1, -(-len(part) // (width - 2))) for part in text.split("\n"))
+        lines = max(lines, wrapped)
+    return 15 * lines + 4
+
+
+def make_workbook(rows, path=SHEET_XLSX):
+    """Write the re-mark rows as a formatted Excel file: wrapped text, frozen header, 0/1 drop-down in my_mark."""
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+    from openpyxl.worksheet.datavalidation import DataValidation
+
+    book = Workbook()
+    marks = book.active
+    marks.title = "Marks"
+    columns = list(XLSX_WIDTHS)
+    marks.append(columns)
+    for row in rows:
+        marks.append([int(row["item"])] + [row[c] for c in columns[1:]])
+
+    line = Side(style="thin", color="BFBFBF")
+    band_fill = PatternFill("solid", fgColor="F2F2F2")
+    mark_fill = PatternFill("solid", fgColor="FFF2CC")
+    for index, column in enumerate(columns, start=1):
+        marks.column_dimensions[marks.cell(1, index).column_letter].width = XLSX_WIDTHS[column]
+    for cell in marks[1]:
+        cell.font = Font(bold=True, color="FFFFFF")
+        cell.fill = PatternFill("solid", fgColor="1F4E78")
+        cell.alignment = Alignment(horizontal="center", vertical="center")
+    marks.row_dimensions[1].height = 22
+    for number, row in enumerate(rows, start=2):
+        marks.row_dimensions[number].height = row_height(row)
+        for cell in marks[number]:
+            cell.alignment = Alignment(wrap_text=True, vertical="top",
+                                       horizontal="center" if cell.column in (1, 5) else "left")
+            cell.border = Border(top=line, bottom=line, left=line, right=line)
+            if cell.column == 5:
+                cell.fill = mark_fill
+                cell.font = Font(bold=True)
+            elif number % 2 == 1:
+                cell.fill = band_fill
+    last = len(rows) + 1
+    choice = DataValidation(type="list", formula1='"0,1"', allow_blank=True, showErrorMessage=True,
+                            error="Type 1 (gives the expected fact) or 0 (does not).", errorTitle="0 or 1 only")
+    marks.add_data_validation(choice)
+    choice.add(f"E2:E{last}")
+    marks.freeze_panes = "B2"
+    marks.auto_filter.ref = f"A1:F{last}"
+    marks.page_setup.orientation = "landscape"
+    marks.page_setup.fitToWidth, marks.page_setup.fitToHeight = 1, 0
+    marks.sheet_properties.pageSetUpPr.fitToPage = True
+    marks.print_title_rows = "1:1"
+
+    guide = book.create_sheet("How to mark")
+    guide.column_dimensions["A"].width = 100
+    notes = ["How to mark", "",
+             "In my_mark (yellow column) put 1 if the answer gives the expected fact, in any wording or format.",
+             "Put 0 if it does not (wrong, missing, or a different fact).",
+             "my_note is optional: one line on why, for any answer you found hard to judge.",
+             "The automatic mark and the privacy mode are hidden on purpose, so the re-mark is blind.",
+             "Do not open auto_marks_key.csv until every row is marked.", "",
+             f"Marked so far (out of {len(rows)}):"]
+    for text in notes:
+        guide.append([text])
+    guide.append([f"=COUNTIF(Marks!E2:E{last},0)+COUNTIF(Marks!E2:E{last},1)"])
+    guide["A1"].font = Font(bold=True, size=14)
+    count = guide.cell(len(notes) + 1, 1)
+    count.font = Font(bold=True, size=14)
+    count.alignment = Alignment(horizontal="left")
+    book.save(path)
+
+
+def read_xlsx(path):
+    """Rows of the marked Excel copy as dicts of strings, the same shape read_csv gives."""
+    from openpyxl import load_workbook
+    sheet = load_workbook(path, read_only=True, data_only=True)["Marks"]
+    rows = sheet.iter_rows(values_only=True)
+    header = [str(h) for h in next(rows)]
+    return [{h: "" if v is None else str(int(v)) if isinstance(v, (int, float)) and float(v).is_integer() else str(v)
+             for h, v in zip(header, values)} for values in rows if any(v is not None for v in values)]
+
+
 def agreement():
-    sheet = {r["item"]: r for r in read_csv(SHEET)}
+    rows = read_xlsx(SHEET_XLSX) if SHEET_XLSX.exists() else read_csv(SHEET)
+    sheet = {r["item"]: r for r in rows}
     key = read_csv(KEY)
     blank = [r["item"] for r in sheet.values() if r["my_mark"].strip() not in ("0", "1")]
     if blank:
@@ -159,7 +254,12 @@ if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     if command == "sheet":
         make_sheet()
+    elif command == "xlsx":
+        if SHEET_XLSX.exists():
+            sys.exit(f"{SHEET_XLSX} already exists; it may hold your marks. Move it away first to rebuild it.")
+        make_workbook(read_csv(SHEET))
+        print(f"Wrote {SHEET_XLSX}. Mark it in Excel, save, then run: python -m scripts.remark agreement")
     elif command == "agreement":
         agreement()
     else:
-        sys.exit("usage: python -m scripts.remark sheet | agreement")
+        sys.exit("usage: python -m scripts.remark sheet | xlsx | agreement")
