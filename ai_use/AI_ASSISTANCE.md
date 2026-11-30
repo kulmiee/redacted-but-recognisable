@@ -8,31 +8,79 @@ Tools: **Claude** (Claude Code), **Cursor Grok** (Cursor Agent with Grok), and a
 
 ## Code
 
-| Files | Tool | What AI wrote |
-|---|---|---|
-| `config.py`, `src/dataset/`, `src/rag/`, `src/cloud/`, `src/pipeline/`, `src/privacy/base.py`, `mode1_none.py`, `registry.py` | Claude | The code, from my specification |
-| `scripts/` (dataset, index, retrieval, cost, pilot, postcode, name-detection and preview scripts) | Claude | The scripts |
-| `src/attacker/attack.py` | Claude | Skeleton, function bodies and attacker prompt |
-| `src/privacy/mode2_masking.py` | Another tool, then Claude | First function bodies; Claude simplified them and fixed name and number leaks |
-| `src/privacy/mode3_substitution.py` | Claude | The module |
-| `src/privacy/mode4_minimisation.py` | Claude, then Cursor Grok | Claude: skeleton, bodies, label-stripping fixes. Cursor Grok: the frozen local prompt. The Mode 4 design is mine |
-| `scripts/mode4_local_diagnostic.py` | Cursor Grok | Diagnostic script |
-| `scripts/run_study.py` | Cursor Grok | The study runner |
-| `scripts/compare_mode4_models.py` | To confirm | 3B vs 7B comparison |
-| `src/analysis/` | To confirm | Per-person scores, statistical tests, figures |
-| `scripts/remark.py` | To confirm, then Claude | Re-mark sample and agreement script; Claude added the Excel sheet. The marks are mine |
-| `app/main.py`, `src/interface/`, `run_app.command` | To confirm | The user interface |
-| `tests/` | Same tool as the code each file tests | The tests |
+### `config.py`, `src/dataset/`, `src/rag/`, `src/cloud/`, `src/pipeline/`, `src/privacy/base.py`, `mode1_none.py`, `registry.py`
+- **Tool:** Claude
+- **What AI wrote:** The code, from my specification
+
+### `scripts/` (dataset, index, retrieval, cost, pilot, postcode, name-detection and preview scripts)
+- **Tool:** Claude
+- **What AI wrote:** The scripts
+
+### `src/attacker/attack.py`
+- **Tool:** Claude
+- **What AI wrote:** Skeleton, function bodies and attacker prompt
+
+### `src/privacy/mode2_masking.py`
+- **Tool:** Another tool, then Claude
+- **What AI wrote:** First function bodies; Claude simplified them and fixed name and number leaks
+
+### `src/privacy/mode3_substitution.py`
+- **Tool:** Claude
+- **What AI wrote:** The module
+
+### `src/privacy/mode4_minimisation.py`
+- **Tool:** Claude, then Cursor Grok
+- **What AI wrote:** Claude: skeleton, bodies, label-stripping fixes. Cursor Grok: the frozen local prompt. The Mode 4 design is mine
+
+### `scripts/mode4_local_diagnostic.py`
+- **Tool:** Cursor Grok
+- **What AI wrote:** Diagnostic script
+
+### `scripts/run_study.py`
+- **Tool:** Cursor Grok
+- **What AI wrote:** The study runner
+
+### `scripts/compare_mode4_models.py`
+- **Tool:** To confirm
+- **What AI wrote:** 3B vs 7B comparison
+
+### `src/analysis/`
+- **Tool:** To confirm
+- **What AI wrote:** Per-person scores, statistical tests, figures
+
+### `scripts/remark.py`
+- **Tool:** To confirm, then Claude
+- **What AI wrote:** Re-mark sample and agreement script; Claude added the Excel sheet. The marks are mine
+
+### `app/main.py`, `src/interface/`, `run_app.command`
+- **Tool:** To confirm
+- **What AI wrote:** The user interface
+
+### `tests/`
+- **Tool:** Same tool as the code each file tests
+- **What AI wrote:** The tests
 
 ## Documents
 
-| Files | Tool | What AI wrote |
-|---|---|---|
-| `docs/` design notes, pilot and name-detection write-ups, frozen-prompt record | Claude | The write-ups |
-| `docs/study_runner.md`, `docs/study_cost.md`, `docs/mode4_prompt.md`, `docs/mode4_empty_diagnosis.md`, `docs/verification/` | Cursor Grok | The write-ups and verification notes |
-| `docs/mode4_model_comparison.md`, `docs/running_the_system.md`, `docs/showcase_script.md` | To confirm | The write-ups |
-| `README.md` | Claude | Most of the text |
-| This file and `AI_USE_APPENDIX.md` | Cursor Grok, Claude, Grok Bot | Structure and wording; I fill in what I did |
+### `docs/` design notes, pilot and name-detection write-ups, frozen-prompt record
+- **Tool:** Claude
+- **What AI wrote:** The write-ups
+
+### `docs/study_runner.md`, `docs/study_cost.md`, `docs/mode4_prompt.md`, `docs/mode4_empty_diagnosis.md`, `docs/verification/`
+- **Tool:** Cursor Grok
+- **What AI wrote:** The write-ups and verification notes
+
+### `docs/mode4_model_comparison.md`, `docs/running_the_system.md`, `docs/showcase_script.md`
+- **Tool:** To confirm
+- **What AI wrote:** The write-ups
+
+### `README.md`
+- **Tool:** Claude
+- **What AI wrote:** Most of the text
+
+### This file and `AI_USE_APPENDIX.md`
+- **Tool:** Cursor Grok, Claude, Grok Bot
+- **What AI wrote:** Structure and wording; I fill in what I did
 
 ## Git history
 
