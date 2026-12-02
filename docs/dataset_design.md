@@ -110,8 +110,8 @@ A test checks this.
    deliberate: it matches real documents.
 3. **Income is always derivable from gross pay** (monthly × 12). This is realistic, since every
    payslip reveals it.
-4. **The ≥ 80% Mode 1 target is not yet verified.** It is checked in Milestone 5 (step 5.5). If it
-   fails, we return here and strengthen the clues.
+4. **The ≥ 80% Mode 1 target was met.** The Mode 1 pilot reached 100% by question 10, and the full
+   study 99% (lowest person 80%), so the clues did not need strengthening.
 5. **Simplified payroll maths** (UK 2025/26 rates, no student loans or Scottish rates). This is
    fine for fictional documents.
 6. **Real institutions are used on purpose.** Hospitals, councils and landmarks (e.g. "Norfolk and

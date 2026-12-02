@@ -52,6 +52,10 @@ Tools: **Claude** (Claude Code), **Cursor Grok** (Cursor Agent with Grok), and a
 - **Tool:** To confirm, then Claude
 - **What AI wrote:** Re-mark sample and agreement script; Claude added the Excel sheet. The marks are mine
 
+### `scripts/model_judge.py`, `tests/test_model_judge.py`
+- **Tool:** Claude
+- **What AI wrote:** The model-judge script (local qwen2.5:7b marks the 160 re-marked answers; agreement and kappa against my marks and the keyword scorer), its tests and the judge prompt, frozen in `docs/frozen_prompts.md`. The idea came from my professor's feedback; the marks it is checked against are mine
+
 ### `app/main.py`, `src/interface/`, `run_app.command`
 - **Tool:** To confirm
 - **What AI wrote:** The user interface

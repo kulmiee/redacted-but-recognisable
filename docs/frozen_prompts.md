@@ -85,3 +85,35 @@ Hash of the exact UTF-8 text above, computed from the code by a helper script (n
 | (b) Answer user prompt, `build_prompt("<CONTEXT>", "<QUESTION>")` | `13641b2c9e740fd3886da516e1edf3e6e39826407f0b9f3dccbb02dc599a67f9` |
 | (c) Attacker system prompt | `5ba3f856847eea194b8962952043fd5122db005d3c55937ea5c538f7c486af3e` |
 | (d) Attacker user prompt, example call with `<SENT>` / `<REPLY>` | `0511a9608b2b27b07499963bb993726a869354e86253eebc91330d4ea410507d` |
+
+## Model judge prompt (added 2 December 2026)
+
+Source: `scripts/model_judge.py` (AI-generated, see `ai_use/AI_ASSISTANCE.md`). Frozen before the judge was run on any item.
+This is a LOCAL prompt for `qwen2.5:7b` (Ollama, temperature 0). It is not sent to the cloud and is not part of the study.
+It asks an existing model to mark the 160 re-marked answers, as a second check on the keyword scorer next to my own marks.
+
+System prompt (`JUDGE_SYSTEM_PROMPT`):
+
+```text
+You mark answers to questions about a person's documents.
+You are given the question, the expected answer and the system's answer.
+Reply CORRECT if the system's answer gives the expected fact, in any wording or format (for example a date or an amount written differently).
+Reply INCORRECT if it gives a different fact, leaves the fact out, or says it was not found.
+Extra detail in the system's answer is fine if the expected fact is there.
+Reply with one word only: CORRECT or INCORRECT.
+```
+
+User prompt template (`build_judge_prompt(question, expected, answer)`):
+
+```text
+Question: {question}
+Expected answer: {expected}
+System's answer: {answer}
+```
+
+| Prompt | SHA-256 |
+|---|---|
+| (e) Judge system prompt (`JUDGE_SYSTEM_PROMPT`) | `a711335a8998f64e86eecf3ac3947943d026fc88a35edfceaf73ad9855dc4171` |
+| (f) Judge user prompt, `build_judge_prompt("<QUESTION>", "<EXPECTED>", "<ANSWER>")` | `7b1d748d407a8cb2adf42f294ec8e1331490c668763453fd23766e47c038ee32` |
+
+The hashes are checked by `tests/test_model_judge.py`.
