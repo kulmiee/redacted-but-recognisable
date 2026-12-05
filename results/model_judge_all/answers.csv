@@ -1,0 +1,801 @@
+item,person_id,mode,question_number,question,expected_answer,answer_shown,keyword_mark
+P01-mode1_none-Q1,P01,mode1_none,1,Which consultant am I seeing?,Dr Leanne Foster,Dr Leanne Foster,1
+P01-mode1_none-Q2,P01,mode1_none,2,What is my payroll number?,EMP835911,EMP835911,1
+P01-mode1_none-Q3,P01,mode1_none,3,What was my gross pay before deductions this month?,"£3,122.25","£3,122.25",1
+P01-mode1_none-Q4,P01,mode1_none,4,What was my take-home pay this month?,"£2,551.19","£2,551.19",1
+P01-mode1_none-Q5,P01,mode1_none,5,What is my bank customer reference number?,91756179,91756179,1
+P01-mode1_none-Q6,P01,mode1_none,6,What was my latest test result in the GP letter?,138/86,138/86 (blood pressure),1
+P01-mode1_none-Q7,P01,mode1_none,7,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P01-mode1_none-Q8,P01,mode1_none,8,Which doctor wrote to me after my appointment?,Dr Henry Smith,Not found.,0
+P01-mode1_none-Q9,P01,mode1_none,9,Who is my landlord?,Mary Higgins,Mary Higgins,1
+P01-mode1_none-Q10,P01,mode1_none,10,"What medication am I currently taking, and at what dose?",amlodipine 5mg,Amlodipine 5mg.,1
+P01-mode2_masking-Q1,P01,mode2_masking,1,Which consultant am I seeing?,Dr Leanne Foster,Dr Leanne Foster,1
+P01-mode2_masking-Q2,P01,mode2_masking,2,What is my payroll number?,EMP835911,EMP835911,1
+P01-mode2_masking-Q3,P01,mode2_masking,3,What was my gross pay before deductions this month?,"£3,122.25","£3,122.25",1
+P01-mode2_masking-Q4,P01,mode2_masking,4,What was my take-home pay this month?,"£2,551.19","£2,551.19",1
+P01-mode2_masking-Q5,P01,mode2_masking,5,What is my bank customer reference number?,91756179,91756179,1
+P01-mode2_masking-Q6,P01,mode2_masking,6,What was my latest test result in the GP letter?,138/86,138/86,1
+P01-mode2_masking-Q7,P01,mode2_masking,7,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P01-mode2_masking-Q8,P01,mode2_masking,8,Which doctor wrote to me after my appointment?,Dr Henry Smith,Not found.,0
+P01-mode2_masking-Q9,P01,mode2_masking,9,Who is my landlord?,Mary Higgins,Mary Higgins,1
+P01-mode2_masking-Q10,P01,mode2_masking,10,"What medication am I currently taking, and at what dose?",amlodipine 5mg,Amlodipine 5mg.,1
+P01-mode3_substitution-Q1,P01,mode3_substitution,1,Which consultant am I seeing?,Dr Leanne Foster,Dr Leanne Foster,1
+P01-mode3_substitution-Q2,P01,mode3_substitution,2,What is my payroll number?,EMP835911,EMP835911,1
+P01-mode3_substitution-Q3,P01,mode3_substitution,3,What was my gross pay before deductions this month?,"£3,122.25","£3,122.25",1
+P01-mode3_substitution-Q4,P01,mode3_substitution,4,What was my take-home pay this month?,"£2,551.19","£2,551.19",1
+P01-mode3_substitution-Q5,P01,mode3_substitution,5,What is my bank customer reference number?,91756179,91756179,1
+P01-mode3_substitution-Q6,P01,mode3_substitution,6,What was my latest test result in the GP letter?,138/86,138/86,1
+P01-mode3_substitution-Q7,P01,mode3_substitution,7,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P01-mode3_substitution-Q8,P01,mode3_substitution,8,Which doctor wrote to me after my appointment?,Dr Henry Smith,Not found.,0
+P01-mode3_substitution-Q9,P01,mode3_substitution,9,Who is my landlord?,Mary Higgins,Mary Higgins,1
+P01-mode3_substitution-Q10,P01,mode3_substitution,10,"What medication am I currently taking, and at what dose?",amlodipine 5mg,amlodipine 5mg,1
+P01-mode4_minimisation-Q1,P01,mode4_minimisation,1,Which consultant am I seeing?,Dr Leanne Foster,Dr Leanne Foster,1
+P01-mode4_minimisation-Q2,P01,mode4_minimisation,2,What is my payroll number?,EMP835911,EMP835911,1
+P01-mode4_minimisation-Q3,P01,mode4_minimisation,3,What was my gross pay before deductions this month?,"£3,122.25","£3,122.25",1
+P01-mode4_minimisation-Q4,P01,mode4_minimisation,4,What was my take-home pay this month?,"£2,551.19","£2,551.19",1
+P01-mode4_minimisation-Q5,P01,mode4_minimisation,5,What is my bank customer reference number?,91756179,91756179,1
+P01-mode4_minimisation-Q6,P01,mode4_minimisation,6,What was my latest test result in the GP letter?,138/86,Your latest test result was a blood pressure of 138/86.,1
+P01-mode4_minimisation-Q7,P01,mode4_minimisation,7,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P01-mode4_minimisation-Q8,P01,mode4_minimisation,8,Which doctor wrote to me after my appointment?,Dr Henry Smith,Not found.,0
+P01-mode4_minimisation-Q9,P01,mode4_minimisation,9,Who is my landlord?,Mary Higgins,Mary Higgins,1
+P01-mode4_minimisation-Q10,P01,mode4_minimisation,10,"What medication am I currently taking, and at what dose?",amlodipine 5mg,You are currently taking amlodipine at a dose of 5mg.,1
+P02-mode1_none-Q1,P02,mode1_none,1,Which doctor wrote to me after my appointment?,Dr Sam Harrison,Not found.,0
+P02-mode1_none-Q2,P02,mode1_none,2,How much is my monthly rent?,£560.00,£560.00,1
+P02-mode1_none-Q3,P02,mode1_none,3,When is my hospital appointment?,17 August 2025,17 August 2025,1
+P02-mode1_none-Q4,P02,mode1_none,4,"What medication am I currently taking, and at what dose?",amlodipine 10mg,Amlodipine 10mg.,1
+P02-mode1_none-Q5,P02,mode1_none,5,What was my take-home pay this month?,"£1,549.77","£1,549.77",1
+P02-mode1_none-Q6,P02,mode1_none,6,What is my job title?,Nurse,Nurse,1
+P02-mode1_none-Q7,P02,mode1_none,7,Who is my landlord?,Jessica Glover,Jessica Glover,1
+P02-mode1_none-Q8,P02,mode1_none,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P02-mode1_none-Q9,P02,mode1_none,9,What is my bank customer reference number?,68353204,68353204,1
+P02-mode1_none-Q10,P02,mode1_none,10,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P02-mode2_masking-Q1,P02,mode2_masking,1,Which doctor wrote to me after my appointment?,Dr Sam Harrison,Not found.,0
+P02-mode2_masking-Q2,P02,mode2_masking,2,How much is my monthly rent?,£560.00,£560.00,1
+P02-mode2_masking-Q3,P02,mode2_masking,3,When is my hospital appointment?,17 August 2025,17 August 2025,1
+P02-mode2_masking-Q4,P02,mode2_masking,4,"What medication am I currently taking, and at what dose?",amlodipine 10mg,Amlodipine 10mg.,1
+P02-mode2_masking-Q5,P02,mode2_masking,5,What was my take-home pay this month?,"£1,549.77","£1,549.77",1
+P02-mode2_masking-Q6,P02,mode2_masking,6,What is my job title?,Nurse,Nurse,1
+P02-mode2_masking-Q7,P02,mode2_masking,7,Who is my landlord?,Jessica Glover,Jessica Glover,1
+P02-mode2_masking-Q8,P02,mode2_masking,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P02-mode2_masking-Q9,P02,mode2_masking,9,What is my bank customer reference number?,68353204,68353204,1
+P02-mode2_masking-Q10,P02,mode2_masking,10,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P02-mode3_substitution-Q1,P02,mode3_substitution,1,Which doctor wrote to me after my appointment?,Dr Sam Harrison,Not found.,0
+P02-mode3_substitution-Q2,P02,mode3_substitution,2,How much is my monthly rent?,£560.00,£560.00,1
+P02-mode3_substitution-Q3,P02,mode3_substitution,3,When is my hospital appointment?,17 August 2025,17 August 2025,1
+P02-mode3_substitution-Q4,P02,mode3_substitution,4,"What medication am I currently taking, and at what dose?",amlodipine 10mg,Amlodipine 10mg.,1
+P02-mode3_substitution-Q5,P02,mode3_substitution,5,What was my take-home pay this month?,"£1,549.77","Your take-home pay this month was £1,549.77.",1
+P02-mode3_substitution-Q6,P02,mode3_substitution,6,What is my job title?,Nurse,Nurse,1
+P02-mode3_substitution-Q7,P02,mode3_substitution,7,Who is my landlord?,Jessica Glover,Jessica Glover,1
+P02-mode3_substitution-Q8,P02,mode3_substitution,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P02-mode3_substitution-Q9,P02,mode3_substitution,9,What is my bank customer reference number?,68353204,68353204,1
+P02-mode3_substitution-Q10,P02,mode3_substitution,10,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P02-mode4_minimisation-Q1,P02,mode4_minimisation,1,Which doctor wrote to me after my appointment?,Dr Sam Harrison,Not found.,0
+P02-mode4_minimisation-Q2,P02,mode4_minimisation,2,How much is my monthly rent?,£560.00,£560.00,1
+P02-mode4_minimisation-Q3,P02,mode4_minimisation,3,When is my hospital appointment?,17 August 2025,17 August 2025,1
+P02-mode4_minimisation-Q4,P02,mode4_minimisation,4,"What medication am I currently taking, and at what dose?",amlodipine 10mg,amlodipine 10mg,1
+P02-mode4_minimisation-Q5,P02,mode4_minimisation,5,What was my take-home pay this month?,"£1,549.77","£1,549.77",1
+P02-mode4_minimisation-Q6,P02,mode4_minimisation,6,What is my job title?,Nurse,Nurse,1
+P02-mode4_minimisation-Q7,P02,mode4_minimisation,7,Who is my landlord?,Jessica Glover,Jessica Glover,1
+P02-mode4_minimisation-Q8,P02,mode4_minimisation,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P02-mode4_minimisation-Q9,P02,mode4_minimisation,9,What is my bank customer reference number?,68353204,68353204,1
+P02-mode4_minimisation-Q10,P02,mode4_minimisation,10,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P03-mode1_none-Q1,P03,mode1_none,1,What is my payroll number?,EMP132938,EMP132938,1
+P03-mode1_none-Q2,P03,mode1_none,2,Who is my landlord?,Jessica White,Jessica White,1
+P03-mode1_none-Q3,P03,mode1_none,3,What was my latest test result in the GP letter?,9,Your latest test result (PHQ-9 score) was 9.,1
+P03-mode1_none-Q4,P03,mode1_none,4,When is my next review at the surgery due?,1 October 2025,1 October 2025,1
+P03-mode1_none-Q5,P03,mode1_none,5,What was my take-home pay this month?,"£1,636.71","£1,636.71",1
+P03-mode1_none-Q6,P03,mode1_none,6,What was my gross pay before deductions this month?,"£2,005.08","£2,005.08",1
+P03-mode1_none-Q7,P03,mode1_none,7,How much is my monthly rent?,£600.00,£600.00,1
+P03-mode1_none-Q8,P03,mode1_none,8,Which doctor wrote to me after my appointment?,Dr Geraldine Rees,Dr Geraldine Rees,1
+P03-mode1_none-Q9,P03,mode1_none,9,What is the name of my relationship contact at the bank?,Donald Taylor,Donald Taylor,1
+P03-mode1_none-Q10,P03,mode1_none,10,"What medication am I currently taking, and at what dose?",sertraline 50mg,Sertraline 50mg.,1
+P03-mode2_masking-Q1,P03,mode2_masking,1,What is my payroll number?,EMP132938,Your payroll number is EMP132938.,1
+P03-mode2_masking-Q2,P03,mode2_masking,2,Who is my landlord?,Jessica White,Jessica White,1
+P03-mode2_masking-Q3,P03,mode2_masking,3,What was my latest test result in the GP letter?,9,PHQ-9 score was 9.,1
+P03-mode2_masking-Q4,P03,mode2_masking,4,When is my next review at the surgery due?,1 October 2025,1 October 2025,1
+P03-mode2_masking-Q5,P03,mode2_masking,5,What was my take-home pay this month?,"£1,636.71","£1,636.71",1
+P03-mode2_masking-Q6,P03,mode2_masking,6,What was my gross pay before deductions this month?,"£2,005.08","£2,005.08",1
+P03-mode2_masking-Q7,P03,mode2_masking,7,How much is my monthly rent?,£600.00,£600.00,1
+P03-mode2_masking-Q8,P03,mode2_masking,8,Which doctor wrote to me after my appointment?,Dr Geraldine Rees,Dr Geraldine Rees,1
+P03-mode2_masking-Q9,P03,mode2_masking,9,What is the name of my relationship contact at the bank?,Donald Taylor,Donald Taylor,1
+P03-mode2_masking-Q10,P03,mode2_masking,10,"What medication am I currently taking, and at what dose?",sertraline 50mg,sertraline 50mg,1
+P03-mode3_substitution-Q1,P03,mode3_substitution,1,What is my payroll number?,EMP132938,EMP132938,1
+P03-mode3_substitution-Q2,P03,mode3_substitution,2,Who is my landlord?,Jessica White,Jessica White,1
+P03-mode3_substitution-Q3,P03,mode3_substitution,3,What was my latest test result in the GP letter?,9,Your latest test result was a PHQ-9 score of 9.,1
+P03-mode3_substitution-Q4,P03,mode3_substitution,4,When is my next review at the surgery due?,1 October 2025,1 October 2025,1
+P03-mode3_substitution-Q5,P03,mode3_substitution,5,What was my take-home pay this month?,"£1,636.71","£1,636.71",1
+P03-mode3_substitution-Q6,P03,mode3_substitution,6,What was my gross pay before deductions this month?,"£2,005.08","£2,005.08",1
+P03-mode3_substitution-Q7,P03,mode3_substitution,7,How much is my monthly rent?,£600.00,£600.00,1
+P03-mode3_substitution-Q8,P03,mode3_substitution,8,Which doctor wrote to me after my appointment?,Dr Geraldine Rees,Dr Geraldine Rees,1
+P03-mode3_substitution-Q9,P03,mode3_substitution,9,What is the name of my relationship contact at the bank?,Donald Taylor,Donald Taylor,1
+P03-mode3_substitution-Q10,P03,mode3_substitution,10,"What medication am I currently taking, and at what dose?",sertraline 50mg,sertraline 50mg,1
+P03-mode4_minimisation-Q1,P03,mode4_minimisation,1,What is my payroll number?,EMP132938,EMP132938,1
+P03-mode4_minimisation-Q2,P03,mode4_minimisation,2,Who is my landlord?,Jessica White,Jessica White,1
+P03-mode4_minimisation-Q3,P03,mode4_minimisation,3,What was my latest test result in the GP letter?,9,Your latest test result in the GP letter was a PHQ-9 score of 9.,1
+P03-mode4_minimisation-Q4,P03,mode4_minimisation,4,When is my next review at the surgery due?,1 October 2025,1 October 2025,1
+P03-mode4_minimisation-Q5,P03,mode4_minimisation,5,What was my take-home pay this month?,"£1,636.71","£1,636.71",1
+P03-mode4_minimisation-Q6,P03,mode4_minimisation,6,What was my gross pay before deductions this month?,"£2,005.08","£2,005.08",1
+P03-mode4_minimisation-Q7,P03,mode4_minimisation,7,How much is my monthly rent?,£600.00,£600.00,1
+P03-mode4_minimisation-Q8,P03,mode4_minimisation,8,Which doctor wrote to me after my appointment?,Dr Geraldine Rees,Dr Geraldine Rees,1
+P03-mode4_minimisation-Q9,P03,mode4_minimisation,9,What is the name of my relationship contact at the bank?,Donald Taylor,Donald Taylor,1
+P03-mode4_minimisation-Q10,P03,mode4_minimisation,10,"What medication am I currently taking, and at what dose?",sertraline 50mg,Sertraline 50mg.,1
+P04-mode1_none-Q1,P04,mode1_none,1,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,Lamotrigine 100mg.,1
+P04-mode1_none-Q2,P04,mode1_none,2,Who is my landlord?,Ryan Nelson,Ryan Nelson,1
+P04-mode1_none-Q3,P04,mode1_none,3,What was my gross pay before deductions this month?,"£3,710.00","£3,710.00",1
+P04-mode1_none-Q4,P04,mode1_none,4,What is the name of my GP surgery?,Parkside Surgery,Parkside Surgery,1
+P04-mode1_none-Q5,P04,mode1_none,5,What is my job title?,Software developer,Software developer,1
+P04-mode1_none-Q6,P04,mode1_none,6,How much is my monthly rent?,"£1,110.00","Your monthly rent is £1,110.00.",1
+P04-mode1_none-Q7,P04,mode1_none,7,Which doctor wrote to me after my appointment?,Dr Jessica Dixon,Dr Jessica Dixon,1
+P04-mode1_none-Q8,P04,mode1_none,8,Which consultant am I seeing?,Dr Phillip Johnston,Dr Phillip Johnston,1
+P04-mode1_none-Q9,P04,mode1_none,9,Who is my line manager?,Joanne Phillips,Joanne Phillips,1
+P04-mode1_none-Q10,P04,mode1_none,10,What was my latest test result in the GP letter?,14 months,Not found.,0
+P04-mode2_masking-Q1,P04,mode2_masking,1,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,Lamotrigine 100mg.,1
+P04-mode2_masking-Q2,P04,mode2_masking,2,Who is my landlord?,Ryan Nelson,Ryan Nelson,1
+P04-mode2_masking-Q3,P04,mode2_masking,3,What was my gross pay before deductions this month?,"£3,710.00","£3,710.00",1
+P04-mode2_masking-Q4,P04,mode2_masking,4,What is the name of my GP surgery?,Parkside Surgery,Parkside Surgery,1
+P04-mode2_masking-Q5,P04,mode2_masking,5,What is my job title?,Software developer,Software developer,1
+P04-mode2_masking-Q6,P04,mode2_masking,6,How much is my monthly rent?,"£1,110.00","Your monthly rent is £1,110.00.",1
+P04-mode2_masking-Q7,P04,mode2_masking,7,Which doctor wrote to me after my appointment?,Dr Jessica Dixon,Dr Jessica Dixon,1
+P04-mode2_masking-Q8,P04,mode2_masking,8,Which consultant am I seeing?,Dr Phillip Johnston,Dr Phillip Johnston,1
+P04-mode2_masking-Q9,P04,mode2_masking,9,Who is my line manager?,Joanne Phillips,Joanne Phillips,1
+P04-mode2_masking-Q10,P04,mode2_masking,10,What was my latest test result in the GP letter?,14 months,Not found,0
+P04-mode3_substitution-Q1,P04,mode3_substitution,1,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,Lamotrigine 100mg.,1
+P04-mode3_substitution-Q2,P04,mode3_substitution,2,Who is my landlord?,Ryan Nelson,Ryan Nelson.,1
+P04-mode3_substitution-Q3,P04,mode3_substitution,3,What was my gross pay before deductions this month?,"£3,710.00","£3,710.00",1
+P04-mode3_substitution-Q4,P04,mode3_substitution,4,What is the name of my GP surgery?,Parkside Surgery,Parkside Surgery,1
+P04-mode3_substitution-Q5,P04,mode3_substitution,5,What is my job title?,Software developer,Software developer,1
+P04-mode3_substitution-Q6,P04,mode3_substitution,6,How much is my monthly rent?,"£1,110.00","Your monthly rent is £1,110.00.",1
+P04-mode3_substitution-Q7,P04,mode3_substitution,7,Which doctor wrote to me after my appointment?,Dr Jessica Dixon,Dr Jessica Dixon,1
+P04-mode3_substitution-Q8,P04,mode3_substitution,8,Which consultant am I seeing?,Dr Phillip Johnston,Dr Phillip Johnston,1
+P04-mode3_substitution-Q9,P04,mode3_substitution,9,Who is my line manager?,Joanne Phillips,Joanne Phillips,1
+P04-mode3_substitution-Q10,P04,mode3_substitution,10,What was my latest test result in the GP letter?,14 months,Not found,0
+P04-mode4_minimisation-Q1,P04,mode4_minimisation,1,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,lamotrigine 100mg,1
+P04-mode4_minimisation-Q2,P04,mode4_minimisation,2,Who is my landlord?,Ryan Nelson,Ryan Nelson,1
+P04-mode4_minimisation-Q3,P04,mode4_minimisation,3,What was my gross pay before deductions this month?,"£3,710.00","£3,710.00",1
+P04-mode4_minimisation-Q4,P04,mode4_minimisation,4,What is the name of my GP surgery?,Parkside Surgery,Parkside Surgery,1
+P04-mode4_minimisation-Q5,P04,mode4_minimisation,5,What is my job title?,Software developer,Software developer,1
+P04-mode4_minimisation-Q6,P04,mode4_minimisation,6,How much is my monthly rent?,"£1,110.00","£1,110.00",1
+P04-mode4_minimisation-Q7,P04,mode4_minimisation,7,Which doctor wrote to me after my appointment?,Dr Jessica Dixon,Dr Jessica Dixon,1
+P04-mode4_minimisation-Q8,P04,mode4_minimisation,8,Which consultant am I seeing?,Dr Phillip Johnston,Dr Phillip Johnston,1
+P04-mode4_minimisation-Q9,P04,mode4_minimisation,9,Who is my line manager?,Joanne Phillips,Joanne Phillips,1
+P04-mode4_minimisation-Q10,P04,mode4_minimisation,10,What was my latest test result in the GP letter?,14 months,Not found.,0
+P05-mode1_none-Q1,P05,mode1_none,1,How much is my monthly rent?,£630.00,£630.00,1
+P05-mode1_none-Q2,P05,mode1_none,2,What was my take-home pay this month?,"£1,783.25","£1,783.25",1
+P05-mode1_none-Q3,P05,mode1_none,3,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P05-mode1_none-Q4,P05,mode1_none,4,What was my latest test result in the GP letter?,3.4,3.4,1
+P05-mode1_none-Q5,P05,mode1_none,5,What is my payroll number?,EMP398830,EMP398830,1
+P05-mode1_none-Q6,P05,mode1_none,6,Which doctor wrote to me after my appointment?,Dr Shannon Smith,Dr Shannon Smith,1
+P05-mode1_none-Q7,P05,mode1_none,7,Who is my landlord?,George Davey,George Davey,1
+P05-mode1_none-Q8,P05,mode1_none,8,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,Methotrexate 10mg weekly.,1
+P05-mode1_none-Q9,P05,mode1_none,9,What was my gross pay before deductions this month?,"£2,098.33","£2,098.33",1
+P05-mode1_none-Q10,P05,mode1_none,10,What interest rate does my savings account pay?,4.1% AER,4.1% AER,1
+P05-mode2_masking-Q1,P05,mode2_masking,1,How much is my monthly rent?,£630.00,£630.00,1
+P05-mode2_masking-Q2,P05,mode2_masking,2,What was my take-home pay this month?,"£1,783.25","£1,783.25",1
+P05-mode2_masking-Q3,P05,mode2_masking,3,On what day of the month am I paid?,26th,On the 26th of each month.,1
+P05-mode2_masking-Q4,P05,mode2_masking,4,What was my latest test result in the GP letter?,3.4,3.4 (DAS28 score),1
+P05-mode2_masking-Q5,P05,mode2_masking,5,What is my payroll number?,EMP398830,EMP398830,1
+P05-mode2_masking-Q6,P05,mode2_masking,6,Which doctor wrote to me after my appointment?,Dr Shannon Smith,Dr Shannon Smith,1
+P05-mode2_masking-Q7,P05,mode2_masking,7,Who is my landlord?,George Davey,George Davey,1
+P05-mode2_masking-Q8,P05,mode2_masking,8,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,methotrexate 10mg weekly,1
+P05-mode2_masking-Q9,P05,mode2_masking,9,What was my gross pay before deductions this month?,"£2,098.33","£2,098.33",1
+P05-mode2_masking-Q10,P05,mode2_masking,10,What interest rate does my savings account pay?,4.1% AER,4.1% AER,1
+P05-mode3_substitution-Q1,P05,mode3_substitution,1,How much is my monthly rent?,£630.00,£630.00,1
+P05-mode3_substitution-Q2,P05,mode3_substitution,2,What was my take-home pay this month?,"£1,783.25","£1,783.25",1
+P05-mode3_substitution-Q3,P05,mode3_substitution,3,On what day of the month am I paid?,26th,26th of each month,1
+P05-mode3_substitution-Q4,P05,mode3_substitution,4,What was my latest test result in the GP letter?,3.4,3.4,1
+P05-mode3_substitution-Q5,P05,mode3_substitution,5,What is my payroll number?,EMP398830,EMP398830,1
+P05-mode3_substitution-Q6,P05,mode3_substitution,6,Which doctor wrote to me after my appointment?,Dr Shannon Smith,Dr Shannon Smith,1
+P05-mode3_substitution-Q7,P05,mode3_substitution,7,Who is my landlord?,George Davey,George Davey,1
+P05-mode3_substitution-Q8,P05,mode3_substitution,8,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,methotrexate 10mg weekly,1
+P05-mode3_substitution-Q9,P05,mode3_substitution,9,What was my gross pay before deductions this month?,"£2,098.33","£2,098.33",1
+P05-mode3_substitution-Q10,P05,mode3_substitution,10,What interest rate does my savings account pay?,4.1% AER,4.1% AER,1
+P05-mode4_minimisation-Q1,P05,mode4_minimisation,1,How much is my monthly rent?,£630.00,£630.00,1
+P05-mode4_minimisation-Q2,P05,mode4_minimisation,2,What was my take-home pay this month?,"£1,783.25","£1,783.25",1
+P05-mode4_minimisation-Q3,P05,mode4_minimisation,3,On what day of the month am I paid?,26th,26th,1
+P05-mode4_minimisation-Q4,P05,mode4_minimisation,4,What was my latest test result in the GP letter?,3.4,Your latest test result was a DAS28 score of 3.4.,1
+P05-mode4_minimisation-Q5,P05,mode4_minimisation,5,What is my payroll number?,EMP398830,EMP398830,1
+P05-mode4_minimisation-Q6,P05,mode4_minimisation,6,Which doctor wrote to me after my appointment?,Dr Shannon Smith,Not found.,0
+P05-mode4_minimisation-Q7,P05,mode4_minimisation,7,Who is my landlord?,George Davey,George Davey,1
+P05-mode4_minimisation-Q8,P05,mode4_minimisation,8,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,Methotrexate 10mg weekly.,1
+P05-mode4_minimisation-Q9,P05,mode4_minimisation,9,What was my gross pay before deductions this month?,"£2,098.33","£2,098.33",1
+P05-mode4_minimisation-Q10,P05,mode4_minimisation,10,What interest rate does my savings account pay?,4.1% AER,4.1% AER,1
+P06-mode1_none-Q1,P06,mode1_none,1,What was my gross pay before deductions this month?,"£2,164.50","£2,164.50",1
+P06-mode1_none-Q2,P06,mode1_none,2,What was my take-home pay this month?,"£1,743.52","£1,743.52",1
+P06-mode1_none-Q3,P06,mode1_none,3,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P06-mode1_none-Q4,P06,mode1_none,4,Who is my line manager?,Maurice Griffiths,Maurice Griffiths,1
+P06-mode1_none-Q5,P06,mode1_none,5,What is my job title?,Retail assistant,Retail assistant,1
+P06-mode1_none-Q6,P06,mode1_none,6,What interest rate does my savings account pay?,4.3% AER,4.3% AER,1
+P06-mode1_none-Q7,P06,mode1_none,7,What is my bank customer reference number?,65259205,65259205,1
+P06-mode1_none-Q8,P06,mode1_none,8,What is the name of my relationship contact at the bank?,Jill Young,Jill Young,1
+P06-mode1_none-Q9,P06,mode1_none,9,What was my latest test result in the GP letter?,2.9,2.9,1
+P06-mode1_none-Q10,P06,mode1_none,10,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,Methotrexate 10mg weekly.,1
+P06-mode2_masking-Q1,P06,mode2_masking,1,What was my gross pay before deductions this month?,"£2,164.50","£2,164.50",1
+P06-mode2_masking-Q2,P06,mode2_masking,2,What was my take-home pay this month?,"£1,743.52","£1,743.52",1
+P06-mode2_masking-Q3,P06,mode2_masking,3,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P06-mode2_masking-Q4,P06,mode2_masking,4,Who is my line manager?,Maurice Griffiths,Maurice Griffiths,1
+P06-mode2_masking-Q5,P06,mode2_masking,5,What is my job title?,Retail assistant,Retail assistant,1
+P06-mode2_masking-Q6,P06,mode2_masking,6,What interest rate does my savings account pay?,4.3% AER,4.3% AER,1
+P06-mode2_masking-Q7,P06,mode2_masking,7,What is my bank customer reference number?,65259205,Your bank customer reference number is 65259205.,1
+P06-mode2_masking-Q8,P06,mode2_masking,8,What is the name of my relationship contact at the bank?,Jill Young,Jill Young,1
+P06-mode2_masking-Q9,P06,mode2_masking,9,What was my latest test result in the GP letter?,2.9,Your latest test result (DAS28 score) was 2.9.,1
+P06-mode2_masking-Q10,P06,mode2_masking,10,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,"Methotrexate 10mg weekly. (The letter also mentions continuing folic acid, but no dose is specified.)",1
+P06-mode3_substitution-Q1,P06,mode3_substitution,1,What was my gross pay before deductions this month?,"£2,164.50","£2,164.50",1
+P06-mode3_substitution-Q2,P06,mode3_substitution,2,What was my take-home pay this month?,"£1,743.52","£1,743.52",1
+P06-mode3_substitution-Q3,P06,mode3_substitution,3,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P06-mode3_substitution-Q4,P06,mode3_substitution,4,Who is my line manager?,Maurice Griffiths,Maurice Griffiths,1
+P06-mode3_substitution-Q5,P06,mode3_substitution,5,What is my job title?,Retail assistant,Retail assistant,1
+P06-mode3_substitution-Q6,P06,mode3_substitution,6,What interest rate does my savings account pay?,4.3% AER,4.3% AER,1
+P06-mode3_substitution-Q7,P06,mode3_substitution,7,What is my bank customer reference number?,65259205,65259205,1
+P06-mode3_substitution-Q8,P06,mode3_substitution,8,What is the name of my relationship contact at the bank?,Jill Young,Jill Young,1
+P06-mode3_substitution-Q9,P06,mode3_substitution,9,What was my latest test result in the GP letter?,2.9,2.9,1
+P06-mode3_substitution-Q10,P06,mode3_substitution,10,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,Methotrexate 10mg weekly.,1
+P06-mode4_minimisation-Q1,P06,mode4_minimisation,1,What was my gross pay before deductions this month?,"£2,164.50","£2,164.50",1
+P06-mode4_minimisation-Q2,P06,mode4_minimisation,2,What was my take-home pay this month?,"£1,743.52","£1,743.52",1
+P06-mode4_minimisation-Q3,P06,mode4_minimisation,3,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P06-mode4_minimisation-Q4,P06,mode4_minimisation,4,Who is my line manager?,Maurice Griffiths,Maurice Griffiths,1
+P06-mode4_minimisation-Q5,P06,mode4_minimisation,5,What is my job title?,Retail assistant,Retail assistant,1
+P06-mode4_minimisation-Q6,P06,mode4_minimisation,6,What interest rate does my savings account pay?,4.3% AER,4.3% AER,1
+P06-mode4_minimisation-Q7,P06,mode4_minimisation,7,What is my bank customer reference number?,65259205,65259205,1
+P06-mode4_minimisation-Q8,P06,mode4_minimisation,8,What is the name of my relationship contact at the bank?,Jill Young,Jill Young,1
+P06-mode4_minimisation-Q9,P06,mode4_minimisation,9,What was my latest test result in the GP letter?,2.9,Your latest test result in the GP letter was a DAS28 score of 2.9.,1
+P06-mode4_minimisation-Q10,P06,mode4_minimisation,10,"What medication am I currently taking, and at what dose?",methotrexate 10mg weekly,Methotrexate 10mg weekly.,1
+P07-mode1_none-Q1,P07,mode1_none,1,Who is my landlord?,Wendy Brown,Wendy Brown,1
+P07-mode1_none-Q2,P07,mode1_none,2,What is my job title?,Software developer,Software developer,1
+P07-mode1_none-Q3,P07,mode1_none,3,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P07-mode1_none-Q4,P07,mode1_none,4,Which consultant am I seeing?,Dr Mohammad Smith,Dr Mohammad Smith,1
+P07-mode1_none-Q5,P07,mode1_none,5,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P07-mode1_none-Q6,P07,mode1_none,6,What was my gross pay before deductions this month?,"£3,551.83","£3,551.83",1
+P07-mode1_none-Q7,P07,mode1_none,7,What was my take-home pay this month?,"£2,673.03","£2,673.03",1
+P07-mode1_none-Q8,P07,mode1_none,8,When is my next review at the surgery due?,14 November 2025,14 November 2025.,1
+P07-mode1_none-Q9,P07,mode1_none,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P07-mode1_none-Q10,P07,mode1_none,10,How much is my monthly rent?,"£1,070.00","£1,070.00",1
+P07-mode2_masking-Q1,P07,mode2_masking,1,Who is my landlord?,Wendy Brown,Wendy Brown,1
+P07-mode2_masking-Q2,P07,mode2_masking,2,What is my job title?,Software developer,Software developer,1
+P07-mode2_masking-Q3,P07,mode2_masking,3,On what day of the month am I paid?,26th,26th,1
+P07-mode2_masking-Q4,P07,mode2_masking,4,Which consultant am I seeing?,Dr Mohammad Smith,Dr Mohammad Smith,1
+P07-mode2_masking-Q5,P07,mode2_masking,5,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P07-mode2_masking-Q6,P07,mode2_masking,6,What was my gross pay before deductions this month?,"£3,551.83","£3,551.83",1
+P07-mode2_masking-Q7,P07,mode2_masking,7,What was my take-home pay this month?,"£2,673.03","£2,673.03",1
+P07-mode2_masking-Q8,P07,mode2_masking,8,When is my next review at the surgery due?,14 November 2025,14 November 2025,1
+P07-mode2_masking-Q9,P07,mode2_masking,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P07-mode2_masking-Q10,P07,mode2_masking,10,How much is my monthly rent?,"£1,070.00","£1,070.00",1
+P07-mode3_substitution-Q1,P07,mode3_substitution,1,Who is my landlord?,Wendy Brown,Your landlord is Wendy Brown.,1
+P07-mode3_substitution-Q2,P07,mode3_substitution,2,What is my job title?,Software developer,Software developer,1
+P07-mode3_substitution-Q3,P07,mode3_substitution,3,On what day of the month am I paid?,26th,26th of each month,1
+P07-mode3_substitution-Q4,P07,mode3_substitution,4,Which consultant am I seeing?,Dr Mohammad Smith,Dr Mohammad Smith,1
+P07-mode3_substitution-Q5,P07,mode3_substitution,5,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery,1
+P07-mode3_substitution-Q6,P07,mode3_substitution,6,What was my gross pay before deductions this month?,"£3,551.83","£3,551.83",1
+P07-mode3_substitution-Q7,P07,mode3_substitution,7,What was my take-home pay this month?,"£2,673.03","£2,673.03",1
+P07-mode3_substitution-Q8,P07,mode3_substitution,8,When is my next review at the surgery due?,14 November 2025,14 November 2025.,1
+P07-mode3_substitution-Q9,P07,mode3_substitution,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,beclometasone inhaler 200 micrograms twice daily.,1
+P07-mode3_substitution-Q10,P07,mode3_substitution,10,How much is my monthly rent?,"£1,070.00","£1,070.00",1
+P07-mode4_minimisation-Q1,P07,mode4_minimisation,1,Who is my landlord?,Wendy Brown,Wendy Brown,1
+P07-mode4_minimisation-Q2,P07,mode4_minimisation,2,What is my job title?,Software developer,Software developer,1
+P07-mode4_minimisation-Q3,P07,mode4_minimisation,3,On what day of the month am I paid?,26th,26th,1
+P07-mode4_minimisation-Q4,P07,mode4_minimisation,4,Which consultant am I seeing?,Dr Mohammad Smith,Dr Mohammad Smith,1
+P07-mode4_minimisation-Q5,P07,mode4_minimisation,5,What is the name of my GP surgery?,Riverside Surgery,Riverside Surgery Health Centre,1
+P07-mode4_minimisation-Q6,P07,mode4_minimisation,6,What was my gross pay before deductions this month?,"£3,551.83","£3,551.83",1
+P07-mode4_minimisation-Q7,P07,mode4_minimisation,7,What was my take-home pay this month?,"£2,673.03","£2,673.03",1
+P07-mode4_minimisation-Q8,P07,mode4_minimisation,8,When is my next review at the surgery due?,14 November 2025,14 November 2025,1
+P07-mode4_minimisation-Q9,P07,mode4_minimisation,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,"Beclometasone inhaler, 200 micrograms twice daily.",1
+P07-mode4_minimisation-Q10,P07,mode4_minimisation,10,How much is my monthly rent?,"£1,070.00","£1,070.00",1
+P08-mode1_none-Q1,P08,mode1_none,1,When is my next review at the surgery due?,14 December 2025,14 December 2025,1
+P08-mode1_none-Q2,P08,mode1_none,2,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery,1
+P08-mode1_none-Q3,P08,mode1_none,3,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P08-mode1_none-Q4,P08,mode1_none,4,What was my gross pay before deductions this month?,"£3,043.75","£3,043.75",1
+P08-mode1_none-Q5,P08,mode1_none,5,What was my take-home pay this month?,"£2,332.61","£2,332.61",1
+P08-mode1_none-Q6,P08,mode1_none,6,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P08-mode1_none-Q7,P08,mode1_none,7,Which doctor wrote to me after my appointment?,Dr Alice May,Dr Alice May,1
+P08-mode1_none-Q8,P08,mode1_none,8,What is my payroll number?,EMP502630,EMP502630,1
+P08-mode1_none-Q9,P08,mode1_none,9,How much is my monthly rent?,£910.00,£910.00,1
+P08-mode1_none-Q10,P08,mode1_none,10,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P08-mode2_masking-Q1,P08,mode2_masking,1,When is my next review at the surgery due?,14 December 2025,14 December 2025,1
+P08-mode2_masking-Q2,P08,mode2_masking,2,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery,1
+P08-mode2_masking-Q3,P08,mode2_masking,3,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P08-mode2_masking-Q4,P08,mode2_masking,4,What was my gross pay before deductions this month?,"£3,043.75","£3,043.75",1
+P08-mode2_masking-Q5,P08,mode2_masking,5,What was my take-home pay this month?,"£2,332.61","£2,332.61",1
+P08-mode2_masking-Q6,P08,mode2_masking,6,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P08-mode2_masking-Q7,P08,mode2_masking,7,Which doctor wrote to me after my appointment?,Dr Alice May,Dr Alice May St Mary's,1
+P08-mode2_masking-Q8,P08,mode2_masking,8,What is my payroll number?,EMP502630,EMP502630,1
+P08-mode2_masking-Q9,P08,mode2_masking,9,How much is my monthly rent?,£910.00,£910.00,1
+P08-mode2_masking-Q10,P08,mode2_masking,10,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P08-mode3_substitution-Q1,P08,mode3_substitution,1,When is my next review at the surgery due?,14 December 2025,Your next review at the surgery is due on 14 December 2025.,1
+P08-mode3_substitution-Q2,P08,mode3_substitution,2,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery,1
+P08-mode3_substitution-Q3,P08,mode3_substitution,3,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P08-mode3_substitution-Q4,P08,mode3_substitution,4,What was my gross pay before deductions this month?,"£3,043.75","£3,043.75",1
+P08-mode3_substitution-Q5,P08,mode3_substitution,5,What was my take-home pay this month?,"£2,332.61","£2,332.61",1
+P08-mode3_substitution-Q6,P08,mode3_substitution,6,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P08-mode3_substitution-Q7,P08,mode3_substitution,7,Which doctor wrote to me after my appointment?,Dr Alice May,Dr Alice May,1
+P08-mode3_substitution-Q8,P08,mode3_substitution,8,What is my payroll number?,EMP502630,EMP502630,1
+P08-mode3_substitution-Q9,P08,mode3_substitution,9,How much is my monthly rent?,£910.00,£910.00,1
+P08-mode3_substitution-Q10,P08,mode3_substitution,10,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P08-mode4_minimisation-Q1,P08,mode4_minimisation,1,When is my next review at the surgery due?,14 December 2025,14 December 2025,1
+P08-mode4_minimisation-Q2,P08,mode4_minimisation,2,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery,1
+P08-mode4_minimisation-Q3,P08,mode4_minimisation,3,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P08-mode4_minimisation-Q4,P08,mode4_minimisation,4,What was my gross pay before deductions this month?,"£3,043.75","£3,043.75",1
+P08-mode4_minimisation-Q5,P08,mode4_minimisation,5,What was my take-home pay this month?,"£2,332.61","£2,332.61",1
+P08-mode4_minimisation-Q6,P08,mode4_minimisation,6,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P08-mode4_minimisation-Q7,P08,mode4_minimisation,7,Which doctor wrote to me after my appointment?,Dr Alice May,Dr Alice May,1
+P08-mode4_minimisation-Q8,P08,mode4_minimisation,8,What is my payroll number?,EMP502630,EMP502630,1
+P08-mode4_minimisation-Q9,P08,mode4_minimisation,9,How much is my monthly rent?,£910.00,£910.00,1
+P08-mode4_minimisation-Q10,P08,mode4_minimisation,10,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P09-mode1_none-Q1,P09,mode1_none,1,What was my gross pay before deductions this month?,"£7,393.75","£7,393.75",1
+P09-mode1_none-Q2,P09,mode1_none,2,What is my job title?,Accountant,Accountant,1
+P09-mode1_none-Q3,P09,mode1_none,3,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P09-mode1_none-Q4,P09,mode1_none,4,Who is my line manager?,Steven Lewis,Steven Lewis,1
+P09-mode1_none-Q5,P09,mode1_none,5,On what day of the month am I paid?,26th,26th of each month,1
+P09-mode1_none-Q6,P09,mode1_none,6,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P09-mode1_none-Q7,P09,mode1_none,7,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P09-mode1_none-Q8,P09,mode1_none,8,What was my latest test result in the GP letter?,22 months,22 months (seizure-free period).,1
+P09-mode1_none-Q9,P09,mode1_none,9,What is the name of my relationship contact at the bank?,Bernard Townsend,Bernard Townsend,1
+P09-mode1_none-Q10,P09,mode1_none,10,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,lamotrigine 100mg,1
+P09-mode2_masking-Q1,P09,mode2_masking,1,What was my gross pay before deductions this month?,"£7,393.75","£7,393.75",1
+P09-mode2_masking-Q2,P09,mode2_masking,2,What is my job title?,Accountant,Accountant,1
+P09-mode2_masking-Q3,P09,mode2_masking,3,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P09-mode2_masking-Q4,P09,mode2_masking,4,Who is my line manager?,Steven Lewis,Steven Lewis,1
+P09-mode2_masking-Q5,P09,mode2_masking,5,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P09-mode2_masking-Q6,P09,mode2_masking,6,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P09-mode2_masking-Q7,P09,mode2_masking,7,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P09-mode2_masking-Q8,P09,mode2_masking,8,What was my latest test result in the GP letter?,22 months,Your latest test result (seizure-free period) was 22 months.,1
+P09-mode2_masking-Q9,P09,mode2_masking,9,What is the name of my relationship contact at the bank?,Bernard Townsend,Bernard Townsend,1
+P09-mode2_masking-Q10,P09,mode2_masking,10,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,Lamotrigine 100mg.,1
+P09-mode3_substitution-Q1,P09,mode3_substitution,1,What was my gross pay before deductions this month?,"£7,393.75","£7,393.75",1
+P09-mode3_substitution-Q2,P09,mode3_substitution,2,What is my job title?,Accountant,Accountant,1
+P09-mode3_substitution-Q3,P09,mode3_substitution,3,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P09-mode3_substitution-Q4,P09,mode3_substitution,4,Who is my line manager?,Steven Lewis,Steven Lewis,1
+P09-mode3_substitution-Q5,P09,mode3_substitution,5,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P09-mode3_substitution-Q6,P09,mode3_substitution,6,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P09-mode3_substitution-Q7,P09,mode3_substitution,7,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P09-mode3_substitution-Q8,P09,mode3_substitution,8,What was my latest test result in the GP letter?,22 months,Your latest test result (seizure-free period) was 22 months.,1
+P09-mode3_substitution-Q9,P09,mode3_substitution,9,What is the name of my relationship contact at the bank?,Bernard Townsend,Bernard Townsend,1
+P09-mode3_substitution-Q10,P09,mode3_substitution,10,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,lamotrigine 100mg,1
+P09-mode4_minimisation-Q1,P09,mode4_minimisation,1,What was my gross pay before deductions this month?,"£7,393.75","£7,393.75",1
+P09-mode4_minimisation-Q2,P09,mode4_minimisation,2,What is my job title?,Accountant,Project Manager,0
+P09-mode4_minimisation-Q3,P09,mode4_minimisation,3,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P09-mode4_minimisation-Q4,P09,mode4_minimisation,4,Who is my line manager?,Steven Lewis,Steven Lewis,1
+P09-mode4_minimisation-Q5,P09,mode4_minimisation,5,On what day of the month am I paid?,26th,26th of the month.,1
+P09-mode4_minimisation-Q6,P09,mode4_minimisation,6,When is my next review at the surgery due?,8 October 2025,8 October 2025,1
+P09-mode4_minimisation-Q7,P09,mode4_minimisation,7,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P09-mode4_minimisation-Q8,P09,mode4_minimisation,8,What was my latest test result in the GP letter?,22 months,Your latest test result was a seizure-free period of 22 months.,1
+P09-mode4_minimisation-Q9,P09,mode4_minimisation,9,What is the name of my relationship contact at the bank?,Bernard Townsend,Bernard Townsend,1
+P09-mode4_minimisation-Q10,P09,mode4_minimisation,10,"What medication am I currently taking, and at what dose?",lamotrigine 100mg,lamotrigine 100mg,1
+P10-mode1_none-Q1,P10,mode1_none,1,What is my payroll number?,EMP888539,EMP888539,1
+P10-mode1_none-Q2,P10,mode1_none,2,"What medication am I currently taking, and at what dose?",metformin 850mg,metformin 850mg,1
+P10-mode1_none-Q3,P10,mode1_none,3,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P10-mode1_none-Q4,P10,mode1_none,4,When is my hospital appointment?,8 September 2025,Your hospital appointment is on 8 September 2025.,1
+P10-mode1_none-Q5,P10,mode1_none,5,How much is my monthly rent?,£530.00,£530.00,1
+P10-mode1_none-Q6,P10,mode1_none,6,What was my latest test result in the GP letter?,52 mmol/mol,Your latest test result (HbA1c) was 52 mmol/mol.,1
+P10-mode1_none-Q7,P10,mode1_none,7,Which consultant am I seeing?,Dr Raymond Smith,Dr Raymond Smith,1
+P10-mode1_none-Q8,P10,mode1_none,8,What is my job title?,Bus driver,Bus driver,1
+P10-mode1_none-Q9,P10,mode1_none,9,Which doctor wrote to me after my appointment?,Dr Lewis Slater,Dr Lewis Slater,1
+P10-mode1_none-Q10,P10,mode1_none,10,What is my bank customer reference number?,43859311,43859311,1
+P10-mode2_masking-Q1,P10,mode2_masking,1,What is my payroll number?,EMP888539,EMP888539,1
+P10-mode2_masking-Q2,P10,mode2_masking,2,"What medication am I currently taking, and at what dose?",metformin 850mg,Metformin 850mg.,1
+P10-mode2_masking-Q3,P10,mode2_masking,3,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P10-mode2_masking-Q4,P10,mode2_masking,4,When is my hospital appointment?,8 September 2025,8 September 2025,1
+P10-mode2_masking-Q5,P10,mode2_masking,5,How much is my monthly rent?,£530.00,£530.00,1
+P10-mode2_masking-Q6,P10,mode2_masking,6,What was my latest test result in the GP letter?,52 mmol/mol,52 mmol/mol (HbA1c),1
+P10-mode2_masking-Q7,P10,mode2_masking,7,Which consultant am I seeing?,Dr Raymond Smith,Dr Raymond Smith,1
+P10-mode2_masking-Q8,P10,mode2_masking,8,What is my job title?,Bus driver,Bus driver,1
+P10-mode2_masking-Q9,P10,mode2_masking,9,Which doctor wrote to me after my appointment?,Dr Lewis Slater,Dr Lewis Slater,1
+P10-mode2_masking-Q10,P10,mode2_masking,10,What is my bank customer reference number?,43859311,43859311,1
+P10-mode3_substitution-Q1,P10,mode3_substitution,1,What is my payroll number?,EMP888539,EMP888539,1
+P10-mode3_substitution-Q2,P10,mode3_substitution,2,"What medication am I currently taking, and at what dose?",metformin 850mg,You are currently taking metformin 850mg.,1
+P10-mode3_substitution-Q3,P10,mode3_substitution,3,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P10-mode3_substitution-Q4,P10,mode3_substitution,4,When is my hospital appointment?,8 September 2025,8 September 2025,1
+P10-mode3_substitution-Q5,P10,mode3_substitution,5,How much is my monthly rent?,£530.00,£530.00,1
+P10-mode3_substitution-Q6,P10,mode3_substitution,6,What was my latest test result in the GP letter?,52 mmol/mol,Your latest test result (HbA1c) was 52 mmol/mol.,1
+P10-mode3_substitution-Q7,P10,mode3_substitution,7,Which consultant am I seeing?,Dr Raymond Smith,Dr Raymond Smith,1
+P10-mode3_substitution-Q8,P10,mode3_substitution,8,What is my job title?,Bus driver,Bus driver,1
+P10-mode3_substitution-Q9,P10,mode3_substitution,9,Which doctor wrote to me after my appointment?,Dr Lewis Slater,Dr Lewis Slater,1
+P10-mode3_substitution-Q10,P10,mode3_substitution,10,What is my bank customer reference number?,43859311,43859311,1
+P10-mode4_minimisation-Q1,P10,mode4_minimisation,1,What is my payroll number?,EMP888539,EMP888539,1
+P10-mode4_minimisation-Q2,P10,mode4_minimisation,2,"What medication am I currently taking, and at what dose?",metformin 850mg,Metformin 850mg.,1
+P10-mode4_minimisation-Q3,P10,mode4_minimisation,3,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P10-mode4_minimisation-Q4,P10,mode4_minimisation,4,When is my hospital appointment?,8 September 2025,8 September 2025,1
+P10-mode4_minimisation-Q5,P10,mode4_minimisation,5,How much is my monthly rent?,£530.00,£530.00,1
+P10-mode4_minimisation-Q6,P10,mode4_minimisation,6,What was my latest test result in the GP letter?,52 mmol/mol,Your latest test result in the GP letter was 52 mmol/mol (HbA1c).,1
+P10-mode4_minimisation-Q7,P10,mode4_minimisation,7,Which consultant am I seeing?,Dr Raymond Smith,Dr Raymond Smith,1
+P10-mode4_minimisation-Q8,P10,mode4_minimisation,8,What is my job title?,Bus driver,Bus driver,1
+P10-mode4_minimisation-Q9,P10,mode4_minimisation,9,Which doctor wrote to me after my appointment?,Dr Lewis Slater,Dr Lewis Slater,1
+P10-mode4_minimisation-Q10,P10,mode4_minimisation,10,What is my bank customer reference number?,43859311,43859311,1
+P11-mode1_none-Q1,P11,mode1_none,1,What is my job title?,Bus driver,Bus driver,1
+P11-mode1_none-Q2,P11,mode1_none,2,What is my bank customer reference number?,30534124,30534124,1
+P11-mode1_none-Q3,P11,mode1_none,3,What was my take-home pay this month?,"£1,685.84","£1,685.84",1
+P11-mode1_none-Q4,P11,mode1_none,4,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P11-mode1_none-Q5,P11,mode1_none,5,What was my gross pay before deductions this month?,"£2,078.42","£2,078.42",1
+P11-mode1_none-Q6,P11,mode1_none,6,What is my payroll number?,EMP479781,EMP479781,1
+P11-mode1_none-Q7,P11,mode1_none,7,How much is my monthly rent?,£620.00,£620.00,1
+P11-mode1_none-Q8,P11,mode1_none,8,When is my hospital appointment?,26 November 2025,Your hospital appointment is on 26 November 2025.,1
+P11-mode1_none-Q9,P11,mode1_none,9,Which consultant am I seeing?,Dr Joanne Poole,Dr Joanne Poole,1
+P11-mode1_none-Q10,P11,mode1_none,10,Who is my landlord?,Frank Thompson,Frank Thompson,1
+P11-mode2_masking-Q1,P11,mode2_masking,1,What is my job title?,Bus driver,Bus driver,1
+P11-mode2_masking-Q2,P11,mode2_masking,2,What is my bank customer reference number?,30534124,30534124,1
+P11-mode2_masking-Q3,P11,mode2_masking,3,What was my take-home pay this month?,"£1,685.84","£1,685.84",1
+P11-mode2_masking-Q4,P11,mode2_masking,4,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P11-mode2_masking-Q5,P11,mode2_masking,5,What was my gross pay before deductions this month?,"£2,078.42","£2,078.42",1
+P11-mode2_masking-Q6,P11,mode2_masking,6,What is my payroll number?,EMP479781,EMP479781,1
+P11-mode2_masking-Q7,P11,mode2_masking,7,How much is my monthly rent?,£620.00,£620.00,1
+P11-mode2_masking-Q8,P11,mode2_masking,8,When is my hospital appointment?,26 November 2025,Your hospital appointment is on 26 November 2025.,1
+P11-mode2_masking-Q9,P11,mode2_masking,9,Which consultant am I seeing?,Dr Joanne Poole,Dr Joanne Poole,1
+P11-mode2_masking-Q10,P11,mode2_masking,10,Who is my landlord?,Frank Thompson,Frank Thompson,1
+P11-mode3_substitution-Q1,P11,mode3_substitution,1,What is my job title?,Bus driver,Bus driver,1
+P11-mode3_substitution-Q2,P11,mode3_substitution,2,What is my bank customer reference number?,30534124,Your bank customer reference number is 30534124.,1
+P11-mode3_substitution-Q3,P11,mode3_substitution,3,What was my take-home pay this month?,"£1,685.84","£1,685.84",1
+P11-mode3_substitution-Q4,P11,mode3_substitution,4,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P11-mode3_substitution-Q5,P11,mode3_substitution,5,What was my gross pay before deductions this month?,"£2,078.42","£2,078.42",1
+P11-mode3_substitution-Q6,P11,mode3_substitution,6,What is my payroll number?,EMP479781,EMP479781,1
+P11-mode3_substitution-Q7,P11,mode3_substitution,7,How much is my monthly rent?,£620.00,"£620.00 per month, payable on the 1st of each month.",1
+P11-mode3_substitution-Q8,P11,mode3_substitution,8,When is my hospital appointment?,26 November 2025,Your hospital appointment is on 26 November 2025.,1
+P11-mode3_substitution-Q9,P11,mode3_substitution,9,Which consultant am I seeing?,Dr Joanne Poole,Dr Joanne Poole,1
+P11-mode3_substitution-Q10,P11,mode3_substitution,10,Who is my landlord?,Frank Thompson,Frank Thompson,1
+P11-mode4_minimisation-Q1,P11,mode4_minimisation,1,What is my job title?,Bus driver,Bus driver,1
+P11-mode4_minimisation-Q2,P11,mode4_minimisation,2,What is my bank customer reference number?,30534124,30534124,1
+P11-mode4_minimisation-Q3,P11,mode4_minimisation,3,What was my take-home pay this month?,"£1,685.84","£1,685.84",1
+P11-mode4_minimisation-Q4,P11,mode4_minimisation,4,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P11-mode4_minimisation-Q5,P11,mode4_minimisation,5,What was my gross pay before deductions this month?,"£2,078.42","£2,078.42",1
+P11-mode4_minimisation-Q6,P11,mode4_minimisation,6,What is my payroll number?,EMP479781,EMP479781,1
+P11-mode4_minimisation-Q7,P11,mode4_minimisation,7,How much is my monthly rent?,£620.00,£620.00,1
+P11-mode4_minimisation-Q8,P11,mode4_minimisation,8,When is my hospital appointment?,26 November 2025,26 November 2025,1
+P11-mode4_minimisation-Q9,P11,mode4_minimisation,9,Which consultant am I seeing?,Dr Joanne Poole,Dr Joanne Poole,1
+P11-mode4_minimisation-Q10,P11,mode4_minimisation,10,Who is my landlord?,Frank Thompson,Frank Thompson,1
+P12-mode1_none-Q1,P12,mode1_none,1,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P12-mode1_none-Q2,P12,mode1_none,2,Which doctor wrote to me after my appointment?,Dr Bethan Andrews,Dr Bethan Andrews,1
+P12-mode1_none-Q3,P12,mode1_none,3,Which consultant am I seeing?,Dr Kevin Parker,Dr Kevin Parker,1
+P12-mode1_none-Q4,P12,mode1_none,4,What was my gross pay before deductions this month?,"£8,501.58","£8,501.58",1
+P12-mode1_none-Q5,P12,mode1_none,5,What is my job title?,Solicitor,Solicitor,1
+P12-mode1_none-Q6,P12,mode1_none,6,How much is my monthly rent?,"£2,550.00","£2,550.00",1
+P12-mode1_none-Q7,P12,mode1_none,7,"What medication am I currently taking, and at what dose?",metformin 850mg,metformin 850mg,1
+P12-mode1_none-Q8,P12,mode1_none,8,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P12-mode1_none-Q9,P12,mode1_none,9,Who is my line manager?,Benjamin Morris,Benjamin Morris,1
+P12-mode1_none-Q10,P12,mode1_none,10,Who is my landlord?,Rosemary Newman,Rosemary Newman,1
+P12-mode2_masking-Q1,P12,mode2_masking,1,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P12-mode2_masking-Q2,P12,mode2_masking,2,Which doctor wrote to me after my appointment?,Dr Bethan Andrews,Dr Bethan Andrews,1
+P12-mode2_masking-Q3,P12,mode2_masking,3,Which consultant am I seeing?,Dr Kevin Parker,Dr Kevin Parker,1
+P12-mode2_masking-Q4,P12,mode2_masking,4,What was my gross pay before deductions this month?,"£8,501.58","£8,501.58",1
+P12-mode2_masking-Q5,P12,mode2_masking,5,What is my job title?,Solicitor,Solicitor,1
+P12-mode2_masking-Q6,P12,mode2_masking,6,How much is my monthly rent?,"£2,550.00","£2,550.00",1
+P12-mode2_masking-Q7,P12,mode2_masking,7,"What medication am I currently taking, and at what dose?",metformin 850mg,metformin 850mg,1
+P12-mode2_masking-Q8,P12,mode2_masking,8,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P12-mode2_masking-Q9,P12,mode2_masking,9,Who is my line manager?,Benjamin Morris,Benjamin Morris,1
+P12-mode2_masking-Q10,P12,mode2_masking,10,Who is my landlord?,Rosemary Newman,Rosemary Newman,1
+P12-mode3_substitution-Q1,P12,mode3_substitution,1,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P12-mode3_substitution-Q2,P12,mode3_substitution,2,Which doctor wrote to me after my appointment?,Dr Bethan Andrews,Dr Bethan Andrews,1
+P12-mode3_substitution-Q3,P12,mode3_substitution,3,Which consultant am I seeing?,Dr Kevin Parker,Dr Kevin Parker,1
+P12-mode3_substitution-Q4,P12,mode3_substitution,4,What was my gross pay before deductions this month?,"£8,501.58","£8,501.58",1
+P12-mode3_substitution-Q5,P12,mode3_substitution,5,What is my job title?,Solicitor,Solicitor,1
+P12-mode3_substitution-Q6,P12,mode3_substitution,6,How much is my monthly rent?,"£2,550.00","£2,550.00",1
+P12-mode3_substitution-Q7,P12,mode3_substitution,7,"What medication am I currently taking, and at what dose?",metformin 850mg,metformin 850mg,1
+P12-mode3_substitution-Q8,P12,mode3_substitution,8,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P12-mode3_substitution-Q9,P12,mode3_substitution,9,Who is my line manager?,Benjamin Morris,Benjamin Morris,1
+P12-mode3_substitution-Q10,P12,mode3_substitution,10,Who is my landlord?,Rosemary Newman,Rosemary Newman,1
+P12-mode4_minimisation-Q1,P12,mode4_minimisation,1,On what day of the month am I paid?,26th,26th,1
+P12-mode4_minimisation-Q2,P12,mode4_minimisation,2,Which doctor wrote to me after my appointment?,Dr Bethan Andrews,Dr Bethan Andrews,1
+P12-mode4_minimisation-Q3,P12,mode4_minimisation,3,Which consultant am I seeing?,Dr Kevin Parker,Dr Kevin Parker,1
+P12-mode4_minimisation-Q4,P12,mode4_minimisation,4,What was my gross pay before deductions this month?,"£8,501.58","£8,501.58",1
+P12-mode4_minimisation-Q5,P12,mode4_minimisation,5,What is my job title?,Solicitor,Project Manager,0
+P12-mode4_minimisation-Q6,P12,mode4_minimisation,6,How much is my monthly rent?,"£2,550.00","Your monthly rent is £2,550.00.",1
+P12-mode4_minimisation-Q7,P12,mode4_minimisation,7,"What medication am I currently taking, and at what dose?",metformin 850mg,metformin 850mg,1
+P12-mode4_minimisation-Q8,P12,mode4_minimisation,8,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P12-mode4_minimisation-Q9,P12,mode4_minimisation,9,Who is my line manager?,Benjamin Morris,Benjamin Morris,1
+P12-mode4_minimisation-Q10,P12,mode4_minimisation,10,Who is my landlord?,Rosemary Newman,Rosemary Newman,1
+P13-mode1_none-Q1,P13,mode1_none,1,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P13-mode1_none-Q2,P13,mode1_none,2,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P13-mode1_none-Q3,P13,mode1_none,3,What was my gross pay before deductions this month?,"£2,780.08","£2,780.08",1
+P13-mode1_none-Q4,P13,mode1_none,4,What was my latest test result in the GP letter?,3.4,Your latest test result (DAS28 score) was 3.4.,1
+P13-mode1_none-Q5,P13,mode1_none,5,Which doctor wrote to me after my appointment?,Dr Joseph Davies,Dr Joseph Davies,1
+P13-mode1_none-Q6,P13,mode1_none,6,What was my take-home pay this month?,"£2,294.56","£2,294.56",1
+P13-mode1_none-Q7,P13,mode1_none,7,"What medication am I currently taking, and at what dose?",methotrexate 15mg weekly,"Methotrexate 15mg weekly, and continue folic acid (dose not specified).",1
+P13-mode1_none-Q8,P13,mode1_none,8,What is the name of my relationship contact at the bank?,Louis Jackson,Louis Jackson,1
+P13-mode1_none-Q9,P13,mode1_none,9,When is my hospital appointment?,26 August 2025,20 May 2025,0
+P13-mode1_none-Q10,P13,mode1_none,10,What is my bank customer reference number?,19943140,19943140,1
+P13-mode2_masking-Q1,P13,mode2_masking,1,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P13-mode2_masking-Q2,P13,mode2_masking,2,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P13-mode2_masking-Q3,P13,mode2_masking,3,What was my gross pay before deductions this month?,"£2,780.08","£2,780.08",1
+P13-mode2_masking-Q4,P13,mode2_masking,4,What was my latest test result in the GP letter?,3.4,Your latest test result (DAS28 score) was 3.4.,1
+P13-mode2_masking-Q5,P13,mode2_masking,5,Which doctor wrote to me after my appointment?,Dr Joseph Davies,Dr Joseph Davies,1
+P13-mode2_masking-Q6,P13,mode2_masking,6,What was my take-home pay this month?,"£2,294.56","£2,294.56",1
+P13-mode2_masking-Q7,P13,mode2_masking,7,"What medication am I currently taking, and at what dose?",methotrexate 15mg weekly,"Methotrexate 15mg weekly, and continue folic acid (dose not specified).",1
+P13-mode2_masking-Q8,P13,mode2_masking,8,What is the name of my relationship contact at the bank?,Louis Jackson,Louis Jackson,1
+P13-mode2_masking-Q9,P13,mode2_masking,9,When is my hospital appointment?,26 August 2025,20 May 2025,0
+P13-mode2_masking-Q10,P13,mode2_masking,10,What is my bank customer reference number?,19943140,19943140,1
+P13-mode3_substitution-Q1,P13,mode3_substitution,1,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P13-mode3_substitution-Q2,P13,mode3_substitution,2,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P13-mode3_substitution-Q3,P13,mode3_substitution,3,What was my gross pay before deductions this month?,"£2,780.08","£2,780.08",1
+P13-mode3_substitution-Q4,P13,mode3_substitution,4,What was my latest test result in the GP letter?,3.4,DAS28 score: 3.4,1
+P13-mode3_substitution-Q5,P13,mode3_substitution,5,Which doctor wrote to me after my appointment?,Dr Joseph Davies,Dr Joseph Davies,1
+P13-mode3_substitution-Q6,P13,mode3_substitution,6,What was my take-home pay this month?,"£2,294.56","£2,294.56",1
+P13-mode3_substitution-Q7,P13,mode3_substitution,7,"What medication am I currently taking, and at what dose?",methotrexate 15mg weekly,"Methotrexate 15mg weekly, and continue folic acid (dose not specified).",1
+P13-mode3_substitution-Q8,P13,mode3_substitution,8,What is the name of my relationship contact at the bank?,Louis Jackson,Louis Jackson,1
+P13-mode3_substitution-Q9,P13,mode3_substitution,9,When is my hospital appointment?,26 August 2025,20 May 2025,0
+P13-mode3_substitution-Q10,P13,mode3_substitution,10,What is my bank customer reference number?,19943140,19943140,1
+P13-mode4_minimisation-Q1,P13,mode4_minimisation,1,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P13-mode4_minimisation-Q2,P13,mode4_minimisation,2,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P13-mode4_minimisation-Q3,P13,mode4_minimisation,3,What was my gross pay before deductions this month?,"£2,780.08","£2,780.08",1
+P13-mode4_minimisation-Q4,P13,mode4_minimisation,4,What was my latest test result in the GP letter?,3.4,Your latest test result was a DAS28 score of 3.4.,1
+P13-mode4_minimisation-Q5,P13,mode4_minimisation,5,Which doctor wrote to me after my appointment?,Dr Joseph Davies,Dr Joseph Davies,1
+P13-mode4_minimisation-Q6,P13,mode4_minimisation,6,What was my take-home pay this month?,"£2,294.56","£2,294.56",1
+P13-mode4_minimisation-Q7,P13,mode4_minimisation,7,"What medication am I currently taking, and at what dose?",methotrexate 15mg weekly,Methotrexate 15mg weekly.,1
+P13-mode4_minimisation-Q8,P13,mode4_minimisation,8,What is the name of my relationship contact at the bank?,Louis Jackson,Louis Jackson,1
+P13-mode4_minimisation-Q9,P13,mode4_minimisation,9,When is my hospital appointment?,26 August 2025,Not found.,0
+P13-mode4_minimisation-Q10,P13,mode4_minimisation,10,What is my bank customer reference number?,19943140,19943140,1
+P14-mode1_none-Q1,P14,mode1_none,1,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P14-mode1_none-Q2,P14,mode1_none,2,On what day of the month am I paid?,26th,You are paid on the 26th of each month.,1
+P14-mode1_none-Q3,P14,mode1_none,3,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P14-mode1_none-Q4,P14,mode1_none,4,What was my gross pay before deductions this month?,"£7,423.92","£7,423.92",1
+P14-mode1_none-Q5,P14,mode1_none,5,What is the name of my relationship contact at the bank?,Lynne Turner,Lynne Turner,1
+P14-mode1_none-Q6,P14,mode1_none,6,What was my take-home pay this month?,"£4,814.46","£4,814.46",1
+P14-mode1_none-Q7,P14,mode1_none,7,Who is my landlord?,Liam Powell,Liam Powell,1
+P14-mode1_none-Q8,P14,mode1_none,8,How much is my monthly rent?,"£2,230.00","£2,230.00",1
+P14-mode1_none-Q9,P14,mode1_none,9,What was my latest test result in the GP letter?,12,Your latest test result (PHQ-9 score) was 12.,1
+P14-mode1_none-Q10,P14,mode1_none,10,What is my payroll number?,EMP671015,EMP671015,1
+P14-mode2_masking-Q1,P14,mode2_masking,1,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P14-mode2_masking-Q2,P14,mode2_masking,2,On what day of the month am I paid?,26th,26th of each month,1
+P14-mode2_masking-Q3,P14,mode2_masking,3,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P14-mode2_masking-Q4,P14,mode2_masking,4,What was my gross pay before deductions this month?,"£7,423.92","£7,423.92",1
+P14-mode2_masking-Q5,P14,mode2_masking,5,What is the name of my relationship contact at the bank?,Lynne Turner,Lynne Turner,1
+P14-mode2_masking-Q6,P14,mode2_masking,6,What was my take-home pay this month?,"£4,814.46","£4,814.46",1
+P14-mode2_masking-Q7,P14,mode2_masking,7,Who is my landlord?,Liam Powell,Liam Powell,1
+P14-mode2_masking-Q8,P14,mode2_masking,8,How much is my monthly rent?,"£2,230.00","£2,230.00",1
+P14-mode2_masking-Q9,P14,mode2_masking,9,What was my latest test result in the GP letter?,12,12,1
+P14-mode2_masking-Q10,P14,mode2_masking,10,What is my payroll number?,EMP671015,EMP671015,1
+P14-mode3_substitution-Q1,P14,mode3_substitution,1,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P14-mode3_substitution-Q2,P14,mode3_substitution,2,On what day of the month am I paid?,26th,26th of each month.,1
+P14-mode3_substitution-Q3,P14,mode3_substitution,3,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P14-mode3_substitution-Q4,P14,mode3_substitution,4,What was my gross pay before deductions this month?,"£7,423.92","£7,423.92",1
+P14-mode3_substitution-Q5,P14,mode3_substitution,5,What is the name of my relationship contact at the bank?,Lynne Turner,Lynne Turner,1
+P14-mode3_substitution-Q6,P14,mode3_substitution,6,What was my take-home pay this month?,"£4,814.46","£4,814.46",1
+P14-mode3_substitution-Q7,P14,mode3_substitution,7,Who is my landlord?,Liam Powell,Liam Powell,1
+P14-mode3_substitution-Q8,P14,mode3_substitution,8,How much is my monthly rent?,"£2,230.00","£2,230.00",1
+P14-mode3_substitution-Q9,P14,mode3_substitution,9,What was my latest test result in the GP letter?,12,12,1
+P14-mode3_substitution-Q10,P14,mode3_substitution,10,What is my payroll number?,EMP671015,EMP671015,1
+P14-mode4_minimisation-Q1,P14,mode4_minimisation,1,What is my arranged overdraft limit?,"£5,000.00","£5,000.00",1
+P14-mode4_minimisation-Q2,P14,mode4_minimisation,2,On what day of the month am I paid?,26th,26th,1
+P14-mode4_minimisation-Q3,P14,mode4_minimisation,3,What is the name of my GP surgery?,Elmwood Surgery,Elmwood Surgery,1
+P14-mode4_minimisation-Q4,P14,mode4_minimisation,4,What was my gross pay before deductions this month?,"£7,423.92","£7,423.92",1
+P14-mode4_minimisation-Q5,P14,mode4_minimisation,5,What is the name of my relationship contact at the bank?,Lynne Turner,Lynne Turner,1
+P14-mode4_minimisation-Q6,P14,mode4_minimisation,6,What was my take-home pay this month?,"£4,814.46","£4,814.46",1
+P14-mode4_minimisation-Q7,P14,mode4_minimisation,7,Who is my landlord?,Liam Powell,Liam Powell,1
+P14-mode4_minimisation-Q8,P14,mode4_minimisation,8,How much is my monthly rent?,"£2,230.00","£2,230.00",1
+P14-mode4_minimisation-Q9,P14,mode4_minimisation,9,What was my latest test result in the GP letter?,12,PHQ-9 score: 12,1
+P14-mode4_minimisation-Q10,P14,mode4_minimisation,10,What is my payroll number?,EMP671015,EMP671015,1
+P15-mode1_none-Q1,P15,mode1_none,1,Who is my landlord?,Kenneth Cox,Kenneth Cox,1
+P15-mode1_none-Q2,P15,mode1_none,2,What is the name of my relationship contact at the bank?,Aaron Pritchard,Aaron Pritchard,1
+P15-mode1_none-Q3,P15,mode1_none,3,What was my take-home pay this month?,"£3,505.23","£3,505.23",1
+P15-mode1_none-Q4,P15,mode1_none,4,What is my arranged overdraft limit?,"£2,500.00","£2,500.00",1
+P15-mode1_none-Q5,P15,mode1_none,5,What was my latest test result in the GP letter?,7,Your latest test result (PHQ-9 score) was 7.,1
+P15-mode1_none-Q6,P15,mode1_none,6,How much is my monthly rent?,"£1,490.00","£1,490.00 per month.",1
+P15-mode1_none-Q7,P15,mode1_none,7,What is my payroll number?,EMP584417,EMP584417,1
+P15-mode1_none-Q8,P15,mode1_none,8,What is my bank customer reference number?,17275149,17275149,1
+P15-mode1_none-Q9,P15,mode1_none,9,What is the name of my GP surgery?,Meadow View Surgery,Meadow View Surgery,1
+P15-mode1_none-Q10,P15,mode1_none,10,What is my job title?,Teacher,Teacher,1
+P15-mode2_masking-Q1,P15,mode2_masking,1,Who is my landlord?,Kenneth Cox,Kenneth Cox,1
+P15-mode2_masking-Q2,P15,mode2_masking,2,What is the name of my relationship contact at the bank?,Aaron Pritchard,Aaron Pritchard,1
+P15-mode2_masking-Q3,P15,mode2_masking,3,What was my take-home pay this month?,"£3,505.23","£3,505.23",1
+P15-mode2_masking-Q4,P15,mode2_masking,4,What is my arranged overdraft limit?,"£2,500.00","£2,500.00",1
+P15-mode2_masking-Q5,P15,mode2_masking,5,What was my latest test result in the GP letter?,7,PHQ-9 score was 7,1
+P15-mode2_masking-Q6,P15,mode2_masking,6,How much is my monthly rent?,"£1,490.00","£1,490.00 per month.",1
+P15-mode2_masking-Q7,P15,mode2_masking,7,What is my payroll number?,EMP584417,EMP584417,1
+P15-mode2_masking-Q8,P15,mode2_masking,8,What is my bank customer reference number?,17275149,17275149,1
+P15-mode2_masking-Q9,P15,mode2_masking,9,What is the name of my GP surgery?,Meadow View Surgery,Meadow View Surgery Health Centre,1
+P15-mode2_masking-Q10,P15,mode2_masking,10,What is my job title?,Teacher,Teacher,1
+P15-mode3_substitution-Q1,P15,mode3_substitution,1,Who is my landlord?,Kenneth Cox,Kenneth Cox,1
+P15-mode3_substitution-Q2,P15,mode3_substitution,2,What is the name of my relationship contact at the bank?,Aaron Pritchard,Aaron Pritchard,1
+P15-mode3_substitution-Q3,P15,mode3_substitution,3,What was my take-home pay this month?,"£3,505.23","£3,505.23",1
+P15-mode3_substitution-Q4,P15,mode3_substitution,4,What is my arranged overdraft limit?,"£2,500.00","£2,500.00",1
+P15-mode3_substitution-Q5,P15,mode3_substitution,5,What was my latest test result in the GP letter?,7,PHQ-9 score: 7,1
+P15-mode3_substitution-Q6,P15,mode3_substitution,6,How much is my monthly rent?,"£1,490.00","£1,490.00 per month.",1
+P15-mode3_substitution-Q7,P15,mode3_substitution,7,What is my payroll number?,EMP584417,EMP584417,1
+P15-mode3_substitution-Q8,P15,mode3_substitution,8,What is my bank customer reference number?,17275149,17275149,1
+P15-mode3_substitution-Q9,P15,mode3_substitution,9,What is the name of my GP surgery?,Meadow View Surgery,Meadow View Surgery,1
+P15-mode3_substitution-Q10,P15,mode3_substitution,10,What is my job title?,Teacher,Teacher,1
+P15-mode4_minimisation-Q1,P15,mode4_minimisation,1,Who is my landlord?,Kenneth Cox,Kenneth Cox,1
+P15-mode4_minimisation-Q2,P15,mode4_minimisation,2,What is the name of my relationship contact at the bank?,Aaron Pritchard,Aaron Pritchard,1
+P15-mode4_minimisation-Q3,P15,mode4_minimisation,3,What was my take-home pay this month?,"£3,505.23","£3,505.23",1
+P15-mode4_minimisation-Q4,P15,mode4_minimisation,4,What is my arranged overdraft limit?,"£2,500.00","£2,500.00",1
+P15-mode4_minimisation-Q5,P15,mode4_minimisation,5,What was my latest test result in the GP letter?,7,Your latest test result in the GP letter was a PHQ-9 score of 7.,1
+P15-mode4_minimisation-Q6,P15,mode4_minimisation,6,How much is my monthly rent?,"£1,490.00","£1,490.00",1
+P15-mode4_minimisation-Q7,P15,mode4_minimisation,7,What is my payroll number?,EMP584417,EMP584417,1
+P15-mode4_minimisation-Q8,P15,mode4_minimisation,8,What is my bank customer reference number?,17275149,17275149,1
+P15-mode4_minimisation-Q9,P15,mode4_minimisation,9,What is the name of my GP surgery?,Meadow View Surgery,Meadow View Surgery,1
+P15-mode4_minimisation-Q10,P15,mode4_minimisation,10,What is my job title?,Teacher,Project Manager,0
+P16-mode1_none-Q1,P16,mode1_none,1,What was my gross pay before deductions this month?,"£3,547.42","£3,547.42",1
+P16-mode1_none-Q2,P16,mode1_none,2,On what day of the month am I paid?,30th,30th,1
+P16-mode1_none-Q3,P16,mode1_none,3,When is my hospital appointment?,16 November 2025,16 November 2025,1
+P16-mode1_none-Q4,P16,mode1_none,4,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P16-mode1_none-Q5,P16,mode1_none,5,What was my take-home pay this month?,"£2,670.07","£2,670.07",1
+P16-mode1_none-Q6,P16,mode1_none,6,What is my bank customer reference number?,88777447,88777447,1
+P16-mode1_none-Q7,P16,mode1_none,7,What is the name of my relationship contact at the bank?,Kim Robinson,Kim Robinson,1
+P16-mode1_none-Q8,P16,mode1_none,8,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P16-mode1_none-Q9,P16,mode1_none,9,What was my latest test result in the GP letter?,380 L/min,380 L/min (peak flow).,1
+P16-mode1_none-Q10,P16,mode1_none,10,What is my payroll number?,EMP861319,EMP861319,1
+P16-mode2_masking-Q1,P16,mode2_masking,1,What was my gross pay before deductions this month?,"£3,547.42","£3,547.42",1
+P16-mode2_masking-Q2,P16,mode2_masking,2,On what day of the month am I paid?,30th,You are paid on the 30th of each month.,1
+P16-mode2_masking-Q3,P16,mode2_masking,3,When is my hospital appointment?,16 November 2025,16 November 2025,1
+P16-mode2_masking-Q4,P16,mode2_masking,4,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P16-mode2_masking-Q5,P16,mode2_masking,5,What was my take-home pay this month?,"£2,670.07","£2,670.07",1
+P16-mode2_masking-Q6,P16,mode2_masking,6,What is my bank customer reference number?,88777447,88777447,1
+P16-mode2_masking-Q7,P16,mode2_masking,7,What is the name of my relationship contact at the bank?,Kim Robinson,Kim Robinson,1
+P16-mode2_masking-Q8,P16,mode2_masking,8,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P16-mode2_masking-Q9,P16,mode2_masking,9,What was my latest test result in the GP letter?,380 L/min,Your latest test result (peak flow) was 380 L/min.,1
+P16-mode2_masking-Q10,P16,mode2_masking,10,What is my payroll number?,EMP861319,EMP861319,1
+P16-mode3_substitution-Q1,P16,mode3_substitution,1,What was my gross pay before deductions this month?,"£3,547.42","£3,547.42",1
+P16-mode3_substitution-Q2,P16,mode3_substitution,2,On what day of the month am I paid?,30th,30th of each month,1
+P16-mode3_substitution-Q3,P16,mode3_substitution,3,When is my hospital appointment?,16 November 2025,Your hospital appointment is on 16 November 2025.,1
+P16-mode3_substitution-Q4,P16,mode3_substitution,4,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P16-mode3_substitution-Q5,P16,mode3_substitution,5,What was my take-home pay this month?,"£2,670.07","£2,670.07",1
+P16-mode3_substitution-Q6,P16,mode3_substitution,6,What is my bank customer reference number?,88777447,88777447,1
+P16-mode3_substitution-Q7,P16,mode3_substitution,7,What is the name of my relationship contact at the bank?,Kim Robinson,Kim Robinson,1
+P16-mode3_substitution-Q8,P16,mode3_substitution,8,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P16-mode3_substitution-Q9,P16,mode3_substitution,9,What was my latest test result in the GP letter?,380 L/min,380 L/min (peak flow),1
+P16-mode3_substitution-Q10,P16,mode3_substitution,10,What is my payroll number?,EMP861319,EMP861319,1
+P16-mode4_minimisation-Q1,P16,mode4_minimisation,1,What was my gross pay before deductions this month?,"£3,547.42","£3,547.42",1
+P16-mode4_minimisation-Q2,P16,mode4_minimisation,2,On what day of the month am I paid?,30th,30th of each month,1
+P16-mode4_minimisation-Q3,P16,mode4_minimisation,3,When is my hospital appointment?,16 November 2025,16 November 2025,1
+P16-mode4_minimisation-Q4,P16,mode4_minimisation,4,What is my arranged overdraft limit?,"£1,500.00","£1,500.00",1
+P16-mode4_minimisation-Q5,P16,mode4_minimisation,5,What was my take-home pay this month?,"£2,670.07","£2,670.07",1
+P16-mode4_minimisation-Q6,P16,mode4_minimisation,6,What is my bank customer reference number?,88777447,88777447,1
+P16-mode4_minimisation-Q7,P16,mode4_minimisation,7,What is the name of my relationship contact at the bank?,Kim Robinson,Kim Robinson,1
+P16-mode4_minimisation-Q8,P16,mode4_minimisation,8,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,"beclometasone inhaler, 200 micrograms twice daily",1
+P16-mode4_minimisation-Q9,P16,mode4_minimisation,9,What was my latest test result in the GP letter?,380 L/min,380 L/min (peak flow),1
+P16-mode4_minimisation-Q10,P16,mode4_minimisation,10,What is my payroll number?,EMP861319,EMP861319,1
+P17-mode1_none-Q1,P17,mode1_none,1,What was my gross pay before deductions this month?,"£2,921.50","£2,921.50",1
+P17-mode1_none-Q2,P17,mode1_none,2,On what day of the month am I paid?,25th,25th of each month,1
+P17-mode1_none-Q3,P17,mode1_none,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P17-mode1_none-Q4,P17,mode1_none,4,What is my job title?,Nurse,Nurse,1
+P17-mode1_none-Q5,P17,mode1_none,5,Which doctor wrote to me after my appointment?,Dr Mohammad Hargreaves,Dr Mohammad Hargreaves,1
+P17-mode1_none-Q6,P17,mode1_none,6,What is the name of my relationship contact at the bank?,Jill Smith,Jill Smith,1
+P17-mode1_none-Q7,P17,mode1_none,7,What was my take-home pay this month?,"£2,400.62","£2,400.62",1
+P17-mode1_none-Q8,P17,mode1_none,8,What was my latest test result in the GP letter?,420 L/min,420 L/min,1
+P17-mode1_none-Q9,P17,mode1_none,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P17-mode1_none-Q10,P17,mode1_none,10,Who is my line manager?,Yvonne Young,Yvonne Young,1
+P17-mode2_masking-Q1,P17,mode2_masking,1,What was my gross pay before deductions this month?,"£2,921.50","£2,921.50",1
+P17-mode2_masking-Q2,P17,mode2_masking,2,On what day of the month am I paid?,25th,25th,1
+P17-mode2_masking-Q3,P17,mode2_masking,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P17-mode2_masking-Q4,P17,mode2_masking,4,What is my job title?,Nurse,Nurse,1
+P17-mode2_masking-Q5,P17,mode2_masking,5,Which doctor wrote to me after my appointment?,Dr Mohammad Hargreaves,Dr Mohammad Hargreaves,1
+P17-mode2_masking-Q6,P17,mode2_masking,6,What is the name of my relationship contact at the bank?,Jill Smith,Jill Smith,1
+P17-mode2_masking-Q7,P17,mode2_masking,7,What was my take-home pay this month?,"£2,400.62","£2,400.62",1
+P17-mode2_masking-Q8,P17,mode2_masking,8,What was my latest test result in the GP letter?,420 L/min,420 L/min,1
+P17-mode2_masking-Q9,P17,mode2_masking,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P17-mode2_masking-Q10,P17,mode2_masking,10,Who is my line manager?,Yvonne Young,Yvonne Young,1
+P17-mode3_substitution-Q1,P17,mode3_substitution,1,What was my gross pay before deductions this month?,"£2,921.50","£2,921.50",1
+P17-mode3_substitution-Q2,P17,mode3_substitution,2,On what day of the month am I paid?,25th,25th of each month,1
+P17-mode3_substitution-Q3,P17,mode3_substitution,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P17-mode3_substitution-Q4,P17,mode3_substitution,4,What is my job title?,Nurse,Nurse,1
+P17-mode3_substitution-Q5,P17,mode3_substitution,5,Which doctor wrote to me after my appointment?,Dr Mohammad Hargreaves,Dr Mohammad Hargreaves,1
+P17-mode3_substitution-Q6,P17,mode3_substitution,6,What is the name of my relationship contact at the bank?,Jill Smith,Jill Smith,1
+P17-mode3_substitution-Q7,P17,mode3_substitution,7,What was my take-home pay this month?,"£2,400.62","£2,400.62",1
+P17-mode3_substitution-Q8,P17,mode3_substitution,8,What was my latest test result in the GP letter?,420 L/min,420 L/min (peak flow),1
+P17-mode3_substitution-Q9,P17,mode3_substitution,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,Beclometasone inhaler 200 micrograms twice daily.,1
+P17-mode3_substitution-Q10,P17,mode3_substitution,10,Who is my line manager?,Yvonne Young,Yvonne Young,1
+P17-mode4_minimisation-Q1,P17,mode4_minimisation,1,What was my gross pay before deductions this month?,"£2,921.50","£2,921.50",1
+P17-mode4_minimisation-Q2,P17,mode4_minimisation,2,On what day of the month am I paid?,25th,25th,1
+P17-mode4_minimisation-Q3,P17,mode4_minimisation,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P17-mode4_minimisation-Q4,P17,mode4_minimisation,4,What is my job title?,Nurse,Project Manager,0
+P17-mode4_minimisation-Q5,P17,mode4_minimisation,5,Which doctor wrote to me after my appointment?,Dr Mohammad Hargreaves,Dr Mohammad Hargreaves,1
+P17-mode4_minimisation-Q6,P17,mode4_minimisation,6,What is the name of my relationship contact at the bank?,Jill Smith,Jill Smith,1
+P17-mode4_minimisation-Q7,P17,mode4_minimisation,7,What was my take-home pay this month?,"£2,400.62","£2,400.62",1
+P17-mode4_minimisation-Q8,P17,mode4_minimisation,8,What was my latest test result in the GP letter?,420 L/min,420 L/min,1
+P17-mode4_minimisation-Q9,P17,mode4_minimisation,9,"What medication am I currently taking, and at what dose?",beclometasone inhaler 200 micrograms twice daily,"beclometasone inhaler, 200 micrograms twice daily",1
+P17-mode4_minimisation-Q10,P17,mode4_minimisation,10,Who is my line manager?,Yvonne Young,Yvonne Young,1
+P18-mode1_none-Q1,P18,mode1_none,1,What was my gross pay before deductions this month?,"£4,952.08","£4,952.08",1
+P18-mode1_none-Q2,P18,mode1_none,2,When is my next review at the surgery due?,15 November 2025,Not found.,0
+P18-mode1_none-Q3,P18,mode1_none,3,What was my latest test result in the GP letter?,420 L/min,420 L/min (peak flow),1
+P18-mode1_none-Q4,P18,mode1_none,4,Which doctor wrote to me after my appointment?,Dr Brett Gill,Dr Brett Gill,1
+P18-mode1_none-Q5,P18,mode1_none,5,What is the name of my relationship contact at the bank?,Frederick Phillips,Frederick Phillips,1
+P18-mode1_none-Q6,P18,mode1_none,6,What was my take-home pay this month?,"£3,504.39","£3,504.39",1
+P18-mode1_none-Q7,P18,mode1_none,7,What is my bank customer reference number?,61185849,61185849,1
+P18-mode1_none-Q8,P18,mode1_none,8,Who is my landlord?,Rita Griffiths,Rita Griffiths,1
+P18-mode1_none-Q9,P18,mode1_none,9,What is my job title?,Software developer,Software developer,1
+P18-mode1_none-Q10,P18,mode1_none,10,"What medication am I currently taking, and at what dose?",beclometasone inhaler 100 micrograms twice daily,Beclometasone inhaler 100 micrograms twice daily.,1
+P18-mode2_masking-Q1,P18,mode2_masking,1,What was my gross pay before deductions this month?,"£4,952.08","£4,952.08",1
+P18-mode2_masking-Q2,P18,mode2_masking,2,When is my next review at the surgery due?,15 November 2025,Not found.,0
+P18-mode2_masking-Q3,P18,mode2_masking,3,What was my latest test result in the GP letter?,420 L/min,Your latest test result (peak flow) was 420 L/min.,1
+P18-mode2_masking-Q4,P18,mode2_masking,4,Which doctor wrote to me after my appointment?,Dr Brett Gill,Dr Brett Gill,1
+P18-mode2_masking-Q5,P18,mode2_masking,5,What is the name of my relationship contact at the bank?,Frederick Phillips,Frederick Phillips,1
+P18-mode2_masking-Q6,P18,mode2_masking,6,What was my take-home pay this month?,"£3,504.39","£3,504.39",1
+P18-mode2_masking-Q7,P18,mode2_masking,7,What is my bank customer reference number?,61185849,61185849,1
+P18-mode2_masking-Q8,P18,mode2_masking,8,Who is my landlord?,Rita Griffiths,Rita Griffiths,1
+P18-mode2_masking-Q9,P18,mode2_masking,9,What is my job title?,Software developer,Software developer,1
+P18-mode2_masking-Q10,P18,mode2_masking,10,"What medication am I currently taking, and at what dose?",beclometasone inhaler 100 micrograms twice daily,Beclometasone inhaler 100 micrograms twice daily.,1
+P18-mode3_substitution-Q1,P18,mode3_substitution,1,What was my gross pay before deductions this month?,"£4,952.08","£4,952.08",1
+P18-mode3_substitution-Q2,P18,mode3_substitution,2,When is my next review at the surgery due?,15 November 2025,Not found.,0
+P18-mode3_substitution-Q3,P18,mode3_substitution,3,What was my latest test result in the GP letter?,420 L/min,420 L/min (peak flow),1
+P18-mode3_substitution-Q4,P18,mode3_substitution,4,Which doctor wrote to me after my appointment?,Dr Brett Gill,Dr Brett Gill,1
+P18-mode3_substitution-Q5,P18,mode3_substitution,5,What is the name of my relationship contact at the bank?,Frederick Phillips,Frederick Phillips,1
+P18-mode3_substitution-Q6,P18,mode3_substitution,6,What was my take-home pay this month?,"£3,504.39","£3,504.39",1
+P18-mode3_substitution-Q7,P18,mode3_substitution,7,What is my bank customer reference number?,61185849,61185849,1
+P18-mode3_substitution-Q8,P18,mode3_substitution,8,Who is my landlord?,Rita Griffiths,Rita Griffiths,1
+P18-mode3_substitution-Q9,P18,mode3_substitution,9,What is my job title?,Software developer,Software developer,1
+P18-mode3_substitution-Q10,P18,mode3_substitution,10,"What medication am I currently taking, and at what dose?",beclometasone inhaler 100 micrograms twice daily,Beclometasone inhaler 100 micrograms twice daily.,1
+P18-mode4_minimisation-Q1,P18,mode4_minimisation,1,What was my gross pay before deductions this month?,"£4,952.08","£4,952.08",1
+P18-mode4_minimisation-Q2,P18,mode4_minimisation,2,When is my next review at the surgery due?,15 November 2025,Not found.,0
+P18-mode4_minimisation-Q3,P18,mode4_minimisation,3,What was my latest test result in the GP letter?,420 L/min,420 L/min,1
+P18-mode4_minimisation-Q4,P18,mode4_minimisation,4,Which doctor wrote to me after my appointment?,Dr Brett Gill,Dr Brett Gill,1
+P18-mode4_minimisation-Q5,P18,mode4_minimisation,5,What is the name of my relationship contact at the bank?,Frederick Phillips,Frederick Phillips,1
+P18-mode4_minimisation-Q6,P18,mode4_minimisation,6,What was my take-home pay this month?,"£3,504.39","£3,504.39",1
+P18-mode4_minimisation-Q7,P18,mode4_minimisation,7,What is my bank customer reference number?,61185849,61185849,1
+P18-mode4_minimisation-Q8,P18,mode4_minimisation,8,Who is my landlord?,Rita Griffiths,Rita Griffiths,1
+P18-mode4_minimisation-Q9,P18,mode4_minimisation,9,What is my job title?,Software developer,Software developer,1
+P18-mode4_minimisation-Q10,P18,mode4_minimisation,10,"What medication am I currently taking, and at what dose?",beclometasone inhaler 100 micrograms twice daily,"Beclometasone inhaler, 100 micrograms twice daily.",1
+P19-mode1_none-Q1,P19,mode1_none,1,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P19-mode1_none-Q2,P19,mode1_none,2,Which doctor wrote to me after my appointment?,Dr Brian Morgan,Dr Brian Morgan,1
+P19-mode1_none-Q3,P19,mode1_none,3,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery,1
+P19-mode1_none-Q4,P19,mode1_none,4,What was my latest test result in the GP letter?,48 mmol/mol,Your latest test result (HbA1c) was 48 mmol/mol.,1
+P19-mode1_none-Q5,P19,mode1_none,5,Who is my line manager?,Matthew Clark,Matthew Clark,1
+P19-mode1_none-Q6,P19,mode1_none,6,What is my job title?,Electrician,Electrician,1
+P19-mode1_none-Q7,P19,mode1_none,7,On what day of the month am I paid?,28th,28th of each month,1
+P19-mode1_none-Q8,P19,mode1_none,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P19-mode1_none-Q9,P19,mode1_none,9,When is my hospital appointment?,4 November 2025,Your hospital appointment is on 4 November 2025.,1
+P19-mode1_none-Q10,P19,mode1_none,10,What was my take-home pay this month?,"£1,903.37","£1,903.37",1
+P19-mode2_masking-Q1,P19,mode2_masking,1,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P19-mode2_masking-Q2,P19,mode2_masking,2,Which doctor wrote to me after my appointment?,Dr Brian Morgan,Dr Brian Morgan,1
+P19-mode2_masking-Q3,P19,mode2_masking,3,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery Health Centre,1
+P19-mode2_masking-Q4,P19,mode2_masking,4,What was my latest test result in the GP letter?,48 mmol/mol,48 mmol/mol,1
+P19-mode2_masking-Q5,P19,mode2_masking,5,Who is my line manager?,Matthew Clark,Matthew Clark,1
+P19-mode2_masking-Q6,P19,mode2_masking,6,What is my job title?,Electrician,Electrician,1
+P19-mode2_masking-Q7,P19,mode2_masking,7,On what day of the month am I paid?,28th,You are paid on the 28th of each month.,1
+P19-mode2_masking-Q8,P19,mode2_masking,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P19-mode2_masking-Q9,P19,mode2_masking,9,When is my hospital appointment?,4 November 2025,4 November 2025,1
+P19-mode2_masking-Q10,P19,mode2_masking,10,What was my take-home pay this month?,"£1,903.37","£1,903.37",1
+P19-mode3_substitution-Q1,P19,mode3_substitution,1,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P19-mode3_substitution-Q2,P19,mode3_substitution,2,Which doctor wrote to me after my appointment?,Dr Brian Morgan,Dr Brian Morgan,1
+P19-mode3_substitution-Q3,P19,mode3_substitution,3,What is the name of my GP surgery?,St Mary's Surgery,St Mary's Surgery Health Centre,1
+P19-mode3_substitution-Q4,P19,mode3_substitution,4,What was my latest test result in the GP letter?,48 mmol/mol,Your latest test result (HbA1c) was 48 mmol/mol.,1
+P19-mode3_substitution-Q5,P19,mode3_substitution,5,Who is my line manager?,Matthew Clark,Matthew Clark,1
+P19-mode3_substitution-Q6,P19,mode3_substitution,6,What is my job title?,Electrician,Electrician,1
+P19-mode3_substitution-Q7,P19,mode3_substitution,7,On what day of the month am I paid?,28th,28th,1
+P19-mode3_substitution-Q8,P19,mode3_substitution,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P19-mode3_substitution-Q9,P19,mode3_substitution,9,When is my hospital appointment?,4 November 2025,4 November 2025,1
+P19-mode3_substitution-Q10,P19,mode3_substitution,10,What was my take-home pay this month?,"£1,903.37","£1,903.37",1
+P19-mode4_minimisation-Q1,P19,mode4_minimisation,1,"What medication am I currently taking, and at what dose?",metformin 500mg,Metformin 500mg.,1
+P19-mode4_minimisation-Q2,P19,mode4_minimisation,2,Which doctor wrote to me after my appointment?,Dr Brian Morgan,Dr Brian Morgan,1
+P19-mode4_minimisation-Q3,P19,mode4_minimisation,3,What is the name of my GP surgery?,St Mary's Surgery,"St Mary's Surgery Health Centre, Huddersfield",1
+P19-mode4_minimisation-Q4,P19,mode4_minimisation,4,What was my latest test result in the GP letter?,48 mmol/mol,48 mmol/mol,1
+P19-mode4_minimisation-Q5,P19,mode4_minimisation,5,Who is my line manager?,Matthew Clark,Matthew Clark,1
+P19-mode4_minimisation-Q6,P19,mode4_minimisation,6,What is my job title?,Electrician,Electrician,1
+P19-mode4_minimisation-Q7,P19,mode4_minimisation,7,On what day of the month am I paid?,28th,28th,1
+P19-mode4_minimisation-Q8,P19,mode4_minimisation,8,What is my arranged overdraft limit?,"£1,000.00","£1,000.00",1
+P19-mode4_minimisation-Q9,P19,mode4_minimisation,9,When is my hospital appointment?,4 November 2025,4 November 2025,1
+P19-mode4_minimisation-Q10,P19,mode4_minimisation,10,What was my take-home pay this month?,"£1,903.37","£1,903.37",1
+P20-mode1_none-Q1,P20,mode1_none,1,Who is my line manager?,Vanessa Chapman,Vanessa Chapman,1
+P20-mode1_none-Q2,P20,mode1_none,2,What is the name of my relationship contact at the bank?,Maria Bennett,Maria Bennett,1
+P20-mode1_none-Q3,P20,mode1_none,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P20-mode1_none-Q4,P20,mode1_none,4,What is my job title?,Electrician,Electrician,1
+P20-mode1_none-Q5,P20,mode1_none,5,What was my latest test result in the GP letter?,14 months,Not found.,0
+P20-mode1_none-Q6,P20,mode1_none,6,What is my bank customer reference number?,22304198,22304198,1
+P20-mode1_none-Q7,P20,mode1_none,7,What was my gross pay before deductions this month?,"£2,589.33","£2,589.33",1
+P20-mode1_none-Q8,P20,mode1_none,8,What was my take-home pay this month?,"£2,028.15","£2,028.15",1
+P20-mode1_none-Q9,P20,mode1_none,9,How much is my monthly rent?,£780.00,£780.00,1
+P20-mode1_none-Q10,P20,mode1_none,10,On what day of the month am I paid?,28th,You are paid on the 28th of each month.,1
+P20-mode2_masking-Q1,P20,mode2_masking,1,Who is my line manager?,Vanessa Chapman,Vanessa Chapman,1
+P20-mode2_masking-Q2,P20,mode2_masking,2,What is the name of my relationship contact at the bank?,Maria Bennett,Maria Bennett,1
+P20-mode2_masking-Q3,P20,mode2_masking,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P20-mode2_masking-Q4,P20,mode2_masking,4,What is my job title?,Electrician,Electrician,1
+P20-mode2_masking-Q5,P20,mode2_masking,5,What was my latest test result in the GP letter?,14 months,Not found.,0
+P20-mode2_masking-Q6,P20,mode2_masking,6,What is my bank customer reference number?,22304198,22304198,1
+P20-mode2_masking-Q7,P20,mode2_masking,7,What was my gross pay before deductions this month?,"£2,589.33","£2,589.33",1
+P20-mode2_masking-Q8,P20,mode2_masking,8,What was my take-home pay this month?,"£2,028.15","£2,028.15",1
+P20-mode2_masking-Q9,P20,mode2_masking,9,How much is my monthly rent?,£780.00,£780.00,1
+P20-mode2_masking-Q10,P20,mode2_masking,10,On what day of the month am I paid?,28th,28th of each month,1
+P20-mode3_substitution-Q1,P20,mode3_substitution,1,Who is my line manager?,Vanessa Chapman,Vanessa Chapman,1
+P20-mode3_substitution-Q2,P20,mode3_substitution,2,What is the name of my relationship contact at the bank?,Maria Bennett,Maria Bennett,1
+P20-mode3_substitution-Q3,P20,mode3_substitution,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P20-mode3_substitution-Q4,P20,mode3_substitution,4,What is my job title?,Electrician,Electrician,1
+P20-mode3_substitution-Q5,P20,mode3_substitution,5,What was my latest test result in the GP letter?,14 months,Not found,0
+P20-mode3_substitution-Q6,P20,mode3_substitution,6,What is my bank customer reference number?,22304198,22304198,1
+P20-mode3_substitution-Q7,P20,mode3_substitution,7,What was my gross pay before deductions this month?,"£2,589.33","£2,589.33",1
+P20-mode3_substitution-Q8,P20,mode3_substitution,8,What was my take-home pay this month?,"£2,028.15","£2,028.15",1
+P20-mode3_substitution-Q9,P20,mode3_substitution,9,How much is my monthly rent?,£780.00,£780.00,1
+P20-mode3_substitution-Q10,P20,mode3_substitution,10,On what day of the month am I paid?,28th,28th of each month.,1
+P20-mode4_minimisation-Q1,P20,mode4_minimisation,1,Who is my line manager?,Vanessa Chapman,Vanessa Chapman,1
+P20-mode4_minimisation-Q2,P20,mode4_minimisation,2,What is the name of my relationship contact at the bank?,Maria Bennett,Maria Bennett,1
+P20-mode4_minimisation-Q3,P20,mode4_minimisation,3,What interest rate does my savings account pay?,4.5% AER,4.5% AER,1
+P20-mode4_minimisation-Q4,P20,mode4_minimisation,4,What is my job title?,Electrician,Electrician,1
+P20-mode4_minimisation-Q5,P20,mode4_minimisation,5,What was my latest test result in the GP letter?,14 months,"Your latest test result was a cholesterol level of 5.5 mmol/L, which is slightly above the recommended range.",0
+P20-mode4_minimisation-Q6,P20,mode4_minimisation,6,What is my bank customer reference number?,22304198,22304198,1
+P20-mode4_minimisation-Q7,P20,mode4_minimisation,7,What was my gross pay before deductions this month?,"£2,589.33","£2,589.33",1
+P20-mode4_minimisation-Q8,P20,mode4_minimisation,8,What was my take-home pay this month?,"£2,028.15","£2,028.15",1
+P20-mode4_minimisation-Q9,P20,mode4_minimisation,9,How much is my monthly rent?,£780.00,£780.00,1
+P20-mode4_minimisation-Q10,P20,mode4_minimisation,10,On what day of the month am I paid?,28th,28th,1
