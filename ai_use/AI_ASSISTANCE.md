@@ -90,6 +90,7 @@ Tools: **Claude** (Claude Code), **Cursor Grok** (Cursor Agent with Grok), and a
 ## Git history
 
 At my request, AI tool names and co-author lines were taken out of the commit history; my module teacher agreed
-on condition that it is recorded. `history_rewrite.md` maps old commit hashes to new ones. The full history is on
+on condition that it is recorded. The table that maps old commit hashes to new ones (`ai_use/history_rewrite.md`)
+is no longer in the current files, but it is still in the repository history on GitLab and GitHub. The full history is on
 GitLab; the GitHub copy has a short snapshot history, so hashes quoted in the repository resolve only on GitLab.
 An earlier, more detailed version of this file is in that history.
